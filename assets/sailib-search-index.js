@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-11-28 05:01 UTC",
-  "video_count": 805,
+  "generated_at": "2026-11-29 06:00 UTC",
+  "video_count": 807,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -73477,6 +73477,381 @@ window.SAILIB_SEARCH_INDEX = {
     "16th Aradhana",
     "Aradhana 2026",
     "Day 3"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "td-9imD_swE",
+   "title": "Sri Sai Baba Satsang - Nov 28 -2026 Satsang Evening Session",
+   "lang": "english",
+   "channel": "SaiSEEkers",
+   "date": "2026-11-28",
+   "duration": "3:30:52",
+   "summary": "Saturday evening satsang of 28 November 2026 on the SaiSEEkers channel. After the nitya prarthana and Sai Baba namam, Sri Babuji speaks in English — first on working for causes and choosing one goal that triggers love in the heart, with service to humanity in his own limited way (education, livelihood, freeing people from superstition), then in a long question-and-answer on the Sadguru as a mirror: the Guru does not bring something out from inside, he only reflects what is already there, like a mirror showing one's own face, and a perfect mirror is unaffected by what it reflects. He speaks of his own experience of Poondi Swami as his mirror, and of Baba's look as a mother's first look at her newborn child. After namam, he explains the meaning of the aarti in English, then the aarti is sung, followed by namam and a devotional song with Shirdi footage.",
+   "topics": [
+    {
+     "ts": "00:22:11",
+     "sec": 1331,
+     "text": "Nitya prarthana in Telugu, then Sai Baba namam (captions begin mid-prarthana; the Telugu portions are garbled in the en track; on-screen Telugu slide at 00:25 shows the Arunachala Padikam in its Sai form)"
+    },
+    {
+     "ts": "01:04:33",
+     "sec": 3873,
+     "text": "(In English) \"Good evening\" — working for all kinds of causes: \"Whatever you can do, do. Do it! Don't simply go on chit chatting and discussing and getting worried about it\" (wording from the on-screen subtitles)"
+    },
+    {
+     "ts": "01:05:12",
+     "sec": 3912,
+     "text": "One goal — choose the goal that triggers love in your heart and makes you happy; other goals only if they complement it"
+    },
+    {
+     "ts": "01:05:52",
+     "sec": 3952,
+     "text": "Many ways to serve humanity, each in one's own way"
+    },
+    {
+     "ts": "01:07:07",
+     "sec": 4027,
+     "text": "His own way of serving — education, livelihood and jobs for people in need, and freeing people from superstition and blind tradition (captions partly garbled)"
+    },
+    {
+     "ts": "01:32:01",
+     "sec": 5521,
+     "text": "The Sadguru as mirror — happiness, not suffering, is the key; the Guru does not \"initiate a process\" to bring something out from inside: \"It's not that you are so deep that I have to put a bucket in order to bring up something\" (on-screen wording at 01:33)"
+    },
+    {
+     "ts": "01:33:25",
+     "sec": 5605,
+     "text": "The mirror only shows what is already there — \"if something is not so beautiful in you... you see it in the mirror\"; the moon and its dark spots"
+    },
+    {
+     "ts": "01:42:10",
+     "sec": 6130,
+     "text": "Baba gives hundreds of incidents daily to show where you are — \"we are blinded, we don't see it\""
+    },
+    {
+     "ts": "01:44:43",
+     "sec": 6283,
+     "text": "(His own experience) Poondi Swami as his mirror — \"The same. Then he was my mirror! When nobody was there, I am alone, this is my mirror, I see only me in there\" (on-screen wording)"
+    },
+    {
+     "ts": "01:45:33",
+     "sec": 6333,
+     "text": "A perfect mirror is not affected — \"it can show any number of objects... If you see a black object, will the mirror take the blackness?\""
+    },
+    {
+     "ts": "01:48:02",
+     "sec": 6482,
+     "text": "The active mirror — the Sadguru tries to make you better because he sees you as part of himself; \"he's choiceless but he loves us\""
+    },
+    {
+     "ts": "01:49:40",
+     "sec": 6580,
+     "text": "Baba's look — \"just like a mother who gives delivery to the child and immediately after the delivery when she looks at the child for the first time\" — that is how a Sadguru looks at and loves the whole creation"
+    },
+    {
+     "ts": "01:51:27",
+     "sec": 6687,
+     "text": "Sai Baba namam (captions garbled)"
+    },
+    {
+     "ts": "02:19:39",
+     "sec": 8379,
+     "text": "(In English) The meaning of the aarti about to be performed — \"Lord Sainath, take care of us, thy children, by always keeping thy gracious eye on us\" (on-screen slide confirms the opening)"
+    },
+    {
+     "ts": "02:21:00",
+     "sec": 8460,
+     "text": "Aarti singing (captions garbled; captions continue to 03:23:41)"
+    },
+    {
+     "ts": "03:02:37",
+     "sec": 10957,
+     "text": "Devotional song (captions garbled; words unclear) with Shirdi Samadhi Mandir footage (on screen at 03:05)"
+    }
+   ],
+   "keywords": [
+    "November 28 2026",
+    "Saturday satsang",
+    "SaiSEEkers",
+    "evening satsang",
+    "nitya prarthana",
+    "Arunachala Padikam",
+    "Sai Baba namam",
+    "one goal",
+    "social service",
+    "education",
+    "livelihood",
+    "superstition",
+    "Sadguru as mirror",
+    "mirror",
+    "Poondi Swami",
+    "Baba's look",
+    "mother",
+    "aarti meaning",
+    "Lord Sainath",
+    "devotional song"
+   ],
+   "anchors": {
+    "baba": [
+     2050,
+     "Baba,"
+    ],
+    "evening": [
+     3873,
+     "Good evening. In uh that we had some time ago"
+    ],
+    "one": [
+     3912,
+     "What I advise people is a goal. Let let the goal should be one one goal"
+    ],
+    "goal": [
+     3912,
+     "What I advise people is a goal. Let let the goal should be one one goal"
+    ],
+    "social": [
+     3966,
+     "that I'm not having that awareness to the social injustices. I I know I am"
+    ],
+    "education": [
+     3995,
+     "done trying to help education. You can uh we can t some children. You"
+    ],
+    "livelihood": [
+     4036,
+     "and in in whatever they give always trying to show some livelihood to people"
+    ],
+    "superstition": [
+     4084,
+     "superstition blind tradition"
+    ],
+    "look": [
+     4341,
+     "whenever I look at his picture I feel like just looking at him I said he was"
+    ],
+    "mirror": [
+     5605,
+     "need for somebody to show it. He act just act like a mirror. It is not that"
+    ],
+    "mother": [
+     5609,
+     "the mother shows you. You see it in the mirror."
+    ],
+    "sai": [
+     6705,
+     "Sai Baba, Sai Baba."
+    ],
+    "meaning": [
+     8379,
+     "Let us understand and grasp the meaning of arti which we are about to perform."
+    ],
+    "lord": [
+     8385,
+     "Lord Sinat take care of us. Thy children by always keeping thy gracious eye on"
+    ]
+   },
+   "spoken": {
+    "saba": [
+     2814,
+     "Saba"
+    ],
+    "mighty": [
+     8950,
+     "mighty"
+    ],
+    "high": [
+     9272,
+     "High"
+    ],
+    "might": [
+     7924,
+     "you might"
+    ],
+    "mama": [
+     2421,
+     "mama."
+    ],
+    "speech": [
+     3481,
+     "speech. Foreign foreign foreign speech."
+    ],
+    "yeah": [
+     2358,
+     "Ah yeah."
+    ],
+    "sguru": [
+     1336,
+     "sguru s maharaj"
+    ],
+    "daddy": [
+     9004,
+     "daddy."
+    ],
+    "higher": [
+     8105,
+     "higher level."
+    ],
+    "subject": [
+     5680,
+     "value in the subject. You that is more and while striving to get"
+    ],
+    "want": [
+     3896,
+     "discussing and getting worried about anything that you want to do."
+    ],
+    "list": [
+     5849,
+     "you make a to list you remember today I want to do tomorrow I want to do this"
+    ],
+    "more": [
+     3940,
+     "Choose that and stick to it and try to focus more on and there will be so some"
+    ],
+    "hallelujah": [
+     6972,
+     "baba. Hallelujah."
+    ],
+    "sab": [
+     2394,
+     "Sab."
+    ],
+    "surface": [
+     6235,
+     "and not the contact. &gt;&gt; What is on our surface that you see"
+    ],
+    "papa": [
+     8945,
+     "papa."
+    ],
+    "forch": [
+     1366,
+     "forch."
+    ],
+    "trying": [
+     3962,
+     "my own limited way. I'm trying to do it. Don't think"
+    ],
+    "tidy": [
+     6017,
+     "you want to make it clean, tidy, beautiful."
+    ],
+    "intrinsic": [
+     5674,
+     "Don't try to see the intrinsic value on the object. Try to explore the intrinsic"
+    ],
+    "hey": [
+     2446,
+     "Heat. Hey, Heat."
+    ],
+    "doing": [
+     3957,
+     "to human beings for their welfare in their own way. That way I'm doing it in"
+    ],
+    "doesn": [
+     4115,
+     "not a small thing because it's empty even cash also doesn't really it remains"
+    ],
+    "change": [
+     5791,
+     "actually change the subject by by that focus."
+    ],
+    "tapas": [
+     4448,
+     "he's doing tapas in Himalayas on whom he is doing tapas because what"
+    ],
+    "forchech": [
+     1395,
+     "forchech."
+    ],
+    "covered": [
+     5815,
+     "&gt;&gt; Is it actually who we are covered over? &gt;&gt; Not covered. Nothing is covered."
+    ],
+    "belongingness": [
+     4382,
+     "a sense of belongingness was there that was my first experience"
+    ],
+    "also": [
+     3923,
+     "related to it, then we can have those goals also. But any goal which takes our"
+    ],
+    "got": [
+     4518,
+     "got attracted to him without any knowledge about him. I got a"
+    ],
+    "looking": [
+     4341,
+     "whenever I look at his picture I feel like just looking at him I said he was"
+    ],
+    "god": [
+     7484,
+     "baba. Oh god."
+    ],
+    "even": [
+     4073,
+     "not boasting myself even to one at least without"
+    ],
+    "try": [
+     3940,
+     "Choose that and stick to it and try to focus more on and there will be so some"
+    ],
+    "anything": [
+     3896,
+     "discussing and getting worried about anything that you want to do."
+    ],
+    "know": [
+     3966,
+     "that I'm not having that awareness to the social injustices. I I know I am"
+    ],
+    "used": [
+     4394,
+     "and I was a boy there's a photo in our house and I used to ask my grandmother"
+    ],
+    "fore": [
+     3607,
+     "Fore!"
+    ]
+   },
+   "phon": {}
+  },
+  {
+   "id": "1UvIZpAWR2E",
+   "title": "Sri Sai Baba Satsang - Nov 28 -2026 Satsang Morning Session",
+   "lang": "telugu",
+   "channel": "SaiSEEkers",
+   "date": "2026-11-28",
+   "duration": "2:33:42",
+   "summary": "Saturday morning satsang of 28 November 2026 on the SaiSEEkers channel. No captions were available on YouTube at the time of filing, so no transcript could be made; this file records what could be verified — the title, timing, and sampled frames. Frames at 00:20 and 01:00 show Shirdi Samadhi Mandir footage; a frame at 02:00 shows a Telugu discourse slide on self-praise (atma-stuti) and speaking ill of others (para-ninda), with an anecdote of a pandit at a feast angered at receiving the same ten-rupee honorarium as another. The file will be enriched with a full transcript when captions appear.",
+   "topics": [
+    {
+     "ts": "00:20:00",
+     "sec": 1200,
+     "text": "Shirdi Samadhi Mandir footage (sampled frame; no on-screen text)"
+    },
+    {
+     "ts": "01:00:00",
+     "sec": 3600,
+     "text": "Shirdi Samadhi Mandir footage (sampled frame; no on-screen text)"
+    },
+    {
+     "ts": "02:00:00",
+     "sec": 7200,
+     "text": "Telugu discourse slide — self-praise (atma-stuti) and speaking ill of others (para-ninda); the pandit angered at receiving the same ten-rupee honorarium as another at a feast"
+    }
+   ],
+   "keywords": [
+    "November 28 2026",
+    "Saturday satsang",
+    "SaiSEEkers",
+    "morning satsang",
+    "Shirdi",
+    "Samadhi Mandir",
+    "self-praise",
+    "criticizing others",
+    "atma-stuti",
+    "para-ninda"
    ],
    "anchors": {},
    "spoken": {},
