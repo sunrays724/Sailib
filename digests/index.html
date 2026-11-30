@@ -25653,35 +25653,26 @@ function renderCollection(col){
   var title = col.name;
   var html = '<h1 class="dig-title">' + esc(title) + '</h1>';
   html += '<p class="group-sub">' + esc(col.desc) + '</p>';
-  /* collapsed collections keep their archive behavior */
+  /* Satsang Reviews and Saints list their items directly — no hop to a
+     separate archive page. */
   if (col.collapsed === "satsang") {
-    /* full-length satsangs live in their own collection — keep them out of
-       the latest pick and the count here */
+    /* the collection IS the full list — first 10, then "View 10 more" in
+       place. Full-length satsangs live in their own collection — keep them
+       out of this list and its count. */
     var rl = (DIGESTS.readalongs || []).filter(function(d){ return !isFullLength(d); }).slice().reverse(); /* newest first */
-    var latest = rl[0];
-    if (latest) {
-      var s = digestHash("readalong", latest.name);
-      html += '<article class="point archive-card"><h3><a href="#' + s + '" target="_self">' + esc(latest.name) + '</a></h3>' +
-        '<p>' + esc(latest.summary || "") + '</p></article>';
-    }
-    html += '<p class="archive-link" style="text-align:center"><a href="#satsang-archive" target="_self">View all ' + rl.length + ' satsang reviews &rarr;</a></p>';
+    html += paginatedArchiveHtml("readalong", rl, "satsang reviews");
     return html;
   }
   if (col.collapsed === "saints") {
+    /* only 11 saints — list them all directly, no archive hop */
     var st = DIGESTS.saints || [];
-    var firstSaint = st[0];
-    if (firstSaint) {
-      var ss = digestHash("saint", firstSaint.name);
-      html += '<article class="point archive-card"><h3><a href="#' + ss + '" target="_self">' + esc(firstSaint.name) + '</a></h3>' +
-        '<p>' + esc(firstSaint.summary || "") + '</p></article>';
-    }
-    html += '<p class="archive-link" style="text-align:center"><a href="#saints-archive" target="_self">View all ' + st.length + ' saints &rarr;</a></p>';
+    st.forEach(function(d){
+      html += archiveCardHtml("saint", d.name, d.summary);
+    });
     /* also list wordplay/laughter directly */
     ["wordplay","laughter"].forEach(function(kind){
       digestsByKind(kind).forEach(function(d){
-        var h = digestHash(kind, d.name);
-        html += '<article class="point archive-card"><h3><a href="#' + h + '" target="_self">' + esc(d.name) + '</a></h3>' +
-          '<p>' + esc(d.summary || "") + '</p></article>';
+        html += archiveCardHtml(kind, d.name, d.summary);
       });
     });
     return html;
@@ -26496,15 +26487,12 @@ function renderCluster(c, canonical){
 
 /* ---------- satsang reviews archive sub-page ---------- */
 function renderSatsangArchive(){
-  /* full-length satsangs live in their own collection, not the archive */
+  /* the old archive route renders the same paginated list as the collection
+     page, so old links and bookmarks land on the same view */
   var items = DIGESTS.readalongs.filter(function(d){ return !isFullLength(d); }).slice().reverse(); /* newest first */
   var html = '<h1 class="dig-title">All Satsang Reviews</h1>';
   html += '<p class="group-sub">' + items.length + ' weekly satsang reviews &mdash; newest first. Tap one to open it.</p>';
-  items.forEach(function(d){
-    var s = digestHash("readalong", d.name);
-    html += '<article class="point archive-card"><h3><a href="#' + s + '" target="_self">' + esc(d.name) + '</a></h3>' +
-      '<p>' + esc(d.summary || "") + '</p></article>';
-  });
+  html += paginatedArchiveHtml("readalong", items, "satsang reviews");
   return html;
 }
 
@@ -26514,9 +26502,7 @@ function renderSaintsArchive(){
   var html = '<h1 class="dig-title">All Saints</h1>';
   html += '<p class="group-sub">' + items.length + ' saint digests &mdash; tap one to open it.</p>';
   items.forEach(function(d){
-    var s = digestHash("saint", d.name);
-    html += '<article class="point archive-card"><h3><a href="#' + s + '" target="_self">' + esc(d.name) + '</a></h3>' +
-      '<p>' + esc(d.summary || "") + '</p></article>';
+    html += archiveCardHtml("saint", d.name, d.summary);
   });
   return html;
 }
