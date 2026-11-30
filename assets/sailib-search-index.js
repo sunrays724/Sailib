@@ -4639,7 +4639,8 @@ window.SAILIB_SEARCH_INDEX = {
     "2005",
     "English",
     "Telugu translation",
-    "satsang"
+    "satsang",
+    "Varunachalam"
    ],
    "anchors": {},
    "spoken": {},
@@ -4979,7 +4980,8 @@ window.SAILIB_SEARCH_INDEX = {
     "Baba Datta",
     "karma yoga",
     "saburi",
-    "patience"
+    "patience",
+    "Varunachalam"
    ],
    "anchors": {
     "baba": [
