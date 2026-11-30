@@ -1,6 +1,6 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-11-29 06:00 UTC",
+  "generated_at": "2026-11-30 08:26 UTC",
   "video_count": 807,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
@@ -688,12 +688,87 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "Unknown",
    "duration": "Unknown",
-   "summary": "Captions unavailable for this video (YouTube blocked the caption download).",
+   "summary": "Sri Babuji's satsang at Shirdi on 17 January 1998 (English with Telugu translation, 52:32). A question-and-answer session covering distraction and focus, what you love is the love Baba triggers, initiation and fear, the child and the anchor, the first memory — the memory of one's own existence, Baba buried according to Muslim tradition, and the real “I” — chanting as self-inquiry with the outer Guru first.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[Captions unavailable]"
+     "text": "Distraction — two types"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "The essential focus depends on main interest and goal"
+    },
+    {
+     "ts": "00:03",
+     "sec": 180,
+     "text": "“I love you Baba” — what you love is the love He triggers"
+    },
+    {
+     "ts": "00:06",
+     "sec": 360,
+     "text": "The coffee analogy"
+    },
+    {
+     "ts": "00:08",
+     "sec": 480,
+     "text": "Initiation — and fear comes from love"
+    },
+    {
+     "ts": "00:10",
+     "sec": 600,
+     "text": "The child and the anchor — security transforms fear"
+    },
+    {
+     "ts": "00:14",
+     "sec": 840,
+     "text": "“Why fear when I am here?”"
+    },
+    {
+     "ts": "00:19",
+     "sec": 1140,
+     "text": "The branch analogy — the weak branch and the stronger branch"
+    },
+    {
+     "ts": "00:22",
+     "sec": 1320,
+     "text": "The tortoise in Dwarkamai"
+    },
+    {
+     "ts": "00:24",
+     "sec": 1440,
+     "text": "Why Baba’s photo faces south"
+    },
+    {
+     "ts": "00:30",
+     "sec": 1800,
+     "text": "The first memory — memory of my own existence"
+    },
+    {
+     "ts": "00:31",
+     "sec": 1860,
+     "text": "Baba buried according to Muslim tradition — cremation vs burial"
+    },
+    {
+     "ts": "00:36",
+     "sec": 2160,
+     "text": "Love returns — the trigger, the blank, and changing needs"
+    },
+    {
+     "ts": "00:41",
+     "sec": 2460,
+     "text": "Ramana Maharshi’s formless reality vs the jargon"
+    },
+    {
+     "ts": "00:44",
+     "sec": 2640,
+     "text": "Be open to others’ devotional forms"
+    },
+    {
+     "ts": "00:48",
+     "sec": 2880,
+     "text": "The real “I” — chanting as self-inquiry — the outer Guru first"
     }
    ],
    "keywords": [
@@ -701,10 +776,214 @@ window.SAILIB_SEARCH_INDEX = {
     "1998",
     "Shirdi",
     "Babuji",
-    "Satsang"
+    "Satsang",
+    "first memory",
+    "Sai-inquiry",
+    "Ramana Maharshi",
+    "Dwarkamai",
+    "fear",
+    "love"
    ],
-   "anchors": {},
-   "spoken": {},
+   "anchors": {
+    "love": [
+     175,
+     "of focus to the object of your love"
+    ],
+    "sai": [
+     269,
+     "cyborg at all it seems as if that you are loving sai"
+    ],
+    "satsang": [
+     450,
+     "at one time you not feel so much here than sitting in satsang and another day"
+    ],
+    "fear": [
+     556,
+     "fear comes because with the sense of loss of something"
+    ],
+    "first": [
+     1828,
+     "we have first memory the child the time when the child becomes conscious"
+    ],
+    "memory": [
+     1828,
+     "we have first memory the child the time when the child becomes conscious"
+    ],
+    "ramana": [
+     2521,
+     "have to do with when when ramana maharshi talks about"
+    ],
+    "maharshi": [
+     2521,
+     "have to do with when when ramana maharshi talks about"
+    ],
+    "inquiry": [
+     2697,
+     "what is the connection between my inquiry and that"
+    ]
+   },
+   "spoken": {
+    "fears": [
+     598,
+     "in all the fears at various levels you know even in our daily life"
+    ],
+    "fire": [
+     1476,
+     "conventional architecture the fire has to be"
+    ],
+    "your": [
+     171,
+     "actually you need and actually what even though your lack"
+    ],
+    "sit": [
+     46,
+     "watch tv or you want to sit here in sunset"
+    ],
+    "fulfillment": [
+     264,
+     "i always say that you only surrender to your own sense of fulfillment and not to"
+    ],
+    "basic": [
+     162,
+     "what i try to do is i'll write the basic level what are the emotions that are"
+    ],
+    "used": [
+     1347,
+     "this yeah you see this yeah that stone used to be there and the spot where the"
+    ],
+    "ritual": [
+     2000,
+     "hindu tradition is based on the vedic ritual"
+    ],
+    "concepts": [
+     1169,
+     "our old beliefs are our concepts are the other branch and which that we are"
+    ],
+    "facing": [
+     1625,
+     "he is facing all directions and he is there that is that was his"
+    ],
+    "people": [
+     484,
+     "could you talk about initiation and do you initiate people"
+    ],
+    "only": [
+     111,
+     "these can only solve they slowly remove that habitual destruction"
+    ],
+    "may": [
+     54,
+     "and when you are trying to listen to it suddenly the thoughts will go or you may"
+    ],
+    "sense": [
+     264,
+     "i always say that you only surrender to your own sense of fulfillment and not to"
+    ],
+    "also": [
+     158,
+     "even the surface distraction will also be removed"
+    ],
+    "north": [
+     1686,
+     "north in the north north and south direction facing south"
+    ],
+    "level": [
+     31,
+     "the distraction is of two types the distraction on the surface level"
+    ],
+    "vedic": [
+     2000,
+     "hindu tradition is based on the vedic ritual"
+    ],
+    "becomes": [
+     152,
+     "is intensified and the emotion becomes stronger then even without any practice"
+    ],
+    "surface": [
+     31,
+     "the distraction is of two types the distraction on the surface level"
+    ],
+    "now": [
+     393,
+     "coffee and you may take it twice or twice that 10 times a day now it is very"
+    ],
+    "personality": [
+     629,
+     "because it doesn't the personality doesn't unfold grow easily"
+    ],
+    "though": [
+     71,
+     "there are so many distractions to the activity even though our interest"
+    ],
+    "don": [
+     190,
+     "stays if you're really interested in something you don't get even asleep"
+    ],
+    "doesn": [
+     298,
+     "if it doesn't give you that happiness you know him"
+    ],
+    "come": [
+     203,
+     "things come and distracting"
+    ],
+    "monk": [
+     1892,
+     "and even according to the hindu traditions a monk a sannyasi"
+    ],
+    "experience": [
+     474,
+     "and you experience it"
+    ],
+    "some": [
+     398,
+     "cold now you need some warmth the need for"
+    ],
+    "any": [
+     152,
+     "is intensified and the emotion becomes stronger then even without any practice"
+    ],
+    "about": [
+     129,
+     "and whenever that i talk in the substance i talk about that only"
+    ],
+    "happens": [
+     50,
+     "you are very much interested in it but what happens is when you sit here"
+    ],
+    "more": [
+     401,
+     "stimulation and warmth is more now now you always love to have a cup of"
+    ],
+    "need": [
+     171,
+     "actually you need and actually what even though your lack"
+    ],
+    "parental": [
+     787,
+     "what they lose is the parental love and the parental security"
+    ],
+    "like": [
+     105,
+     "practicing something like a concentration or a meditation or"
+    ],
+    "things": [
+     133,
+     "because the other things that are rampant in the market"
+    ],
+    "something": [
+     39,
+     "for instance you are interested to do something"
+    ],
+    "already": [
+     325,
+     "we only love what he triggers in you because you already allow this because"
+    ],
+    "cup": [
+     401,
+     "stimulation and warmth is more now now you always love to have a cup of"
+    ]
+   },
    "phon": {}
   },
   {
@@ -4626,12 +4905,82 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "2021-07-30",
    "duration": "1:05:38",
-   "summary": "Captions unavailable for this video (YouTube blocked the caption download).",
+   "summary": "Sri Babuji's satsang at Tiruvannamalai on 26 October 2005 (English with Telugu translation, 1:05:38). A question-and-answer session covering why Baba is associated with Datta, karma yoga and nishkama karma, love as expression, the empty bowl and offering the head on the palms, Saipatham as a way of life, aparigraha and zero gravity, smarana and Arunachala, and Baba's saburi — His persistent patience, always waiting for us.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[Captions unavailable]"
+     "text": "Baba and Datta — “He gave it to me!”"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "What is karma yoga? — nishkama karma"
+    },
+    {
+     "ts": "00:02",
+     "sec": 120,
+     "text": "Work as an expression of love"
+    },
+    {
+     "ts": "00:06",
+     "sec": 360,
+     "text": "Connect with the guru within"
+    },
+    {
+     "ts": "00:08",
+     "sec": 480,
+     "text": "Love must be expressed, or it withers"
+    },
+    {
+     "ts": "00:10",
+     "sec": 600,
+     "text": "The empty bowl — offer the head on the palms"
+    },
+    {
+     "ts": "00:15",
+     "sec": 900,
+     "text": "Saipatham — a way of life, not an organisation"
+    },
+    {
+     "ts": "00:17",
+     "sec": 1020,
+     "text": "Forgetting oneself — the dance that crushes the ego"
+    },
+    {
+     "ts": "00:21",
+     "sec": 1260,
+     "text": "Zero gravity — aparigraha"
+    },
+    {
+     "ts": "00:23",
+     "sec": 1380,
+     "text": "Renunciation is gain, not loss"
+    },
+    {
+     "ts": "00:25",
+     "sec": 1500,
+     "text": "Rasa — seeing beauty everywhere"
+    },
+    {
+     "ts": "00:33",
+     "sec": 1980,
+     "text": "Brahman — unendingly unfolding"
+    },
+    {
+     "ts": "00:39",
+     "sec": 2340,
+     "text": "Expand the happiness you have — smarana and Arunachala — nishkama karma"
+    },
+    {
+     "ts": "00:53",
+     "sec": 3180,
+     "text": "The sense of achievement kills efficiency"
+    },
+    {
+     "ts": "00:59",
+     "sec": 3540,
+     "text": "Poondi Swami — happiness nothing can disturb; Baba’s saburi"
     }
    ],
    "keywords": [
@@ -4640,10 +4989,206 @@ window.SAILIB_SEARCH_INDEX = {
     "English",
     "Telugu translation",
     "satsang",
-    "Varunachalam"
+    "Varunachalam",
+    "karma yoga",
+    "saburi",
+    "Datta",
+    "aparigraha",
+    "smarana",
+    "Arunachala"
    ],
-   "anchors": {},
-   "spoken": {},
+   "anchors": {
+    "karma": [
+     98,
+     "i have a question about karma yoga um it's said that"
+    ],
+    "yoga": [
+     98,
+     "i have a question about karma yoga um it's said that"
+    ],
+    "varunachalam": [
+     771,
+     "explaining it the other day in varunachalam my thing and then the next day"
+    ],
+    "satsang": [
+     1333,
+     "he satsang"
+    ],
+    "aparigraha": [
+     1400,
+     "aparigraha in this path one should not even vaguely"
+    ],
+    "arunachala": [
+     2479,
+     "just like the name of arunachala figured at that time"
+    ],
+    "saburi": [
+     3898,
+     "so he is full of saburi"
+    ]
+   },
+   "spoken": {
+    "even": [
+     196,
+     "the desire even to acknowledge"
+    ],
+    "magazine": [
+     917,
+     "the magazine is also associated in that sense"
+    ],
+    "complete": [
+     1109,
+     "everything and when they come rushing there what happens complete the"
+    ],
+    "people": [
+     10,
+     "it's not associated with something people associate with him with"
+    ],
+    "doing": [
+     127,
+     "no desire in doing the work then what is the motivation actually for"
+    ],
+    "one": [
+     104,
+     "one of the gita's great contributions is the idea of nishkama karma"
+    ],
+    "name": [
+     928,
+     "and they wanted a name for the magazine i would named it cyprus"
+    ],
+    "your": [
+     49,
+     "and what is your feeling your opinion about the"
+    ],
+    "also": [
+     83,
+     "associated with all the beings and that quran was not also an exception"
+    ],
+    "get": [
+     190,
+     "and get into that group do something they do it without being"
+    ],
+    "result": [
+     2843,
+     "meant by it thinking about the result that is what he said people interpret it"
+    ],
+    "something": [
+     10,
+     "it's not associated with something people associate with him with"
+    ],
+    "itself": [
+     255,
+     "then the love expresses itself purely and when it doesn't apply to the"
+    ],
+    "other": [
+     61,
+     "as he was associated with many other things"
+    ],
+    "things": [
+     61,
+     "as he was associated with many other things"
+    ],
+    "run": [
+     355,
+     "we can't run after baba so somehow we have to connect with baba"
+    ],
+    "becomes": [
+     308,
+     "their whole life becomes like that not their compartmental"
+    ],
+    "perfect": [
+     2018,
+     "brahmana is absolute what is perfect brahman is"
+    ],
+    "time": [
+     312,
+     "from this time to that time i will commit myself to"
+    ],
+    "about": [
+     49,
+     "and what is your feeling your opinion about the"
+    ],
+    "everything": [
+     330,
+     "everything in the life should become an expression of that"
+    ],
+    "see": [
+     715,
+     "this antibody empty is this only it is the only thing that we can see"
+    ],
+    "mind": [
+     646,
+     "character weakness of mind weakness of resolve"
+    ],
+    "give": [
+     43,
+     "himself give grounds for that association"
+    ],
+    "principle": [
+     1385,
+     "is that a principle that we should also you should also follow to some extent"
+    ],
+    "walk": [
+     405,
+     "more confident feeling baba in every walk of life never"
+    ],
+    "want": [
+     153,
+     "people come they want to write something but"
+    ],
+    "try": [
+     231,
+     "try to draw their attention to what they have done the small things that they"
+    ],
+    "make": [
+     145,
+     "what i have been trying to make people do here around me"
+    ],
+    "only": [
+     425,
+     "external expression of the internal run if you don't run inside and only run"
+    ],
+    "know": [
+     376,
+     "i'm i'm wondering you know if there are other ways to"
+    ],
+    "expressions": [
+     1693,
+     "ah if you can be able to try to see that all the scriptures are the expressions"
+    ],
+    "aspect": [
+     1542,
+     "try to see that aspect of it it is our training it is our patterns"
+    ],
+    "artist": [
+     1757,
+     "they're all artists they call even the divine the god is also an artist a"
+    ],
+    "perfection": [
+     1838,
+     "he sees something imperfection and a perfection also"
+    ],
+    "cyprus": [
+     928,
+     "and they wanted a name for the magazine i would named it cyprus"
+    ],
+    "whatever": [
+     167,
+     "that is what i always do whatever you like but as an expression of your love"
+    ],
+    "happy": [
+     2347,
+     "you are happy"
+    ],
+    "express": [
+     478,
+     "day to achieve this a small change you want to express your"
+    ],
+    "own": [
+     642,
+     "i become more and more aware of my own weakness weakness of"
+    ]
+   },
    "phon": {}
   },
   {
@@ -4996,6 +5541,10 @@ window.SAILIB_SEARCH_INDEX = {
      105,
      "i have a question about karma yoga um"
     ],
+    "varunachalam": [
+     777,
+     "i think i was explaining it the other day in varunachalam my thing"
+    ],
     "satsang": [
      3269,
      "what guruji has said in that uh satsang then you give a lecture he said that"
@@ -5018,13 +5567,13 @@ window.SAILIB_SEARCH_INDEX = {
      200,
      "do something they do it without being the desire even the acknowledge"
     ],
-    "magazine": [
-     924,
-     "the magazine is also associated in that sense"
-    ],
     "people": [
      17,
      "it's not associated with that people associate with him"
+    ],
+    "one": [
+     111,
+     "one of the gita's great contributions"
     ],
     "empty": [
      694,
@@ -5038,13 +5587,9 @@ window.SAILIB_SEARCH_INDEX = {
      92,
      "and that was not also an exception he was also"
     ],
-    "one": [
-     111,
-     "one of the gita's great contributions"
-    ],
-    "brahman": [
-     2017,
-     "people say brahman means complete absolute"
+    "magazine": [
+     924,
+     "the magazine is also associated in that sense"
     ],
     "complete": [
      1933,
@@ -5054,9 +5599,9 @@ window.SAILIB_SEARCH_INDEX = {
      43,
      "no there's no basis from baba's side in his life for that"
     ],
-    "perfection": [
-     1818,
-     "it should be there also that that sense of perfection that"
+    "brahman": [
+     2017,
+     "people say brahman means complete absolute"
     ],
     "doing": [
      134,
@@ -5066,10 +5611,6 @@ window.SAILIB_SEARCH_INDEX = {
      2850,
      "by it thinking about the result"
     ],
-    "name": [
-     935,
-     "and they wanted a name for the magazine i would named it cyborg"
-    ],
     "get": [
      197,
      "get into that group"
@@ -5078,21 +5619,29 @@ window.SAILIB_SEARCH_INDEX = {
      56,
      "and what is your feeling your opinion about the"
     ],
-    "achievement": [
-     3220,
-     "of achievement sense of achievement"
+    "perfection": [
+     1818,
+     "it should be there also that that sense of perfection that"
+    ],
+    "name": [
+     935,
+     "and they wanted a name for the magazine i would named it cyborg"
     ],
     "itself": [
      262,
      "then the love expresses itself purely"
     ],
+    "something": [
+     160,
+     "people come they want to write something but"
+    ],
     "sense": [
      307,
      "is it then the sense of duty or is it an expression of love"
     ],
-    "something": [
-     160,
-     "people come they want to write something but"
+    "achievement": [
+     3220,
+     "of achievement sense of achievement"
     ],
     "run": [
      360,
@@ -5102,57 +5651,57 @@ window.SAILIB_SEARCH_INDEX = {
      315,
      "their whole life becomes like that not their compartmental"
     ],
-    "perfect": [
-     2025,
-     "brahman is absolute what is perfect brahman is"
-    ],
     "other": [
      68,
      "as he was associated with many other things"
-    ],
-    "nishkama": [
-     115,
-     "is the idea of nishkama karma"
     ],
     "make": [
      152,
      "what i have been trying to make people do here on me"
     ],
+    "perfect": [
+     2025,
+     "brahman is absolute what is perfect brahman is"
+    ],
     "everything": [
      337,
      "everything in the life should become expression of that"
-    ],
-    "unfolding": [
-     2034,
-     "perfect it is unendingly unfolding growing"
     ],
     "try": [
      238,
      "try to draw their attention to what they have done the small things that they"
     ],
-    "walk": [
-     411,
-     "is making it more and more country feeling baba in every walk of life never"
-    ],
-    "mind": [
-     652,
-     "of character weakness of mind weakness"
-    ],
-    "principle": [
-     1386,
-     "that principle"
+    "about": [
+     56,
+     "and what is your feeling your opinion about the"
     ],
     "time": [
      319,
      "from this time to that time i will commit myself to my sadhguru from this"
     ],
-    "about": [
-     56,
-     "and what is your feeling your opinion about the"
+    "mind": [
+     652,
+     "of character weakness of mind weakness"
     ],
     "give": [
      48,
      "so he he didn't uh himself give"
+    ],
+    "principle": [
+     1386,
+     "that principle"
+    ],
+    "unfolding": [
+     2034,
+     "perfect it is unendingly unfolding growing"
+    ],
+    "walk": [
+     411,
+     "is making it more and more country feeling baba in every walk of life never"
+    ],
+    "nishkama": [
+     115,
+     "is the idea of nishkama karma"
     ],
     "see": [
      1165,
@@ -5162,13 +5711,13 @@ window.SAILIB_SEARCH_INDEX = {
      1700,
      "if you can be able to try to see that all the scriptures are the expressions"
     ],
-    "artist": [
-     1769,
-     "also an artist a kawihi"
-    ],
     "know": [
      385,
      "you know if if there are other ways to connect"
+    ],
+    "artist": [
+     1769,
+     "also an artist a kawihi"
     ]
    },
    "phon": {}
@@ -5658,17 +6207,74 @@ window.SAILIB_SEARCH_INDEX = {
   {
    "id": "Wc9K8KMTwN4",
    "title": "22 October 2005, Tiruvannamalai - Sri Babuji's Satsang (Telugu)",
-   "lang": "english",
+   "lang": "telugu",
    "channel": "Sri Babuji",
    "date": "2021-11-18",
    "duration": "42:26",
-   "summary": "Captions are unavailable for this video, so no transcript could be generated. The video is \"22 October 2005, Tiruvannamalai - Sri Babuji's Satsang (Telugu),\" a Telugu satsang by Sri Babuji at Tiruvannamalai on 22 October 2005 (archival upload).",
-   "topics": [],
+   "summary": "The Telugu satsang Sri Babuji gave in Tiruvannamalai on 22 October 2005 — a complete question-and-answer in Sri Babuji's own words, shown as Telugu slides: \"Who is an avadhuta?\" — one who has shaken off rules by spiritual power; the dog; the death customs question — no lamp, no naivedyam for ten or eleven days; \"We don't need them\" — fear inside; first uplift your wife at home, then the world; \"Everything for me is Baba, everything is Baba\" — yet Vaastu, shanti, Jyotisham, Mrityunjaya homam?; Baba is all deities — worshipping Baba is worshipping all; Narada Bhakti Sutras — \"Ananya prema bhakti\"; upasana — the mind must take ONE form, else mental adultery; we stopped nothing — teertha, homa, Vaastu, Jyotisham; pativrata; Baba is path and goal — how are they one?; Das Ganu asks \"What is sakshatkaram?\" — \"Sa + akshatkaram\", appearing before the eyes; Mrs. Tarkhad feeds the dog first — \"He is in all beings\"; direct instruction versus dream instruction — how to co-relate?; \"You put your foot on two boats\"; one word, not two; aham versus ahankaram — \"I want this, I want that\"; words and jargon are only for passing exams; what do we need NOW? freedom from suffering — \"Know who you are\" (Ramana Maharshi's jijnasa, \"Who am I?\"); our self-enquiry is about others — jobs, salaries, pizza; first know what we NEED; He gives because He loves us — that is bhakti; 99% don't need mukti; anger and bad qualities — try and come closer; Baba fulfils what you need, when it is good for you; He gives with a seal; no guarantee, no warranty — \"Why should He fulfil your desires at all?\"; \"I will give you a kingdom\"; loving Him like parents and children — whether He is God or not (\"God is He, He is God\"; He is heaven, not heaven for me); love for Baba versus quality of life — asuya, dvesham, linked; gurubandhus — bandham only with Guruji, a gurubandhu is a trigger to talk of Guruji; \"Anandajeevanam Saipatham\" — a life of bliss is Saipatham; obstacles become stepping stones; and the closing — \"Whatever you ask, I keep giving\", desires become spiritual desires.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "\"Who is an avadhuta?\"; the dog; the death customs question; first uplift your wife at home"
+    },
+    {
+     "ts": "05:00",
+     "sec": 300,
+     "text": "\"Everything for me is Baba\" — yet Vaastu, shanti, Jyotisham, Mrityunjaya homam?; Baba is all deities"
+    },
+    {
+     "ts": "10:00",
+     "sec": 600,
+     "text": "Narada Bhakti Sutras: \"Ananya prema bhakti\"; upasana — the mind must take one form"
+    },
+    {
+     "ts": "15:00",
+     "sec": 900,
+     "text": "We stopped nothing; pativrata; Baba is path and goal — how are they one?; Das Ganu asks \"What is sakshatkaram?\""
+    },
+    {
+     "ts": "20:00",
+     "sec": 1200,
+     "text": "Sakshatkaram in dhyana and in dreams; Mrs. Tarkhad feeds the dog first; direct versus dream instruction"
+    },
+    {
+     "ts": "25:00",
+     "sec": 1500,
+     "text": "\"You put your foot on two boats\"; aham and ahankaram; words are only for passing exams; what do we need NOW?"
+    },
+    {
+     "ts": "30:00",
+     "sec": 1800,
+     "text": "Our self-enquiry is about others; first know what we NEED; He gives because He loves us; 99% don't need mukti"
+    },
+    {
+     "ts": "35:00",
+     "sec": 2100,
+     "text": "He gives with a seal; no guarantee, no warranty; \"I will give you a kingdom\"; loving Him like parents and children; love and quality of life; gurubandhus"
+    },
+    {
+     "ts": "40:00",
+     "sec": 2400,
+     "text": "\"Anandajeevanam Saipatham\"; obstacles become stepping stones; the closing — desires become spiritual desires"
+    }
+   ],
    "keywords": [
     "Tiruvannamalai",
+    "Telugu",
+    "satsang",
     "2005",
-    "archival satsang",
-    "Telugu"
+    "Sri Babuji",
+    "avadhuta",
+    "ananya prema",
+    "upasana",
+    "sakshatkaram",
+    "Das Ganu",
+    "Tarkhad",
+    "Ramana Maharshi",
+    "Saipatham",
+    "gurubandhu",
+    "ananda"
    ],
    "anchors": {},
    "spoken": {},
@@ -16422,28 +17028,338 @@ window.SAILIB_SEARCH_INDEX = {
   {
    "id": "RBZTq_mdAog",
    "title": "29 May 2003, Tiruvannamalai - Sri Babuji's Satsang (Telugu) - Part 2",
-   "lang": "english",
+   "lang": "telugu",
    "channel": "Sri Babuji",
    "date": "2026-04-23",
    "duration": "41:26",
-   "summary": "Captions unavailable for this video (YouTube blocked the caption download).",
+   "summary": "Part 2 of the Telugu satsang Sri Babuji gave in Tiruvannamalai on 29 May 2003, continuing from yoga-samrajya: whether satsangs, ashrams and organisations bring us closer to Baba or take us away; prema and sharanagati, and meditating on Baba as ananda swarupam; how to test whether Baba really said a thing, by checking it against His general teaching; seeing Baba in every deity form at the kshetras; Ramana Maharshi's Arunachala poem adapted to Baba, the noose of grace that hangs the ego; vasanas and the easy way out through namam; desires as reflections of the vague ananda within; kshetras as sails on the boat of Saipatham; why Guruji comes to Tiruvannamalai; the Vichara Sagara story on theory versus practice; intense vasanas and the Kabir verse on guru first; exam ranks, sincere effort and the factors not in our hands; unfulfilled desires; and sadhana amid social duties — closing with the jai calls.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[Captions unavailable]"
+     "text": "Satsangs, ashrams, mandirs, organisations: do they bring us closer to Baba or take us away? The fixed point — yoga-samrajya, bliss without a shore"
+    },
+    {
+     "ts": "00:02",
+     "sec": 120,
+     "text": "Asking is not wrong; bearing blame — he who bears criticism is dear to Me"
+    },
+    {
+     "ts": "00:04",
+     "sec": 240,
+     "text": "Prema and sharanagati: we surrender because the ananda comes through Him; ananda swarupam"
+    },
+    {
+     "ts": "00:07",
+     "sec": 420,
+     "text": "Hypnotic effect vs pretence; namam — do we really do it? Check oneself"
+    },
+    {
+     "ts": "00:09",
+     "sec": 540,
+     "text": "Satcharitra: how to know whether Baba really said a thing — check it against His general teaching"
+    },
+    {
+     "ts": "00:12",
+     "sec": 720,
+     "text": "Seeing Baba in every deity form at the kshetras; Tukaram, Jnaneshwar, Annamayya"
+    },
+    {
+     "ts": "00:13",
+     "sec": 780,
+     "text": "Ramana Maharshi's Arunachala poem, adapted to Baba: the noose of grace that hangs the ego"
+    },
+    {
+     "ts": "00:14",
+     "sec": 840,
+     "text": "Vishaya vasanas: the easiest way out — Baba namam, His thought, parayana"
+    },
+    {
+     "ts": "00:15",
+     "sec": 900,
+     "text": "Baba's word: no need for yogas or shastras — yet what suits you is fine"
+    },
+    {
+     "ts": "00:16",
+     "sec": 960,
+     "text": "Baba's nature: each sees Him differently; the test is whether it brings love for Baba"
+    },
+    {
+     "ts": "00:17",
+     "sec": 1020,
+     "text": "Desires: reflections of the vague ananda within; coming to Baba, ananda comes without the old habits"
+    },
+    {
+     "ts": "00:18",
+     "sec": 1080,
+     "text": "Tattva darshan: the saints saw the tattva everywhere; temples and the form"
+    },
+    {
+     "ts": "00:20",
+     "sec": 1200,
+     "text": "Kshetras as sails on the boat of Saipatham; the guru is the centre, the link is obvious"
+    },
+    {
+     "ts": "00:23",
+     "sec": 1380,
+     "text": "Why Guruji comes to Tiruvannamalai: student days in Nellore, sixteen rupees, a familiar place"
+    },
+    {
+     "ts": "00:26",
+     "sec": 1560,
+     "text": "The Vichara Sagara story: theory vs practice; hypocrisy is the hard part; with a guru there is no problem"
+    },
+    {
+     "ts": "00:28",
+     "sec": 1680,
+     "text": "Intense vasanas: pray, stay in His sannidhi, go to Shirdi, sit in Dwarakamayi; Kabir — guru first"
+    },
+    {
+     "ts": "00:30",
+     "sec": 1800,
+     "text": "Exam ranks: sincere effort is ours; the X-factors are His; don't use Baba's name for laziness"
+    },
+    {
+     "ts": "00:35",
+     "sec": 2100,
+     "text": "Desires unfulfilled: don't leave Baba; the prayed boon and patience"
+    },
+    {
+     "ts": "00:37",
+     "sec": 2220,
+     "text": "Sadhana amid social duties: weddings and functions are fine; keep the concentration"
+    },
+    {
+     "ts": "00:39",
+     "sec": 2340,
+     "text": "What counts as sadhana: whatever reminds us of Baba and grows love for Him; the closing calls"
     }
    ],
    "keywords": [
-    "2003",
     "Tiruvannamalai",
-    "Babuji",
-    "Satsang",
-    "Telugu"
+    "2003",
+    "sharanagati",
+    "ananda swarupam",
+    "yoga-samrajya",
+    "Ramana Maharshi",
+    "Arunachala",
+    "vasanas",
+    "namam",
+    "desires",
+    "kshetras",
+    "Vichara Sagara",
+    "hypocrisy",
+    "Kabir",
+    "exam",
+    "sadhana",
+    "grace",
+    "Satcharitra"
    ],
    "anchors": {},
-   "spoken": {},
-   "phon": {}
+   "spoken": {
+    "ర్యాంక్": [
+     1817,
+     "మంచి ర్యాంక్ రాకపోతే మంచిది ఎట్లా అవుతుంది"
+    ],
+    "నిందలు": [
+     165,
+     "నిందలు భరించువాడు"
+    ],
+    "ఫాక్టర్స్": [
+     2160,
+     "నీకు ఎన్నో నీ చేతిలో లేనటువంటి ఎన్నో ఫాక్టర్స్ సహకరిస్తే తప్పితే నీకు ర్యాంక్"
+    ],
+    "తేలిక": [
+     1245,
+     "ఇది కొద్ది తేలిక మళల అందరిలోన బాబా చూడటం కష్టం రమణ"
+    ],
+    "స్వభావాన్ని": [
+     702,
+     "డైరెక్ట్ గా వచ్చి ఆయన స్వభావాన్ని అది ఎట్ట ఎవరికి వాళ్ళు చూసుకోవాంటే"
+    ],
+    "ఆనందం": [
+     73,
+     "అది చివరికంటే గమ్యం అన్నా ఒకటే తరువిలేని ఆనందం ఉన్నా ఒకటే యొక్క సామ్రాజ్యం అన్నా"
+    ],
+    "శరణాగతి": [
+     285,
+     "శనాగచందే మనకు స్థితి వస్తుందా ప్రేమిస్తేనే శరణాగతి చెంది"
+    ],
+    "ద్వారా": [
+     220,
+     "కుటుంబం ఉంది నిందలు వేయటం ద్వారా అతన్ని బాబాకి"
+    ],
+    "ఇలా": [
+     448,
+     "డాన్స్ తీసుక తీసుకోవడానికి మనం ఇక్కడ ఇలా ఉన్నామా లేదా"
+    ],
+    "ఆనందాన్ని": [
+     44,
+     "ఆయన చెప్పాడు ఆ యోగ సామ్రాజ్యాన్ని చరువు లేదా ఆనందాన్ని పొందినంత వరకు చేయాల్సింది"
+    ],
+    "అహంకారాన్ని": [
+     816,
+     "అహంకారాన్ని తీసేసి అహంకారాన్ని తీసేటంటే అది చావడానికి అది నాకు ఈ అహంకారాన్ని"
+    ],
+    "అస్పష్టంగా": [
+     317,
+     "అస్పష్టంగా ఉండేటువంటి ఈ ఆనందం అనేటువంటి ఆ స్ఫూర్తికి మనం ఎప్పుడూ శరణాగతి పొంది"
+    ],
+    "పోయినా": [
+     422,
+     "వాడుకు ఇంకొక ఇప్పుడు వచ్చింద కానీ ఇది పోయినా ఇంకొకటి టికెట్ ఉంటాడు"
+    ],
+    "లింకుడు": [
+     1378,
+     "మేము సార్ కోసం వచ్చాము. సార్ బాబాతో లింకుడు మేము సార్ లింకుడు కాబట్టి బాబాతో"
+    ],
+    "దర్శనమా": [
+     1002,
+     "దర్శనంలో దర్శనమా కాదా అని మాత్రం చూసుకోవాలి. అది ఆయన దర్శనమా లేకపోతే మన"
+    ],
+    "ఉండేదానికంటే": [
+     1459,
+     "ఇక్కడ ఉండేదానికంటే ఓ హైదరాబాద్ లోనో బాంబేలోనో పునాలోనో ఉండేదానికంటే ఒక"
+    ],
+    "బాబాకి": [
+     15,
+     "బాబాకి దగ్గర చేస్తున్నాయా దూరం చేస్తున్నాయా అని ఆలోచించు దగ్గర"
+    ],
+    "గురువు": [
+     118,
+     "ఎవరు గురువు దగ్గర కాడ తీరిపోయి మా ఊరికి దగ్గర చేయండి నన్ను అడగాలన్నా"
+    ],
+    "బాధ్యతలు": [
+     338,
+     "బాధ్యతలు నెరవేర్చున్నాడు నీ బాధ్యత నెరవేర్చుకోవడానికి"
+    ],
+    "కోరిక": [
+     125,
+     "అవసరం ఏమ లేదు నీకు డిగ్రీ కావాలని కోరిక ఉంటే చాలు ఆ కోరిక అన్నిటికంటే పెద్ద"
+    ],
+    "కోరికలు": [
+     365,
+     "కోరికలు అడగక్కర్లే ఆయన మన బాధ్యతలు తీర్చనక్కర్లే కానీ ఆయన యొక్క రూపం ఆయన"
+    ],
+    "పాయింట్": [
+     33,
+     "విషయం మనం తెలుసుకోవాల్సిన అవసరం లేదు. కానీ దీనికి ఒక ఎండ్ పాయింట్ ఉంది"
+    ],
+    "నామం": [
+     478,
+     "లేపగలవా ఎవరైనా అది అది వాడికి వాడికి వారికి వాడు తెలుసుకోవాల్సిందే నాకు నామం"
+    ],
+    "చూడటం": [
+     401,
+     "తెలియదు పాజిటివ్స్ పదే పదే మన మైండ్ చూడటం అనేది ఒకసారి పట్టేసే ద్వారా మనం"
+    ],
+    "రకంగా": [
+     244,
+     "ఇంకా బాబా మాటలు వేరే రకంగా చెప్పాలంటే ఆయన చెప్పలేదు కానీ ఈ మాటల్లో చెప్పలేదు"
+    ],
+    "చేతిలో": [
+     2160,
+     "నీకు ఎన్నో నీ చేతిలో లేనటువంటి ఎన్నో ఫాక్టర్స్ సహకరిస్తే తప్పితే నీకు ర్యాంక్"
+    ],
+    "నిద్రపోయేవాళ్ళు": [
+     470,
+     "దొంగ నిద్రపోవడం లాంటిదేమో హిపోస్ దొంగ నిద్రపోయేవాళ్ళు లేకపోతే గట్టి"
+    ],
+    "రమణ": [
+     779,
+     "అది మొట్టమొదటి ఇంకొక క్లారిఫికేషన్ అంటే అది నేను రాసింది కాదు అది రమణ మహర్షి"
+    ],
+    "గనుక": [
+     223,
+     "ఇష్టుడు చేస్తున్నాం గనుక మనకు ఆ పుణ్యం మనక వస్తది గా"
+    ],
+    "బేసిస్": [
+     1020,
+     "కాఫీ కావాలనే కోరిక బేసిస్ కాఫీ"
+    ],
+    "ఒక్కొక": [
+     1268,
+     "అనుగ్రహిస్తున్నాడు ఏది ఒక్కొక్కరికి ఒక్కొక రకంగా అది ఒక్కొక"
+    ],
+    "తీర్చలేదు": [
+     1986,
+     "ఆ కాబట్టి దీని వల్ల ఎందుకో మనకి ఎందుకు తీర్చలేదు"
+    ],
+    "సార్": [
+     412,
+     "ఎవరికైనా అది ఎలా సాధ్యం కరెక్ట్ సార్ కరెక్ట్ గా అయితే సాధ్యం"
+    ],
+    "చేయాల్సింది": [
+     44,
+     "ఆయన చెప్పాడు ఆ యోగ సామ్రాజ్యాన్ని చరువు లేదా ఆనందాన్ని పొందినంత వరకు చేయాల్సింది"
+    ],
+    "తత్వం": [
+     611,
+     "రికార్డ్ చేసింది ఒక్క తెలుసుకునేదానికి ఒకటే పద్ధతి జనరల్ గా బాబా యొక్క తత్వం"
+    ],
+    "అవకాశం": [
+     569,
+     "చేత చెప్పించుకొని అనేది ప్రత్యే చేసే అవకాశం ఉంటుంది. మనం అలా కాకుండా"
+    ],
+    "పొందుతాం": [
+     307,
+     "పొందుతాం అని చెప్తాం కానీ ఎవరు బాబాకి శరణాగతి పొందరు మనకు తెలియకుండా మనకి ఇది"
+    ],
+    "త్వం": [
+     997,
+     "నిజానికి ఆయన త్వం ఏమిటి ఎవరు ఏ రకంగా దర్శిస్తే ఆ రకంగా కనిపించడం కానీ ఆ"
+    ],
+    "సాధన": [
+     1615,
+     "ఉన్నాను అనుకుంటున్నాడు అతను ఇంత సాధన చేసేస్తున్నాను"
+    ],
+    "లేనటువంటి": [
+     657,
+     "అనుగుణంగా ఉంటే చూసుకోండి అనుగుణంగా లేనటువంటి వాటికి ఇది జనరల్"
+    ]
+   },
+   "phon": {
+    "ర్యాంక్": "RMK",
+    "నిందలు": "NMTL",
+    "ఫాక్టర్స్": "FKTRS",
+    "తేలిక": "TLK",
+    "స్వభావాన్ని": "SFPFNN",
+    "ఆనందం": "ANMTM",
+    "శరణాగతి": "XRNKX",
+    "ద్వారా": "TFR",
+    "ఇలా": "AL",
+    "ఆనందాన్ని": "ANMTNN",
+    "అహంకారాన్ని": "AHMKRNN",
+    "అస్పష్టంగా": "ASPSSTMK",
+    "పోయినా": "PN",
+    "లింకుడు": "LMKT",
+    "దర్శనమా": "TRXNM",
+    "ఉండేదానికంటే": "AMTTNKMT",
+    "బాబాకి": "PPK",
+    "గురువు": "KRF",
+    "బాధ్యతలు": "PTTL",
+    "కోరిక": "KRK",
+    "కోరికలు": "KRKL",
+    "పాయింట్": "PMT",
+    "నామం": "NMM",
+    "చూడటం": "KTTM",
+    "రకంగా": "RKMK",
+    "చేతిలో": "STL",
+    "నిద్రపోయేవాళ్ళు": "NTRPFLL",
+    "రమణ": "RMN",
+    "గనుక": "KNK",
+    "బేసిస్": "PSS",
+    "ఒక్కొక": "AKKK",
+    "తీర్చలేదు": "TRKLT",
+    "సార్": "SR",
+    "చేయాల్సింది": "SLSMT",
+    "తత్వం": "TTFM",
+    "అవకాశం": "AFKXM",
+    "పొందుతాం": "PMTTM",
+    "త్వం": "TFM",
+    "సాధన": "STN",
+    "లేనటువంటి": "LNTFMX"
+   }
   },
   {
    "id": "BIxHl1nqIZ4",
@@ -26011,20 +26927,77 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "2021-07-27",
    "duration": "51:07",
-   "summary": "An archival Telugu satsang by Sri Babuji held at Hyderabad on 6 January 1991, 51 minutes long. No captions were available for this video, so no transcript could be produced. As with the channel's other archival satsangs, this session would contain Sri Babuji's question-and-answer discourse with devotees.",
+   "summary": "The Telugu satsang Sri Babuji gave in Hyderabad on 6 January 1991, at the Sri Sai Pooja Utsavalu of the Sai Baba Foundation, Gokul Function Hall — a complete discourse in Sri Babuji's own words, shown as Telugu slides: Sai's leela and Sai's teaching are not two; how Baba manifested — parents, birth, even name unknown; the court, Joshi, and \"My religion is Kabir\"; the head-cloth as sharanagati; \"Allah Malik Hai\"; the agnihotram in the masjid; Dwarkamayi; never \"I am Hindu, Muslim\"; the barrier of caste pride — \"Break the barrier\"; His mahima comes through the people around us; sharanagati and what we really ask for; the sutra \"Whatever My devotees ask, I keep giving\"; only Saibaba loves you as you are; bhakti as ananya prema; \"I came to suit this place and time\"; hand over the reins — the suitcase on the train; \"Sit quietly, I will do it till the end\"; and the three things — read good books, no parninda, no useless talk.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[No captions available for this video]"
+     "text": "Sri Sai Pooja Utsavalu; leela and teaching are one; how Baba manifested"
+    },
+    {
+     "ts": "05:00",
+     "sec": 300,
+     "text": "The court, Joshi: name \"Saibaba\", father's name \"Saibaba\", religion \"Kabir\", gotram \"Parabrahma\""
+    },
+    {
+     "ts": "10:00",
+     "sec": 600,
+     "text": "The head-cloth as sharanagati; no possessions; \"Allah Malik Hai\"; the agnihotram"
+    },
+    {
+     "ts": "15:00",
+     "sec": 900,
+     "text": "Dwarkamayi; the secret sadhana; never \"I am Hindu, Muslim\""
+    },
+    {
+     "ts": "20:00",
+     "sec": 1200,
+     "text": "No barrier with Baba; caste pride condemned; \"Break the barrier\""
+    },
+    {
+     "ts": "25:00",
+     "sec": 1500,
+     "text": "His mahima through the people around us; sharanagati — mukti or ten rupees"
+    },
+    {
+     "ts": "30:00",
+     "sec": 1800,
+     "text": "The elephant story; the sutra \"Whatever My devotees ask, I keep giving\"; ananya prema"
+    },
+    {
+     "ts": "35:00",
+     "sec": 2100,
+     "text": "\"I came to suit this place and time\"; hand over the reins; the suitcase on the train"
+    },
+    {
+     "ts": "40:00",
+     "sec": 2400,
+     "text": "\"Sit quietly, I will do it till the end\"; doubt; the steering"
+    },
+    {
+     "ts": "45:00",
+     "sec": 2700,
+     "text": "The three things: good books, no parninda, no useless talk; \"Allah is pleased\""
     }
    ],
    "keywords": [
-    "6 January 1991",
     "Hyderabad",
-    "Telugu satsang",
-    "archival",
-    "Sri Babuji"
+    "Telugu",
+    "satsang",
+    "1991",
+    "Sri Babuji",
+    "Sai tattvam",
+    "Kabir",
+    "sharanagati",
+    "Dwarkamayi",
+    "caste pride",
+    "barrier",
+    "ananya prema",
+    "Saipatham",
+    "parninda",
+    "elephant story",
+    "suitcase",
+    "reins"
    ],
    "anchors": {},
    "spoken": {},
@@ -26060,20 +27033,70 @@ window.SAILIB_SEARCH_INDEX = {
    "lang": "telugu",
    "channel": "Sri Babuji",
    "date": "2021-08-08",
-   "duration": "44:12",
-   "summary": "Sri Babuji's satsang at Shirdi, 15 July 1992 (Telugu). No captions are available for this video, so no transcript could be produced.",
+   "duration": "44:13",
+   "summary": "Sri Babuji's satsang at Shirdi, 15 July 1992 (Telugu) — a complete discourse in Sri Babuji's own words, shown as Telugu text cards: how we first come to Baba — trouble, many gods, a vow; why He chooses only some as His devotees; runanubandham, the debt-bond we try to clear; parayana — how should it be done, the schoolboy who reads only notes, \"Shakespeare is a great dramatist\", the undigested meal, parayana like passing an exam; read with the right attitude, a novel is interesting — is Baba's charitra not?; \"I am your slave\"; \"this is not my experience\"; read the charitra like a novel, read again until the answer is found — that is the second parayana; doubting His selflessness because we are selfish; love for Baba — He is new to us; knowing Him means knowing His actions, their inner meaning, their motivation; charitra IS His actions, and closeness comes only through charitra; \"This is not My action — every movement in creation is My action\"; true parayana; runanubandham grows, and He Himself takes us; \"Avahayami, samarpayami\" — puja to the photo, and whom are we deceiving?; Baba comes home at nine tomorrow — wait at the gate; the lamps; sitting ten minutes in His presence IS dhyana; it looks easy like a cinema, but the mind does not listen; whatever we do must be Baba's puja — two levels; seeing Baba in every person is true avahana; walking becomes pradakshina — \"I am everywhere\"; the mind's weakness is food; whatever we eat is offered to Him; eating as His uchhishtam — where the feeling is, there the result is; one rupee given, ten returned; naivedyam — God takes the imagination of taste; taste remembered is engili; right food, right thoughts; job and business become Baba's seva; five minutes morning and evening; keep sadhana secret — the bride and the bridegroom in the heart's bridal chamber; and the closing — our whole life becomes Sai dhyana, Sai upasana.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[No captions available for this video]"
+     "text": "How we first come: trouble, many gods, a vow; why He chooses only some; runanubandham; parayana — how should it be done?"
+    },
+    {
+     "ts": "05:00",
+     "sec": 300,
+     "text": "The schoolboy who reads only notes; \"Shakespeare is a great dramatist\"; the undigested meal; parayana like passing an exam"
+    },
+    {
+     "ts": "10:00",
+     "sec": 600,
+     "text": "Read with the right attitude; \"I am your slave\"; \"this is not my experience\"; read again until the answer is found"
+    },
+    {
+     "ts": "15:00",
+     "sec": 900,
+     "text": "Doubting His selflessness; love for Baba — He is new to us; knowing Him through His actions; charitra IS His actions"
+    },
+    {
+     "ts": "20:00",
+     "sec": 1200,
+     "text": "True parayana: \"This is not My action\"; runanubandham grows; \"Avahayami, samarpayami\"; Baba comes home at nine; the lamps"
+    },
+    {
+     "ts": "25:00",
+     "sec": 1500,
+     "text": "Sitting ten minutes is dhyana; it looks easy like a cinema; whatever we do must be Baba's puja — two levels; walking becomes pradakshina"
+    },
+    {
+     "ts": "30:00",
+     "sec": 1800,
+     "text": "Whatever we eat is offered to Him; eating as His uchhishtam; one rupee given, ten returned; naivedyam and the imagination of taste"
+    },
+    {
+     "ts": "35:00",
+     "sec": 2100,
+     "text": "Taste remembered is engili; right food, right thoughts; job and business as seva; five minutes morning and evening"
+    },
+    {
+     "ts": "40:00",
+     "sec": 2400,
+     "text": "\"When have I not done Baba dhyana?\"; keep sadhana secret; the bride and the bridegroom; whole life becomes Sai dhyana"
     }
    ],
    "keywords": [
     "15 July 1992",
     "Shirdi satsang",
     "Sri Babuji",
-    "Telugu satsang"
+    "Telugu satsang",
+    "parayana",
+    "runanubandham",
+    "charitra",
+    "avahana",
+    "pradakshina",
+    "uchhishtam",
+    "naivedyam",
+    "engili",
+    "dhyana",
+    "Saipatham"
    ],
    "anchors": {},
    "spoken": {},
@@ -26644,22 +27667,134 @@ window.SAILIB_SEARCH_INDEX = {
   },
   {
    "id": "02IjbXqBqfE",
-   "title": "8 February, 2003, Tiruvannamalai - Sri Babuji Satsang (Telugu)",
+   "title": "8 February 2003, Tiruvannamalai - Sri Babuji's Satsang (Telugu)",
    "lang": "telugu",
    "channel": "Sri Babuji",
    "date": "2022-01-16",
    "duration": "57:09",
-   "summary": "Sri Babuji's satsang at Tiruvannamalai, 8 February 2003 (Telugu). No captions available for this video.",
+   "summary": "The Telugu satsang Sri Babuji gave in Tiruvannamalai on 8 February 2003 — a complete question-and-answer in Sri Babuji's own words, shown as on-screen Telugu slides. The goal before us and the main track; distraction in dhyana; thoughts come from habit — vasana, the coffee glass; the mind as a still pond and Baba as the big rock whose wave absorbs all the small waves; love makes the rock big; the Ramana Maharshi story — the woman who asked for mukti; \"we want both avva and buvva\"; Baba fulfils worldly desires first and leads us back to Himself; our own effort, and \"Baba will look after everything\" as a laziness excuse; feeding anyone is feeding Baba — annadanam as naivedyam, and the beggar given as \"Krishnarppanamastu\", not out of pity; the school-chocolate story; why differences in creation — divine justice, economic equality, and the author's variety; Valmiki, Ravana, Rama and Sita; the film watched three hundred times and \"Raso vai sah\"; past-life karma — hold only what your experience reaches; the vague form in the mind and the causeless joy in the Sadguru's presence; the joy that will not stay, and sharanagati — to whom, really?; \"your experience is your shastra, your Veda\"; heaven, God, Kailasam — \"may be, may not be\"; what brings clarity — the food analogy and indigestion; \"sit quiet\"; Baba smarana like the fan sound, the background music of life. Digest staged 2026-11-29: '8 February 2003, Tiruvannamalai — Sri Babuji's Satsang' (18 sections, 14 ), under the \"Full Length Satsangs\" collection on the Digests page.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "8 February 2003 Tiruvannamalai satsang (Telugu) — no captions available"
+     "text": "Opening jai calls; the goal before us; distraction in dhyana; thoughts come from habit"
+    },
+    {
+     "ts": "02:00",
+     "sec": 120,
+     "text": "Vasana and samskara; the coffee glass; \"next birth — think of this birth\""
+    },
+    {
+     "ts": "04:00",
+     "sec": 240,
+     "text": "The mind as a still pond; stones and waves; Baba the big rock"
+    },
+    {
+     "ts": "07:00",
+     "sec": 420,
+     "text": "Making the rock big; love; the clash and the resistance"
+    },
+    {
+     "ts": "09:00",
+     "sec": 540,
+     "text": "Ramana Maharshi and the woman who asked for mukti; \"avva and buvva\""
+    },
+    {
+     "ts": "11:00",
+     "sec": 660,
+     "text": "Love makes the rock; Baba fulfils desires first; our own effort"
+    },
+    {
+     "ts": "13:00",
+     "sec": 780,
+     "text": "Feeding anyone is feeding Baba; the beggar and \"Krishnarppanamastu\""
+    },
+    {
+     "ts": "16:00",
+     "sec": 960,
+     "text": "The window aside; Baba's help and the old ways; the school-chocolate story"
+    },
+    {
+     "ts": "19:00",
+     "sec": 1140,
+     "text": "Why differences in creation; divine justice; economic equality"
+    },
+    {
+     "ts": "23:00",
+     "sec": 1380,
+     "text": "No two things equal; variety is beauty; the author and his characters"
+    },
+    {
+     "ts": "28:00",
+     "sec": 1680,
+     "text": "Valmiki, Ravana, Rama and Sita; \"Veyipadagalu\"; the film watched 300 times"
+    },
+    {
+     "ts": "31:00",
+     "sec": 1860,
+     "text": "\"Raso vai sah\"; rasa as the true spiritual experience; give away your property"
+    },
+    {
+     "ts": "34:00",
+     "sec": 2040,
+     "text": "Past-life karma — hold only what experience reaches; the unknown dissatisfaction"
+    },
+    {
+     "ts": "37:00",
+     "sec": 2220,
+     "text": "The vague form in the mind; causeless joy in the Sadguru's presence"
+    },
+    {
+     "ts": "40:00",
+     "sec": 2400,
+     "text": "The joy that will not stay; Baba the ray of hope; sharanagati — to whom?"
+    },
+    {
+     "ts": "44:00",
+     "sec": 2640,
+     "text": "\"Your experience is your shastra\"; heaven, God, Kailasam — \"may be, may not be\""
+    },
+    {
+     "ts": "47:00",
+     "sec": 2820,
+     "text": "What brings clarity; the food analogy; parayana is not a sadhana but enjoying"
+    },
+    {
+     "ts": "51:00",
+     "sec": 3060,
+     "text": "\"Sit quiet\"; the fan sound; Baba smarana as background music — the closing"
     }
    ],
    "keywords": [
-    "Tiruvannamalai 2003",
-    "Telugu satsang"
+    "Tiruvannamalai",
+    "Telugu",
+    "satsang",
+    "2003",
+    "original audio",
+    "Sri Babuji",
+    "distraction",
+    "main track",
+    "vasana",
+    "samskara",
+    "habit",
+    "pond",
+    "big rock",
+    "love",
+    "Ramana Maharshi",
+    "mukti",
+    "annadanam",
+    "Krishnarppanamastu",
+    "school chocolate",
+    "divine justice",
+    "equality",
+    "Valmiki",
+    "Raso vai sah",
+    "rasa",
+    "past-life karma",
+    "sharanagati",
+    "practical approach",
+    "background music",
+    "Saipatham"
    ],
    "anchors": {},
    "spoken": {},
@@ -28146,20 +29281,129 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "2023-03-09",
    "duration": "46:34",
-   "summary": "A Telugu satsang by Sri Babuji held at Shirdi on 9 January 1998, presented with the original audio, 46 minutes long. No captions were available for this video, so no transcript could be produced. As with the channel's other archival satsangs, this session would contain Sri Babuji's question-and-answer discourse with devotees.",
+   "summary": "A Telugu satsang by Sri Babuji held at Shirdi on 9 January 1998, presented with the original audio, 46 minutes long — a complete question-and-answer in Sri Babuji's own words, shown as on-screen Telugu slides. Baba's name on invitation cards thrown in dustbins and trampled, and His photo in the sun and rain on bazaar boards; the Gurusthan photo, the A.C. room painting, and D.D. Niray's coloured photo; asking Baba for a wish — with faith or without, He fulfils — and waiting for it, the dosa analogy; the Panchadashi class in the Khaparde diary; Nanavali beating Upasani Maharaj, and why Nanavali's photo is missing in the Samadhi Mandir; unfulfilled wishes and the courage to bear them; abhishekam — Vishnu or Shiva, or Baba as Baba; your own experience as the teacher — \"what was thought was one thing, what happened another\"; festivals in Baba's time, and Baba appearing as Vithal and Panduranga; lakshya shuddhi — just staying in Shirdi; emotions bursting out, and Rama wearing anger; the Sai Namakoti notebooks thrown away; being brought to Shirdi and going away again; negative feelings toward Baba — anger comes only toward those we love; virakti toward wife and children, and the straw guru; dhyana that gets boring — eyes open, eyes closed, parayana, a walk, talk, sleep; interest is the point, and attachment grows by itself; the flowers and the fruits — \"I come again and again\"; \"until sadgati comes to all of us, He cannot go anywhere\"; and the closing — life's events as steps of a ladder, His part more than ours. Digest staged 2026-11-29: '9 January 1998, Shirdi — Sri Babuji's Satsang' (18 sections, 14 ), under the \"Full Length Satsangs\" collection on the Digests page.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[No captions available for this video]"
+     "text": "Opening jai calls; invitation cards with Baba's name; His photo in sun and rain"
+    },
+    {
+     "ts": "03:00",
+     "sec": 180,
+     "text": "Gurusthan photo; the A.C. room painting; D.D. Niray's coloured photo"
+    },
+    {
+     "ts": "05:00",
+     "sec": 300,
+     "text": "Asking Baba for a wish — with faith or without; waiting — the dosa analogy"
+    },
+    {
+     "ts": "09:00",
+     "sec": 540,
+     "text": "Asking according to the feeling; the Panchadashi class; Nanavali and Upasani"
+    },
+    {
+     "ts": "13:00",
+     "sec": 780,
+     "text": "Nanavali's missing photo; he refused to be photographed"
+    },
+    {
+     "ts": "14:00",
+     "sec": 840,
+     "text": "Unfulfilled wishes and courage; abhishekam — Vishnu or Shiva?"
+    },
+    {
+     "ts": "18:00",
+     "sec": 1080,
+     "text": "Your own experience; \"what was thought, what happened\"; ask \"if good for me\""
+    },
+    {
+     "ts": "20:00",
+     "sec": 1200,
+     "text": "Festivals in Baba's time; Baba as Vithal and Panduranga"
+    },
+    {
+     "ts": "22:00",
+     "sec": 1320,
+     "text": "Lakshya shuddhi; just staying in Shirdi; comparing with the aim"
+    },
+    {
+     "ts": "25:00",
+     "sec": 1500,
+     "text": "Emotions bursting out; Rama wearing anger — \"kopam dharayet\""
+    },
+    {
+     "ts": "27:00",
+     "sec": 1620,
+     "text": "The Sai Namakoti notebooks thrown away; what use is it to Baba?"
+    },
+    {
+     "ts": "29:00",
+     "sec": 1740,
+     "text": "Brought to Shirdi, going away again; emotions in the other person too"
+    },
+    {
+     "ts": "31:00",
+     "sec": 1860,
+     "text": "Negative feelings toward Baba; \"who gave you the guarantee?\""
+    },
+    {
+     "ts": "35:00",
+     "sec": 2100,
+     "text": "Virakti toward wife and children; the straw guru"
+    },
+    {
+     "ts": "37:00",
+     "sec": 2220,
+     "text": "Dhyana gets boring; eyes open, eyes closed; parayana, walk, talk, sleep"
+    },
+    {
+     "ts": "40:00",
+     "sec": 2400,
+     "text": "Interest is the point; Vinay's negative thoughts; attachment grows by itself"
+    },
+    {
+     "ts": "42:00",
+     "sec": 2520,
+     "text": "Flowers and fruits; \"I come again and again\"; sadgati for all"
+    },
+    {
+     "ts": "44:00",
+     "sec": 2640,
+     "text": "Life's events as ladder steps; His part is more than ours — the closing"
     }
    ],
    "keywords": [
-    "9 Jan 1998",
     "Shirdi",
-    "Telugu satsang",
+    "Telugu",
+    "satsang",
+    "1998",
     "original audio",
-    "Sri Babuji"
+    "Sri Babuji",
+    "invitation cards",
+    "Gurusthan",
+    "Dwarakamai",
+    "painting",
+    "D.D. Niray",
+    "faith",
+    "Panchadashi",
+    "Khaparde",
+    "Nanavali",
+    "Upasani",
+    "abhishekam",
+    "Vithal",
+    "Panduranga",
+    "lakshya shuddhi",
+    "anger",
+    "kopam dharayet",
+    "Sai Namakoti",
+    "virakti",
+    "dhyana",
+    "boredom",
+    "attachment",
+    "sadgati",
+    "runanubandha"
    ],
    "anchors": {},
    "spoken": {},
@@ -51254,24 +52498,227 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "2026-04-02",
    "duration": "59:59",
-   "summary": "Part 1 of a Telugu satsang by Sri Babuji held at Tiruvannamalai on 26 October 2003. No captions were available for this video, so no transcript could be produced. As with the channel's other archival satsangs, this session would contain Sri Babuji's question-and-answer discourse with devotees.",
+   "summary": "Part 1 of the Telugu satsang Sri Babuji gave in Tiruvannamalai on 26 October 2003. Self-respect (atmagouravam) or ahankaram — the test is negativity toward the other; the temple in a rented apartment and borrowing for it (\"if not here, Baba will show another place\"); the lying colleague at work and office politics — what we do is the touchstone of our self-respect; don't resign out of ahankaram, master your subject — jobs will come searching for you, like ants to jaggery; the lady who would build a temple after a knock on the head in Dwarkamai; aratis — form your own three-song arati (\"Arati Sai Baba\", \"Sada Satsvarupam\", \"Sai Raham Nazar Karna\"); what Saipatham is — one formula, \"Sai oose, Sai dhyase\", \"one God, one dhyana\" — and how Guruji's songs came playfully, tune first; newcomers, navagrahas and Shani — \"we will look after Shani\"; \"Saipatham is not a cult\", and how the name came from a label on a Shirdi room; offering the senses at Baba's feet, in English — when our pull is more toward Baba, that itself is the offering — and directing anger at Baba (\"try it! the anger ceases\"); Hemadpant's embellishments and Das Ganu on the Gita; Veerabhadrappa and Chennabasappa, muhurtham (\"Muhurtham, your face! The moment a good resolve is made is the muhurtham\") and horoscopes; the planets — \"what can they do to you?\"; the real argument is your practice; satsang is growing understanding together, not imposing opinions; fear is why people cling to jyotisham and vastu; the Venkatagiri haunted houses; and the Ongole mandir, built against vastu because the first priority is Baba. Part 1 ends with \"(సశేషం)\" — to be continued; Part 2 (fL4wB7ZNuas) continues the same sitting.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[No captions available for this video]"
+     "text": "Self-respect or ahankaram? The test is negativity toward the other; self-respect has ananda, peace, happiness; ahankaram brings disturbance"
+    },
+    {
+     "ts": "02:00",
+     "sec": 120,
+     "text": "The temple in a rented apartment; twenty members, weekly satsangs; borrow and build at once, or wait till twenty become two hundred?"
+    },
+    {
+     "ts": "05:00",
+     "sec": 300,
+     "text": "\"If not here, Baba will show another place\" — the lack is of proper faith in Baba, not of self-respect or ahankaram"
+    },
+    {
+     "ts": "07:00",
+     "sec": 420,
+     "text": "Satsang and the mandir are our need, not Baba's; concentrate on spreading Baba's charitra and understanding"
+    },
+    {
+     "ts": "08:00",
+     "sec": 480,
+     "text": "The lying colleague at work; politics, influence, jealousy; job fear; how should a Sai devotee behave?"
+    },
+    {
+     "ts": "11:00",
+     "sec": 660,
+     "text": "Don't resign; Guruji once told a devotee not to resign — he lost the job anyway"
+    },
+    {
+     "ts": "12:00",
+     "sec": 720,
+     "text": "Say plainly what you have to say; our loukyam will not save us; two lies to answer one lie is not right"
+    },
+    {
+     "ts": "13:00",
+     "sec": 780,
+     "text": "Staying silent is not killing self-respect; your self-respect depends on what you do, not on what the other says"
+    },
+    {
+     "ts": "16:00",
+     "sec": 960,
+     "text": "What we do is the touchstone of our self-respect; Baba gave this job; \"why should you fear, Srinu?\""
+    },
+    {
+     "ts": "18:00",
+     "sec": 1080,
+     "text": "Master your subject; no politics can touch you; give one-fourth of that time to the subject"
+    },
+    {
+     "ts": "19:00",
+     "sec": 1140,
+     "text": "Jaggery and ants: jobs will come searching for you; don't resign"
+    },
+    {
+     "ts": "21:00",
+     "sec": 1260,
+     "text": "Taking a scolding for a mistake is not beneath self-respect; his style, your style"
+    },
+    {
+     "ts": "23:00",
+     "sec": 1380,
+     "text": "\"The world hasn't ended\" — the rented house, always free; the lady who would build the temple"
+    },
+    {
+     "ts": "25:00",
+     "sec": 1500,
+     "text": "\"Let Him tell us too\" — don't say no to building Baba's mandir; it is a positive point"
+    },
+    {
+     "ts": "26:00",
+     "sec": 1560,
+     "text": "Aratis at long-weekend satsangs; do them if you like; Baba never prescribed these aratis"
+    },
+    {
+     "ts": "28:00",
+     "sec": 1680,
+     "text": "How the Shirdi aratis grew, song by song; they are not apaurusheya Vedas; form your own"
+    },
+    {
+     "ts": "29:00",
+     "sec": 1740,
+     "text": "The three-song arati: \"Arati Sai Baba\", \"Sada Satsvarupam\", \"Sai Raham Nazar Karna\" — a \"tribhasha\" suktam"
+    },
+    {
+     "ts": "31:00",
+     "sec": 1860,
+     "text": "\"There is nothing lost by its not being in Saipatham\"; Guruji's only published English book is \"Arati Sai Baba\"; one formula — \"Sai oose, Sai dhyase\", \"one God, one dhyana\""
+    },
+    {
+     "ts": "32:00",
+     "sec": 1920,
+     "text": "\"I never told anyone what Saipatham is\"; never told anyone to do aratis or not to do them; the songs came playfully"
+    },
+    {
+     "ts": "35:00",
+     "sec": 2100,
+     "text": "The songs: tune first, impromptu words; Ammagaru wrote them down; even these are not sampradaya"
+    },
+    {
+     "ts": "36:00",
+     "sec": 2160,
+     "text": "Newcomers at long-weekend satsangs; stay open; \"Baba, Baba\" as far as possible"
+    },
+    {
+     "ts": "38:00",
+     "sec": 2280,
+     "text": "Navagraha pradakshinas and Shani: \"we will look after Shani\"; most do these out of fear; ask \"does this bring us closer to Baba?\""
+    },
+    {
+     "ts": "40:00",
+     "sec": 2400,
+     "text": "Explain why, openly — or it becomes a cult; \"Saipatham is not a cult\"; how the name came — the \"Saipatham Office\" label in Shirdi room 4"
+    },
+    {
+     "ts": "41:00",
+     "sec": 2460,
+     "text": "(In English) Offering the senses at Baba's feet; Hemadpant on anger, lust and ego; what does offering mean?"
+    },
+    {
+     "ts": "43:00",
+     "sec": 2580,
+     "text": "(In English) It is only the pull in the heart; think of Baba, awaken love for Him — that is offering everything"
+    },
+    {
+     "ts": "44:00",
+     "sec": 2640,
+     "text": "(In English) Direct your anger at Baba — try it! The anger ceases; water poured into fire; \"I think many things are Hemadpant's embellishments\""
+    },
+    {
+     "ts": "45:00",
+     "sec": 2700,
+     "text": "Baba never spoke long sentences, yet so much is written; the answerer adds his own and gives a lecture; Das Ganu on the Gita"
+    },
+    {
+     "ts": "47:00",
+     "sec": 2820,
+     "text": "Veerabhadrappa and Chennabasappa: must we check nakshatra and gotra because the Satcharitra says so?"
+    },
+    {
+     "ts": "48:00",
+     "sec": 2880,
+     "text": "The Samadhi Mandir foundation: \"Muhurtham, your face! The moment a good resolve is made is the muhurtham\""
+    },
+    {
+     "ts": "49:00",
+     "sec": 2940,
+     "text": "Horoscopes \"in the dustbin\"; the Chennabasappa stories were written later; the Khaparde diary on how Baba told stories; the palmistry man"
+    },
+    {
+     "ts": "50:00",
+     "sec": 3000,
+     "text": "Baba was purely like a Muslim; \"the planets — what can they do to you?\"; after taking refuge in the Sadguru, only His influence remains"
+    },
+    {
+     "ts": "52:00",
+     "sec": 3120,
+     "text": "The real argument: \"show it in your practice!\"; preaching vastu while keeping vratams at home"
+    },
+    {
+     "ts": "54:00",
+     "sec": 3240,
+     "text": "Satsang is growing understanding together, not imposing opinions; Baba: \"no business with arguments, tarkam, the six shastras\""
+    },
+    {
+     "ts": "55:00",
+     "sec": 3300,
+     "text": "Practice is stronger than a thousand arguments; jyotisham and vastu come from fear; the Venkatagiri haunted houses"
+    },
+    {
+     "ts": "57:00",
+     "sec": 3420,
+     "text": "The Ongole mandir, built in the northeast against vastu; the first priority is Baba, not the school"
+    },
+    {
+     "ts": "59:00",
+     "sec": 3540,
+     "text": "First Baba should be seen; \"(సశేషం)\" — to be continued"
     }
    ],
    "keywords": [
     "Tiruvannamalai",
-    "26 October 2003",
-    "Telugu satsang",
-    "Part 1",
-    "Sri Babuji"
+    "2003",
+    "self-respect",
+    "atmagouravam",
+    "ahankaram",
+    "temple",
+    "apartment",
+    "politics",
+    "resign",
+    "subject",
+    "jaggery",
+    "ants",
+    "arati",
+    "tribhasha",
+    "Saipatham",
+    "cult",
+    "navagraha",
+    "Shani",
+    "Hemadpant",
+    "embellishments",
+    "Das Ganu",
+    "Gita",
+    "muhurtham",
+    "horoscope",
+    "palmistry",
+    "vastu",
+    "Venkatagiri",
+    "Ongole",
+    "practice",
+    "satsang",
+    "fear"
    ],
    "anchors": {},
    "spoken": {},
-   "phon": {}
+   "phon": {
+    "సశేషం": "SXSSM"
+   }
   },
   {
    "id": "fL4wB7ZNuas",
@@ -51280,25 +52727,343 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "2026-04-09",
    "duration": "45:47",
-   "summary": "Part 2 of the Telugu satsang Sri Babuji gave in Tiruvannamalai on 26 October 2003; no captions are available for this video.",
+   "summary": "Part 2 of the Telugu satsang Sri Babuji gave in Tiruvannamalai on 26 October 2003. Nanasaheb Chandorkar after his grandson and son-in-law died — \"Baba did nothing for me\" — and the fear that followed Baba's mahasamadhi; Bhanumurti's wife, whose anger at Guruji is love; why we don't say \"Om Sai\" (\"when you say 'Sai', He answers 'O' — that itself is our Omkaram\"); disease and prarabdha (\"That is his headache. Not our headache.\"); chits for decisions and the Gayatri prayer for right intellect; changing chits till the decision comes is self-deception, and villagers claiming Baba possessed them — mental weakness, nervous trouble, or cheating; the 1854 photo claim answered with the history of photography; the given job as Baba's prasadam and relaxed, happy work (\"Yogastah kuru karmani\"); memory — trying to remember makes you forget; the two-feet walk and the plank; satsang as light talk; dhyana — \"Baba said, 'I am the form of bliss, happiness'\"; meditation only removes the obstacles to that happiness; ignore every thought, even a horrible one (Ramakrishna's \"boochi\"); seeing Baba's photo everywhere — the oil-tank abhaya hasta, subjective yet with objectiveness; and the closing — \"Work, read the holy books, chant Allah's name\": professional work, one's livelihood; do not be idle.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[No captions available for this video]"
+     "text": "Nanasaheb Chandorkar after his grandson and son-in-law died; \"Baba did nothing for me\"; mamakaram; a thousand reasons"
+    },
+    {
+     "ts": "00:03",
+     "sec": 180,
+     "text": "Durandhar brothers; Baba's chilum and the asthma that returned after mahasamadhi; the fear \"Baba is no more\"; Baba in samadhi"
+    },
+    {
+     "ts": "00:05",
+     "sec": 300,
+     "text": "Bhanumurti's wife, a chronic patient; her anger at Guruji is love"
+    },
+    {
+     "ts": "00:07",
+     "sec": 420,
+     "text": "Why we don't say \"Om Sai\"; pranava sadhana; \"when you say Sai, He answers 'O'\"; \"you have no business with the six shastras\""
+    },
+    {
+     "ts": "00:11",
+     "sec": 660,
+     "text": "Disease and prarabdha; take medicine; pray and Baba cures — \"That is his headache. Not our headache.\""
+    },
+    {
+     "ts": "00:13",
+     "sec": 780,
+     "text": "Chits before Baba; pray for the right intellect instead; Gayatri"
+    },
+    {
+     "ts": "00:15",
+     "sec": 900,
+     "text": "Changing chits till the decision comes is self-deception; villagers claiming Baba possessed them — walk away as if refuting; mental weakness, nervous trouble, or cheating"
+    },
+    {
+     "ts": "00:17",
+     "sec": 1020,
+     "text": "\"Baba told me\" claimants; Baba Himself refuted possession claims; people claiming Guruji told them things in dhyana"
+    },
+    {
+     "ts": "00:19",
+     "sec": 1140,
+     "text": "The 16-year-old Baba photo; the 1854 claim; history of photography"
+    },
+    {
+     "ts": "00:22",
+     "sec": 1320,
+     "text": "Job as Baba's prasadam; missing darshan because of work; Sai-dhyasa counts as Saipatham — but don't chase it as a trick of the mind; 8 o'clock"
+    },
+    {
+     "ts": "00:25",
+     "sec": 1500,
+     "text": "Work that won't finish on time; regulate what is in hand; sleep early, rise early"
+    },
+    {
+     "ts": "00:26",
+     "sec": 1560,
+     "text": "Relaxed, happy work gives results; \"Yogastah kuru karmani\"; take it as a challenge, not an obsession; tension kills talent; lose the sense of achievement"
+    },
+    {
+     "ts": "00:29",
+     "sec": 1740,
+     "text": "Memory: trying to remember makes you forget; the film dialogue remembered 15 years on; novels vs textbooks; stage fear — the fluent speaker goes blank"
+    },
+    {
+     "ts": "00:31",
+     "sec": 1860,
+     "text": "The two-feet walk and the plank between buildings; do it playfully"
+    },
+    {
+     "ts": "00:33",
+     "sec": 1980,
+     "text": "Satsang as light talk, not padmasana lectures; goal, temptation, ego — \"not good symptoms\"; Baba gave this work, do it as prasadam"
+    },
+    {
+     "ts": "00:35",
+     "sec": 2100,
+     "text": "Dhyana in Tiruvannamalai: \"Maybe something wrong with me\"; \"Baba said, 'I am the form of bliss, happiness'\"; meditation is experiencing that happiness undisturbed"
+    },
+    {
+     "ts": "00:37",
+     "sec": 2220,
+     "text": "Wrong notion that Guruji disapproves of meditation; meditation only removes obstacles to the happiness from identity with Baba; any practice that breaks the habit"
+    },
+    {
+     "ts": "00:40",
+     "sec": 2400,
+     "text": "Thoughts in meditation — ignore them; Ramakrishna's \"boochi\" story"
+    },
+    {
+     "ts": "00:43",
+     "sec": 2580,
+     "text": "Seeing Baba's photo everywhere; the oil-tank abhaya hasta; Ongole moonlight clouds — subjective experience, but with objectiveness; an answer to a wish"
+    },
+    {
+     "ts": "00:45",
+     "sec": 2700,
+     "text": "Closing: \"Work, read the holy books, chant Allah's name\" — professional work, one's livelihood; do not be idle"
     }
    ],
    "keywords": [
     "Tiruvannamalai",
-    "Telugu",
-    "satsang",
     "2003",
-    "Sri Babuji",
-    "part 2"
+    "Chandorkar",
+    "prarabdha",
+    "chits",
+    "Gayatri",
+    "possession",
+    "1854 photo",
+    "photography",
+    "job",
+    "prasadam",
+    "obsession",
+    "Yogastah kuru karmani",
+    "memory",
+    "meditation",
+    "boochi",
+    "Ramakrishna",
+    "abhaya hasta",
+    "dhyana",
+    "happiness",
+    "identity",
+    "Allah",
+    "livelihood"
    ],
-   "anchors": {},
-   "spoken": {},
-   "phon": {}
+   "anchors": {
+    "meditation": [
+     2170,
+     "ఓపెన్ఇస్నా meditation alసో meditation butట్ఇట్ఇస్మore undst"
+    ]
+   },
+   "spoken": {
+    "ఓంకారం": [
+     485,
+     "తెలియకుండా ఓంకారం చేయకూడదు అందుకోసమే మేము ఓం అన దానికి ఎవరంటాడు"
+    ],
+    "సవరించుకోవడం": [
+     412,
+     "[గొంతు సవరించుకోవడం] సత్సంగంలో ఇంకొకటి అబ్సర్వేషన్ మరి"
+    ],
+    "కనపడలేదు": [
+     2569,
+     "కనపడలేదు సార్ ఈ టాపిక్ మాట్లాడుతుంటే కనపడ్డాయి. కనపడలేదు ఏంటి ఈ రోజుల్లో"
+    ],
+    "అచీవ్మెంట్": [
+     1710,
+     "మనిషికి సహజంగా ఉండేటువంటి ఫ్రాటజీస్ సెన్స్ ఆఫ్ అచీవ్మెంట్ వల్ల పోతాయి"
+    ],
+    "బూచి": [
+     2502,
+     "మళళ బూచి బూచి బూచి అన్నావ అనుకో వాళ్ళ వాడు బూచి అంటాడు వాడికిఏమో అలుపు రాదు"
+    ],
+    "వర్క్": [
+     1360,
+     "అదే వర్క్ వల్ల కొన్ని నాకు చాలా కష్టం మిస్ అయిపోయింది సార్"
+    ],
+    "ఫినిష్": [
+     1438,
+     "కానీ అది ఆ టైం కి ఫినిష్ ఎప్పుడు వెళ్తారు గురువుగారు తిరునాలోకి"
+    ],
+    "మెడిటేషన్": [
+     2221,
+     "ఉంటాయి. అలవాటు చాలా మెడిటేషన్ అటువంటివి అలవాటు పోగొట్టడానికి"
+    ],
+    "చండాలం": [
+     2462,
+     "ఇగ్నోర్ దిస్ ఏ తాటి వచ్చినా సరే అది చండాలమైన తాట అయినా సరే ఎంత చండాలం అయింది"
+    ],
+    "జ్ఞాపకం": [
+     1725,
+     "మీకు చాలా చాలా సత్సంగాలు చెప్పున్నారు ఏదన్నా జ్ఞాపకం పెట్టుకోవాలని ప్రయత్నం"
+    ],
+    "ఫోటోగ్రఫీ": [
+     1214,
+     "1954 ఫోటోగ్రఫీ రాలే ఇంకా ఇంకా ఫోటో తీయడానికి సిరికి వచ్చి కెమెరా"
+    ],
+    "రావచ్చు": [
+     702,
+     "రోగం వస్తే మందు వేసుకోవాలి రోగం రకరకాలుగా రావచ్చు బ్యాక్టీరియా"
+    ],
+    "ఆయిల్": [
+     2578,
+     "ఎక్కడ కనపడలేదు మనం ఇంత దూరం తిరిగాం. మా ముందే జస్ట్ ఒక ఆయిల్ ట్యాంక్"
+    ],
+    "సరదాగా": [
+     1961,
+     "ఇలాగా చెయ్ ఆడుతూ పాడుతూ చెయ్ సరదాగా చెయ్"
+    ],
+    "రిలాక్స్డ్": [
+     1550,
+     "వర్క్ రిజల్ట్ ఎప్పుడూ ఇవ్వు రిలాక్స్డ్ గా హ్యాపీగా ఆనందంగా చేసేటువంటిదే"
+    ],
+    "ప్రారబ్దానికి": [
+     651,
+     "గురువుగారు శ్రోగానికి ప్రారబ్దానికి సంబంధం"
+    ],
+    "ప్రణవ": [
+     472,
+     "ఆ ప్రణవ సాధన చేయకుండా ఊరికే ఓం ఓం అనుకోవడం ఉపయోగం ఏంటి"
+    ],
+    "నవెల్స్": [
+     1789,
+     "నవెల్స్ స్పిచ్ ఎక్కువ నవెల్స్ నాకు పిలకాయ అందరూ ఈ నవెల్స్ చదివిపోయి ఇదైపోతా"
+    ],
+    "తీసుకున్నట్టుగా": [
+     864,
+     "తీసుకున్నట్టుగా చెయి బాబా అని ప్రార్థన చేయడం ఇంకా కరెక్ట్ ఎవరి డిసిషన్ కి"
+    ],
+    "అబ్సేషన్": [
+     1537,
+     "అందుకే కదా అబ్సర్షన్ అబ్సేషన్ బాగుంది ఆ అబ్సేషన్ లెవెల్ చేసేటువంటి వర్క్"
+    ],
+    "అబ్సర్షన్": [
+     1398,
+     "అక్కడ కూర్చున్న దాంట్లో పడిపోతే అప్పుడు అప్పుడు నీకు అవసరం లేదు ఆ అబ్సర్షన్ మంచి"
+    ],
+    "రోగం": [
+     678,
+     "ప్రార్ధం అంటే ఏమి తెలియదు రోగం నీకు తెలుసు ప్రార్ధం నీకు తెలీదు"
+    ],
+    "ఫోటో": [
+     1171,
+     "కూడా ఫోటో వేసి రాశారు కింద వేప చెట్టుక తపస్సు చేస్తున్న బాలయోగి"
+    ],
+    "1954": [
+     1207,
+     "ఎంతో దూరం ఆకు చేయలేదండి. వాళ్ళు తీసిన 1954 లో తీసి చిరంజన్ దాన్ని"
+    ],
+    "టెస్ట్": [
+     1153,
+     "ఒరిజినల్ టెస్ట్ పుస్తకం చెప్పింది కదా వస్తుంది"
+    ],
+    "జాబ్": [
+     1321,
+     "అంటే అనొదర్ జాబ్ చేసుకోవచ్చు దానికి జాబ్ కి దీనికి ఏంటి"
+    ],
+    "గొంతు": [
+     412,
+     "[గొంతు సవరించుకోవడం] సత్సంగంలో ఇంకొకటి అబ్సర్వేషన్ మరి"
+    ],
+    "కోపం": [
+     95,
+     "సహజంగా మామూలుగా మన కోపం ఉంటుంది కదా బాబా నాకు ఎందుకు చేయలేదు అనేటువంటి మమకారం"
+    ],
+    "మమకారం": [
+     95,
+     "సహజంగా మామూలుగా మన కోపం ఉంటుంది కదా బాబా నాకు ఎందుకు చేయలేదు అనేటువంటి మమకారం"
+    ],
+    "నవ్వు": [
+     402,
+     "[నవ్వు]"
+    ],
+    "మాకు": [
+     479,
+     "మాకు ప్రణవం మీద ప్రణవ నాదం మీద ప్రణవ సాధన మీద ఎంతో గౌరవం ఉందండి తెలిసి"
+    ],
+    "సెన్స్": [
+     1645,
+     "ఆ సెన్స్ ఆఫ్ రిలాక్సేషన్ ఆ బేసిస్ మీద వర్క్ చేయాలి ఎంతనా వర్క్ చేయ దాని మీద 24"
+    ],
+    "పిక్చర్": [
+     1136,
+     "తర్వాత సాయిరా ఆర్టికల్ లో 16 ఇయర్స్ బాబా ఒక పిక్చర్ గురించి నెక్స్ట్"
+    ],
+    "సింహాలు": [
+     2653,
+     "చెప్ప అప్పుడు ఏనుగులు సింహాలు ఇవి కనిపించేటప్పుడు ఏనుగులు సింహాలు"
+    ],
+    "శతకంతో": [
+     595,
+     "శాస్త్ర శతకంతో నీకు పని లేదు అని బాబా అన్నాడు మాకు శాస్త్రాలు అవి తప్పని కాదు"
+    ],
+    "రెగ్యులేట్": [
+     1508,
+     "అయితే మాత్రం మనం రెగ్యులేట్ చేసుకోవాలి. మన చేతిలోనే ఉండేది అయితే మాత్రం మన"
+    ],
+    "ప్రార్ధం": [
+     678,
+     "ప్రార్ధం అంటే ఏమి తెలియదు రోగం నీకు తెలుసు ప్రార్ధం నీకు తెలీదు"
+    ],
+    "ప్రారబ్ధాన్ని": [
+     730,
+     "ఆయన ప్రారబ్ధాన్ని తీసేసి మనకు బాగా చేశాడా లేకపోతే పెట్టి బాగా చేశాడా మనక"
+    ],
+    "ప్రణవం": [
+     479,
+     "మాకు ప్రణవం మీద ప్రణవ నాదం మీద ప్రణవ సాధన మీద ఎంతో గౌరవం ఉందండి తెలిసి"
+    ],
+    "పత్రికల్లో": [
+     1164,
+     "పత్రికల్లో వేసారు వేసార పత్రికల్లో రాశారు కొన్ని సాయి చరిత్రలో"
+    ]
+   },
+   "phon": {
+    "ఓంకారం": "AMKRM",
+    "సవరించుకోవడం": "SFRMKKFTM",
+    "కనపడలేదు": "KNPTLT",
+    "అచీవ్మెంట్": "ASFMMT",
+    "బూచి": "PS",
+    "వర్క్": "FRK",
+    "ఫినిష్": "FNSS",
+    "మెడిటేషన్": "MTTSSN",
+    "చండాలం": "KMTLM",
+    "జ్ఞాపకం": "JPKM",
+    "ఫోటోగ్రఫీ": "FTKRF",
+    "రావచ్చు": "RFKK",
+    "ఆయిల్": "AL",
+    "సరదాగా": "SRTK",
+    "రిలాక్స్డ్": "RLKST",
+    "ప్రారబ్దానికి": "PRRPTNK",
+    "ప్రణవ": "PRNF",
+    "నవెల్స్": "NFLS",
+    "తీసుకున్నట్టుగా": "TSKNNTTK",
+    "అబ్సేషన్": "APSSSN",
+    "అబ్సర్షన్": "APSRSSN",
+    "రోగం": "RKM",
+    "ఫోటో": "FT",
+    "టెస్ట్": "TST",
+    "జాబ్": "JP",
+    "గొంతు": "KMT",
+    "కోపం": "KPM",
+    "మమకారం": "MMKRM",
+    "నవ్వు": "NFF",
+    "మాకు": "MK",
+    "సెన్స్": "SNS",
+    "పిక్చర్": "PKKR",
+    "సింహాలు": "SML",
+    "శతకంతో": "XTKMT",
+    "రెగ్యులేట్": "RJLT",
+    "ప్రార్ధం": "PRRTM",
+    "ప్రారబ్ధాన్ని": "PRRPTNN",
+    "ప్రణవం": "PRNFM",
+    "పత్రికల్లో": "PTRKLL"
+   }
   },
   {
    "id": "Zk0GcmbJ-zY",
@@ -51963,27 +53728,308 @@ window.SAILIB_SEARCH_INDEX = {
    "lang": "telugu",
    "channel": "Sri Babuji",
    "date": "2026-05-07",
-   "duration": "56:57",
-   "summary": "A satsang session (19 October 2003, Chennai). No captions were available for this video.",
+   "duration": "56:58",
+   "summary": "Part 2 of a Telugu question-and-answer satsang from Chennai (19 October 2003). Sri Babuji teaches that satsang is sharing the love and fulfilment Baba gave us, not propaganda — Baba chooses His own devotee, so publicity is meaningless. Dreams and experiences may be shared, except what we were told not to tell; namam is calling Baba, not repetition, and japa ripens into ajapa; prayer is fulfilled when we are fulfilled. He explains Baba's words — \"my bones will speak\", the forms as disguises, Megha's death, the Sufi language, the three-day samadhi — and closes with Saipatham as the ocean-roar beneath all of life's talk, and the shloka that reached him on a scrap of paper in a toilet.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "[No captions available for this video]"
+     "text": "Baba's direction and our interpretations; \"all for our good\" is not for the sufferer"
+    },
+    {
+     "ts": "00:03",
+     "sec": 180,
+     "text": "Satsang is sharing love, not propaganda; Baba needs no publicity"
+    },
+    {
+     "ts": "00:07",
+     "sec": 420,
+     "text": "Dreams and experiences: what may be shared, what must not be told; being Baba's missionary"
+    },
+    {
+     "ts": "00:15",
+     "sec": 900,
+     "text": "Festivals and Vishnu Sahasranamam; one name understood is enough"
+    },
+    {
+     "ts": "00:18",
+     "sec": 1080,
+     "text": "Namam is calling, not repetition; japa becomes ajapa"
+    },
+    {
+     "ts": "00:22",
+     "sec": 1320,
+     "text": "Prayer fulfilled means we are fulfilled; tanmayatva — the place where names are forgotten"
+    },
+    {
+     "ts": "00:26",
+     "sec": 1560,
+     "text": "The bee at the lotus-heart: Baba came for His devotees"
+    },
+    {
+     "ts": "00:29",
+     "sec": 1740,
+     "text": "\"My bones will speak\" — samadhi as a state, not the bones"
+    },
+    {
+     "ts": "00:36",
+     "sec": 2160,
+     "text": "Baba's forms are all disguises; the five-and-a-half-foot body is a window"
+    },
+    {
+     "ts": "00:38",
+     "sec": 2280,
+     "text": "Megha's death: why Baba wept aloud; janma-rahityam was for Nulkar alone"
+    },
+    {
+     "ts": "00:41",
+     "sec": 2460,
+     "text": "Baba spoke Sufi language; the three-day samadhi; the palki and 128 divitis"
+    },
+    {
+     "ts": "00:48",
+     "sec": 2880,
+     "text": "\"Guruji told me to\" — how words get misquoted; Saipatham as the ocean-roar"
+    },
+    {
+     "ts": "00:54",
+     "sec": 3240,
+     "text": "The shloka found in the toilet: Baba speaks through anyone"
     }
    ],
    "keywords": [
-    "October",
-    "Chennai",
-    "Sri",
-    "Babuji's",
-    "Satsang",
-    "Telugu",
-    "Part"
+    "direction",
+    "interpretation",
+    "satsang",
+    "propaganda",
+    "dreams",
+    "missionary",
+    "Vishnu Sahasranamam",
+    "namam",
+    "ajapa",
+    "prayer",
+    "tanmayatva",
+    "bee",
+    "samadhi",
+    "bones",
+    "disguises",
+    "Megha",
+    "janma-rahityam",
+    "Sufi",
+    "three-day samadhi",
+    "Saipatham",
+    "ocean-roar",
+    "shloka"
    ],
-   "anchors": {},
-   "spoken": {},
-   "phon": {}
+   "anchors": {
+    "missionary": [
+     642,
+     "missionary butట్ i ఐ don'tట్ have any if బాబా"
+    ]
+   },
+   "spoken": {
+    "ఎముకలు": [
+     1788,
+     "ఇప్పుడు నా ఎముకలు మాట్లాడతాయి అని చెప్పేసి అన్నారు అది బాబాగారు అన్నారండి"
+    ],
+    "విశ్వం": [
+     1036,
+     "తెలిగలవాడయితే విశ్వం విష్ణుం వషట్కారహ అనగానే విశ్వం దగ్గర ఆగిపోతాడు ఇంకా"
+    ],
+    "500": [
+     1872,
+     "ఎముకలు అంటే ఎముకలు ఉద్దేశం కాదు అది 500 ఇయర్స్ ఉంటది అని చెప్పేసి"
+    ],
+    "డైరెక్షన్": [
+     13,
+     "డైరెక్షన్ ఇచ్చారు ఆ డైరెక్షన్ మనం వెళ్ళాము. అది బాబా అనుగ్రహం కింద మనం"
+    ],
+    "వీణ": [
+     1267,
+     "we reఫర్ టు సంబodyమద్ర మద్రాస్ సంబడీ హైదరాబాద్ సంబడీ బెంగళూర్ వీణ"
+    ],
+    "ఘోషం": [
+     3097,
+     "మాటలు వింటున్నారు సముద్ర ఘోషం మీకు వినటంలే వినటం లేదు కదా"
+    ],
+    "మిషనరీ": [
+     620,
+     "are you doing a మిషనరీ work ఎes areర్ doయిing a మిషనరీ వర్క్ ఇఫ్ ఎట్ ఆల్ ఐ యమ్"
+    ],
+    "సమాధి": [
+     1781,
+     "ఒక సాయి సత్సంగనప్పుడు ఒకాయన నా సమాధి నుండి సమాధానం లభిస్తుంది అన్నప్పుడు"
+    ],
+    "మేగుడు": [
+     2342,
+     "చేసుకొని ఆయన ఎక్స్ప్రెషన్స్ ఉండేవి మేగుడు చచ్చిపోయినప్పుడు బాబా పెద్దగా"
+    ],
+    "నేమ్": [
+     706,
+     "devోటీ ఆఫ్ బాబా ఆర్ యు ఏస్లే ఆఫ్ బాబా ఆర్ యు doయిing ఇట్ ఇన్ ద నేమ్ ఆఫ్ బాబా"
+    ],
+    "శ్లోకం": [
+     1576,
+     "సదాశివ బ్రహ్మేంద్ర స్వామి ఒక ఒక అద్భుతమైనటువంటి ఒక శ్లోకం రాసాడు మానస"
+    ],
+    "ప్రకాష్": [
+     276,
+     "ఏదో ఒకటి కనిపించింది. అదిగో ప్రకాష్ చూసాడు చూసి గమ్మును ఉంటాడా"
+    ],
+    "ప్రార్థన": [
+     126,
+     "ఎందుకోనయ్యా కాలేదు నీకు అలా మళ్ళా ప్రార్థన చెయ్ మళ్ళా బాబాకి ప్రార్థన చెయ్"
+    ],
+    "విష్ణు": [
+     946,
+     "ఎంజాయ్ చేయలేకపోతున్నానండి అంటే అభిషేకాలు చేస్తారు విష్ణు విష్ణు సహస్రనామాలు"
+    ],
+    "కనిపించారు": [
+     462,
+     "కలల్ని కలలో నా గురువుగారు ఇలా కనిపించారు ఒక సత్సంగంలో చెప్తూ నాకు గురువుగారు"
+    ],
+    "సార్ధకం": [
+     1368,
+     "ప్రార్ధన పోదం చెప్పి చదువుకున్నప్పుడు పై ప్రార్థన సార్ధకం కాగలదు అంటారు కదా"
+    ],
+    "వేషంలో": [
+     2208,
+     "ఆయనకు ఇవన్నీ మారువేషాలే అర్థమైందా మనతో ఈ వేషంలో నుంచి"
+    ],
+    "ఆగంగానే": [
+     3128,
+     "మాటలులాగే ఉంటాయి. ఇతో వ్యవహారం చేస్తాం వ్యవహారం చేసి ఆగంగానే మనసు సముద్రపు"
+    ],
+    "సూఫీ": [
+     2507,
+     "ఇది అర్థం కావాలంటే అంటే ఆయన సూఫీ పరిభాషలో మాట్లాడేవాడు ఆ సూఫీ పరిభాష"
+    ],
+    "మాట్లాడేవాడు": [
+     1808,
+     "ఒక రకమైనటువంటి పదజాలంతో మాట్లాడేవాడు సింబాలిక్"
+    ],
+    "ప్రచారం": [
+     206,
+     "ప్రచారం చేయాలనే దృష్టి కానప్పుడు మనక ఏమ ఇబ్బంది రాదు. పక్కనవాడు కష్టంలో ఉన్నాడు"
+    ],
+    "తన్మయత్వపు": [
+     1456,
+     "మాటకి అర్థం తన్మయత్వపు తావు నుండే పేరు మరచిన ప్రేమతత్వం"
+    ],
+    "ఎంజాయ్": [
+     281,
+     "చూసి ఎంజాయ్ చేస్తే భలే ఉంది భలే ఉంది అని అనుకొని ఎవరికీ చెప్పకుండా గమని ఉంటాడా"
+    ],
+    "సముద్ర": [
+     3085,
+     "ఆ సముద్ర కోశం లాగా ఉంది"
+    ],
+    "ధ్యానించాలి": [
+     2259,
+     "దాన్ని ధ్యానించాలి ఏ అవేర్నెస్ తో ధ్యానించాలి బాబా అంటే అదే కాదు అని"
+    ],
+    "చెప్పాడు": [
+     503,
+     "నాకు ఆ విషయం కనిపించి ఎవరికీ చెప్పకని చెప్పాడు ఆ విషయం నీకు చెప్తున్నా అని"
+    ],
+    "మాట్లాడితే": [
+     1803,
+     "దాని దృష్టి ఆయన ఎముకలు మాట్లాడితే ఆయన కాదు ఆయన ఎప్పుడు అలాగే"
+    ],
+    "నామాన్ని": [
+     987,
+     "అదేవిధంగా ఎవరన్నా ఎవరన్నా సాయిరామ అని ఒక్క నామాన్ని సరిగ్గా అనుకోలేకపోతున్నాం"
+    ],
+    "జీవితంలో": [
+     312,
+     "నువ్వు బాబా పట్ల బాబా వల్ల ఒక ఆనందాన్ని పొందావు నీ జీవితంలో కొన్ని మార్పులు"
+    ],
+    "అన్నాడు": [
+     396,
+     "పెంచలేవు సాధ్యం కాదు నీకు ఎందుకంటే నా భక్తిని నేనే ఎన్నుకుంటాను అన్నాడు ఆయన"
+    ],
+    "జన్మ": [
+     2308,
+     "నూకరు చనిపోయినప్పుడు జన్మ లేదని అంటు"
+    ],
+    "కరెక్ట్": [
+     80,
+     "కరెక్ట్"
+    ],
+    "పరిభాష": [
+     2507,
+     "ఇది అర్థం కావాలంటే అంటే ఆయన సూఫీ పరిభాషలో మాట్లాడేవాడు ఆ సూఫీ పరిభాష"
+    ],
+    "జీవించాడు": [
+     2580,
+     "అర్థం ఆయన ఆ భాషలో ఆ పరిభాషలోనే మాట్లాడేవాడు అట్లాగే జీవించాడు ఒక సూఫీ"
+    ],
+    "చచ్చిపోలేదు": [
+     2690,
+     "క్రిస్టియానిటీలో ఆ కల్టి వాళ్ళు ఏం చెప్తారు అంటే జీసస్ నిజంగా చచ్చిపోలేదు"
+    ],
+    "చచ్చిపోతే": [
+     2358,
+     "పెద్దగా ఏడుస్తున్నాడు ఆలోచన బాబా ఏమిటి ఒక భక్తుడు చచ్చిపోతే ఏడవటం ఏంటి అంత"
+    ],
+    "పార్టీ": [
+     299,
+     "నువ్వు పరీక్ష పాస్ అయ్యావు పార్టీ ఎందుకు ఇస్తావయ్యా"
+    ],
+    "అనుకొని": [
+     17,
+     "అనుకొని మన అందరికీ చెప్తున్నాం బాబా అనుగ్రహం చూడు ఈ డైరెక్షన్ తగ్గే ఇచ్చారు"
+    ],
+    "జపం": [
+     1123,
+     "నామం అనుకోవటం అంటే జపం చేయటం అంటే నామాన్ని రిపీట్ చేయడం అని కాదు జపం అంటే"
+    ],
+    "ఏమిటి": [
+     243,
+     "మీరేదో సేవా సేవ అన్నారు ఇంతకు మించిన సేవ ఏమిటి"
+    ]
+   },
+   "phon": {
+    "ఎముకలు": "AMKL",
+    "విశ్వం": "FXFM",
+    "డైరెక్షన్": "TRKSSN",
+    "వీణ": "FN",
+    "ఘోషం": "SSM",
+    "మిషనరీ": "MSSNR",
+    "సమాధి": "SMT",
+    "మేగుడు": "MKT",
+    "నేమ్": "NM",
+    "శ్లోకం": "XLKM",
+    "ప్రకాష్": "PRKSS",
+    "ప్రార్థన": "PRR0N",
+    "విష్ణు": "FSSN",
+    "కనిపించారు": "KNPMKR",
+    "సార్ధకం": "SRTKM",
+    "వేషంలో": "FSSML",
+    "ఆగంగానే": "AKMKN",
+    "సూఫీ": "SF",
+    "మాట్లాడేవాడు": "MTLTFT",
+    "ప్రచారం": "PRKRM",
+    "తన్మయత్వపు": "TNMTFP",
+    "ఎంజాయ్": "AMJ",
+    "సముద్ర": "SMTR",
+    "ధ్యానించాలి": "TNMKL",
+    "చెప్పాడు": "SPPT",
+    "మాట్లాడితే": "MTLTT",
+    "నామాన్ని": "NMNN",
+    "జీవితంలో": "JFTML",
+    "అన్నాడు": "ANNT",
+    "జన్మ": "JNM",
+    "కరెక్ట్": "KRKT",
+    "పరిభాష": "PRPSS",
+    "జీవించాడు": "JFMKT",
+    "చచ్చిపోలేదు": "KKSPLT",
+    "చచ్చిపోతే": "KKSPT",
+    "పార్టీ": "PRT",
+    "అనుకొని": "ANKN",
+    "జపం": "JPM",
+    "ఏమిటి": "AMX"
+   }
   },
   {
    "id": "s9jcHQVgAxQ",
