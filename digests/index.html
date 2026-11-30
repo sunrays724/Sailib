@@ -26044,7 +26044,7 @@ function transcriptText(d, lang){
       if (lang === 'en') {
         /* drop Telugu paragraphs; strip Telugu quoted spans out of mixed paragraphs */
         if (teluguShare(txt)) return;
-        txt = txt.replace(/“[^”]*[\u0C00-\u0C7F][^”]*”/g, '').replace(/^In Telugu:\s*/i, '').replace(/\s+—\s+—/g, ' — ').replace(/\s+/g, ' ').trim().replace(/\band and\b/gi, 'and').replace(/:$/, '.');
+        txt = txt.replace(/“[^”]*[\u0C00-\u0C7F][^”]*”/g, '').replace(/^In Telugu:\s*/i, '').replace(/\s+—\s+—/g, ' — ').replace(/\s+/g, ' ').trim().replace(/\band and\b/gi, 'and').replace(/:$/, '.').replace(/\s+and$/, '.');
         if (!txt) return;
       } else if (!teluguShare(txt)) {
         return;
