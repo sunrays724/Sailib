@@ -26463,6 +26463,12 @@ function renderBengaliPane(d, canonical){
   return html;
 }
 
+/* "About this transcript" note — rendered at the very bottom of the digest,
+   after the quiz (or after the last language pane on the two digests with
+   no quiz), never at the top. */
+function readalongNoteHtml(d){
+  return '<aside class="readalong-note"><p><strong>About this transcript:</strong> ' + esc(d.note) + '</p><p>' + esc(d.streamNote) + '</p></aside>';
+}
 function renderReadalong(d, canonical){
   (window.__digestDownloads = window.__digestDownloads || {})[canonical] = d;
   var html = '<h1 class="dig-title">' + esc(d.name) + "</h1>";
@@ -26487,7 +26493,6 @@ function renderReadalong(d, canonical){
     '<div><span class="meta-label">Languages</span><strong>' + esc(d.languages) + '</strong></div>' +
     '<div><span class="meta-label">Date</span><strong>' + esc(d.date) + '</strong></div>' +
     '</div>';
-  html += '<aside class="readalong-note"><p><strong>About this transcript:</strong> ' + esc(d.note) + '</p><p>' + esc(d.streamNote) + '</p></aside>';
   html += '<div class="readalong-top-links"><a href="#" onclick="downloadTranscript(\'' + canonical + '\', \'en\');return false;">Download full English transcript (.txt)</a>' + ((d.teluguSections || (d.telugu && d.telugu.sections)) ? ' <span aria-hidden="true">·</span> <a href="#" onclick="downloadTranscript(\'' + canonical + '\', \'te\');return false;">Download full Telugu transcript (.txt)</a>' : '') + '</div>';
   if (d.summaryTe) {
     html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-te" target="_self">తెలుగులో సారాంశం (Summary in Telugu)</a></div>';
@@ -26542,6 +26547,8 @@ function renderReadalong(d, canonical){
       if (d.summaryBn || d.bengaliSections) html += quizLangPane(d, canonical, "bn");
     }
     html += renderQuiz(d.quiz, true);
+    /* "About this transcript" sits at the very bottom, after the quiz. */
+    html += readalongNoteHtml(d);
     return html;
   }
   if (hasLangs) html += '<div class="lang-pane on" data-lang-pane="en">';
@@ -26579,6 +26586,8 @@ function renderReadalong(d, canonical){
     if (d.hindi) html += renderHindiPane(d, canonical);
     if (d.bengali) html += renderBengaliPane(d, canonical);
   }
+  /* no quiz on this digest — the note still goes at the very bottom. */
+  html += readalongNoteHtml(d);
   return html;
 }
 
