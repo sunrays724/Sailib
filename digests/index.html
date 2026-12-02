@@ -299,6 +299,35 @@
     border:1px solid var(--accent); color:var(--accent-ink); font-weight:700; font-size:.9rem;
     text-decoration:none; cursor:pointer; box-shadow:var(--shadow)}
   .secnav a:hover{background:var(--accent-soft)}
+  /* ---- Full Length date picker: year chips + 12-month calendar ---- */
+  .fl-picker{margin:2px 0 18px; padding:16px 16px 14px; background:var(--card);
+    border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow)}
+  .fl-picker-label{margin:0; color:var(--muted); font-size:.85rem; font-weight:700;
+    letter-spacing:.06em; text-transform:uppercase}
+  .fl-years{display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 12px}
+  .fl-year{display:inline-block; padding:7px 16px; border-radius:999px; background:var(--card);
+    border:1px solid var(--accent); color:var(--accent-ink); font-weight:700; font-size:.9rem;
+    cursor:pointer; box-shadow:var(--shadow); font-family:inherit}
+  .fl-year:hover{background:var(--accent-soft)}
+  .fl-year.active{background:var(--accent); color:#fff; border-color:var(--accent)}
+  .fl-months{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px}
+  @media (max-width:640px){.fl-months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .fl-month{padding:9px 10px; border-radius:10px; background:var(--bg-soft); min-height:64px}
+  .fl-month.empty{opacity:.45}
+  .fl-month-name{display:block; font-weight:700; font-size:.82rem; color:var(--heading); margin-bottom:4px}
+  .fl-day{display:inline-block; margin:2px 3px 0 0; padding:2px 9px; border-radius:999px;
+    background:var(--card); border:1px solid var(--accent); color:var(--accent-ink);
+    font-weight:700; font-size:.85rem; text-decoration:none}
+  .fl-day:hover{background:var(--accent); color:#fff}
+  .fl-picker-note{margin:10px 0 0; color:var(--muted); font-size:.85rem}
+  /* ---- Full Length short listing: one compact line per satsang, oldest first ---- */
+  .fl-list{list-style:none; margin:0; padding:0; background:var(--card);
+    border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow);
+    overflow:hidden}
+  .fl-list li{border-bottom:1px solid var(--line)}
+  .fl-list li:last-child{border-bottom:0}
+  .fl-list a{display:block; padding:10px 16px; color:var(--text); text-decoration:none; font-weight:600}
+  .fl-list a:hover{background:var(--accent-soft); color:var(--accent-ink)}
   .tsec{scroll-margin-top:14px}
   /* ---- collections grid ---- */
   .collections-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:6px 0 18px}
@@ -25649,10 +25678,102 @@ function showMoreArchive(btn){
   if (remaining === 0) btn.style.display = 'none';
   else btn.textContent = 'View ' + Math.min(ARCHIVE_PAGE_SIZE, remaining) + ' more';
 }
+/* Full Length date picker (2026-12-01): year chips + a 12-month calendar.
+   Dates come from each entry's `date` field ("October 22, 2005"), falling
+   back to the date at the start of the entry name ("28 May 2003, ...").
+   A day tap opens that satsang, exactly like tapping its card. */
+var FL_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+var FL_MONTHS_SHORT = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var FL_PICKER_YEAR = "all";
+function flParseDate(d){
+  var s = (d.date || "").trim();
+  if (!s) {
+    var m = (d.name || "").match(/^\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4})/);
+    if (m) s = m[1];
+  }
+  var dt = s ? new Date(s) : null;
+  if (!dt || isNaN(dt.getTime())) return null;
+  return dt;
+}
+function flEntries(){
+  var out = [];
+  (DIGESTS.readalongs || []).forEach(function(d){
+    if (!isFullLength(d)) return;
+    var dt = flParseDate(d);
+    if (!dt) return;
+    var place = "";
+    var pm = (d.name || "").match(/^\s*\d{1,2}\s+[A-Za-z]+\s+\d{4},\s*([^—]+?)\s*—/);
+    if (pm) place = pm[1].trim();
+    out.push({hash: digestHash("readalong", d.name), name: d.name, place: place,
+      year: dt.getFullYear(), month: dt.getMonth(), day: dt.getDate(), time: dt.getTime()});
+  });
+  out.sort(function(a,b){ return a.time - b.time; });
+  return out;
+}
+function flPickerInner(){
+  var entries = flEntries();
+  var years = [];
+  entries.forEach(function(e){ if (years.indexOf(e.year) === -1) years.push(e.year); });
+  years.sort();
+  var sel = FL_PICKER_YEAR;
+  var html = '<p class="fl-picker-label">Pick a date</p>';
+  html += '<div class="fl-years" role="group" aria-label="Choose a year">';
+  html += '<button type="button" class="fl-year' + (sel === "all" ? " active" : "") + '" onclick="flPickYear(\'all\')">All years · ' + entries.length + '</button>';
+  years.forEach(function(y){
+    var n = 0;
+    entries.forEach(function(e){ if (e.year === y) n++; });
+    html += '<button type="button" class="fl-year' + (sel === y ? " active" : "") + '" onclick="flPickYear(' + y + ')">' + y + ' · ' + n + '</button>';
+  });
+  html += '</div>';
+  var shown = sel === "all" ? entries : entries.filter(function(e){ return e.year === sel; });
+  html += '<div class="fl-months">';
+  for (var m = 0; m < 12; m++) {
+    var inMonth = shown.filter(function(e){ return e.month === m; });
+    html += '<div class="fl-month' + (inMonth.length ? "" : " empty") + '"><span class="fl-month-name">' + FL_MONTHS_SHORT[m] + '</span>';
+    inMonth.forEach(function(e){
+      var label = sel === "all" ? e.day + " '" + String(e.year).slice(2) : String(e.day);
+      var title = e.day + " " + FL_MONTHS[e.month] + " " + e.year + (e.place ? " — " + e.place : "");
+      html += '<a class="fl-day" href="#' + e.hash + '" target="_self" title="' + esc(title) + '">' + label + '</a>';
+    });
+    html += '</div>';
+  }
+  html += '</div>';
+  html += '<p class="fl-picker-note">Tap a day to open that satsang' + (sel === "all" ? " — pick a year above to narrow it down." : ".") + '</p>';
+  return html;
+}
+function flPickYear(y){
+  FL_PICKER_YEAR = y;
+  var el = document.getElementById("fl-picker");
+  if (el) el.innerHTML = flPickerInner();
+}
+function fullLengthDatePickerHtml(){
+  return '<div class="fl-picker" id="fl-picker">' + flPickerInner() + '</div>';
+}
+/* Full Length short listing (2026-12-01): one compact line per satsang —
+   date + place, oldest first (1991 at the top, 2006 at the bottom).
+   This is the default listing for the collection, in place of the big cards. */
+function fullLengthShortListHtml(){
+  var entries = flEntries(); /* already oldest first */
+  var html = '<ul class="fl-list">';
+  entries.forEach(function(e){
+    var label = e.day + " " + FL_MONTHS[e.month] + " " + e.year + (e.place ? " — " + e.place : "");
+    html += '<li><a href="#' + e.hash + '" target="_self">' + esc(label) + '</a></li>';
+  });
+  html += '</ul>';
+  return html;
+}
 function renderCollection(col){
   var title = col.name;
   var html = '<h1 class="dig-title">' + esc(title) + '</h1>';
   html += '<p class="group-sub">' + esc(col.desc) + '</p>';
+  /* Full Length Satsangs get the date picker: year chips + month calendar,
+     then the short listing (oldest first) as the default view — no big cards. */
+  if (col.slug === "full-length-satsangs") {
+    FL_PICKER_YEAR = "all";
+    html += fullLengthDatePickerHtml();
+    html += fullLengthShortListHtml();
+    return html;
+  }
   /* Satsang Reviews and Saints list their items directly — no hop to a
      separate archive page. */
   if (col.collapsed === "satsang") {
