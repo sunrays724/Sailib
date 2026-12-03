@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-11-30 08:26 UTC",
-  "video_count": 807,
+  "generated_at": "2026-12-03 03:55 UTC",
+  "video_count": 814,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -1614,7 +1614,11 @@ window.SAILIB_SEARCH_INDEX = {
     "celebrations",
     "darshan",
     "visit",
-    "2010"
+    "2010",
+    "railings",
+    "lined-up devotees",
+    "folded hands",
+    "open ground"
    ],
    "anchors": {},
    "spoken": {},
@@ -3468,7 +3472,7 @@ window.SAILIB_SEARCH_INDEX = {
   {
    "id": "GLnw-Hfy-tY",
    "title": "Sri Babuji 2010",
-   "lang": "english",
+   "lang": "music",
    "channel": "Sri Babuji",
    "date": "2015-01-25",
    "duration": "17:57",
@@ -3489,7 +3493,14 @@ window.SAILIB_SEARCH_INDEX = {
     "mahasamadhi",
     "photo slideshow",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "darshan with music & namam",
+   "namam",
+   "saibaba chanting",
+    "flower petals",
+    "marigold garlands",
+    "garden",
+    "seated Guruji"
    ],
    "anchors": {},
    "spoken": {},
@@ -3522,7 +3533,7 @@ window.SAILIB_SEARCH_INDEX = {
   {
    "id": "cTu9JsTVcdI",
    "title": "Sri Babuji: Darshan",
-   "lang": "english",
+   "lang": "music",
    "channel": "Sri Babuji",
    "date": "2016-07-21",
    "duration": "14:52",
@@ -3538,7 +3549,15 @@ window.SAILIB_SEARCH_INDEX = {
     "darshan",
     "Sri Babuji",
     "darshan video",
-    "devotional music"
+    "devotional music",
+    "darshan with music",
+    "lamp",
+    "deepam",
+    "fire",
+    "garlanded Sai Baba statue",
+    "satsang hall",
+    "railings",
+    "marigolds"
    ],
    "anchors": {},
    "spoken": {},
@@ -71390,7 +71409,12 @@ window.SAILIB_SEARCH_INDEX = {
     "Guruji Darshan",
     "devotional instrumental music",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan with music",
+    "domed hall",
+    "white statue",
+    "shrine"
    ],
    "anchors": {},
    "spoken": {},
@@ -71497,7 +71521,13 @@ window.SAILIB_SEARCH_INDEX = {
     "Divine Touch Sai Namam",
     "devotional music",
     "darshan",
-    "Guruji Darshan"
+    "Guruji Darshan",
+    "darshan with namam",
+   "namam",
+   "saibaba chanting",
+    "garlanded Sai Baba portrait",
+    "flower garlands",
+    "seated meditation"
    ],
    "anchors": {},
    "spoken": {},
@@ -72019,7 +72049,13 @@ window.SAILIB_SEARCH_INDEX = {
     "darshan",
     "Guruji Darshan",
     "Sri Babuji darshan",
-    "devotional music"
+    "devotional music",
+    "darshan with music",
+    "Sai Baba statue",
+    "lamps",
+    "diyas",
+    "railings",
+    "seated devotees"
    ],
    "anchors": {},
    "spoken": {},
@@ -72481,7 +72517,10 @@ window.SAILIB_SEARCH_INDEX = {
     "Babuji Smaranam",
     "photo slideshow",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "darshan with music",
+    "yellow flower garland",
+    "white statue"
    ],
    "anchors": {},
    "spoken": {},
@@ -72532,7 +72571,11 @@ window.SAILIB_SEARCH_INDEX = {
     "photo slideshow",
     "Sri Babuji photos",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "darshan with music",
+    "Guruji walking",
+    "devotees",
+    "child"
    ],
    "anchors": {},
    "spoken": {},
@@ -72551,7 +72594,10 @@ window.SAILIB_SEARCH_INDEX = {
     "Path to Sai",
     "instrumental",
     "music",
-    "devotional music"
+    "devotional music",
+    "quote slides",
+    "word cloud",
+    "text slides"
    ],
    "anchors": {},
    "spoken": {},
@@ -72834,7 +72880,13 @@ window.SAILIB_SEARCH_INDEX = {
     "by",
     "your",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan with music",
+    "white cap",
+    "railings",
+    "flowers",
+    "seated blessing"
    ],
    "anchors": {},
    "spoken": {},
@@ -73863,7 +73915,12 @@ window.SAILIB_SEARCH_INDEX = {
     "travel glimpses",
     "January 2024",
     "video montage",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "mountains",
+    "snow-capped mountains",
+    "hill town",
+    "travel"
    ],
    "anchors": {},
    "spoken": {},
@@ -74012,7 +74069,14 @@ window.SAILIB_SEARCH_INDEX = {
     "Guruji darshan",
     "Sri Babuji",
     "blessed moments",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan with music",
+    "photo collage",
+    "railings",
+    "lined-up devotees",
+    "Guruji walking",
+    "white cap"
    ],
    "anchors": {},
    "spoken": {},
@@ -74041,7 +74105,13 @@ window.SAILIB_SEARCH_INDEX = {
     "Sri Babuji",
     "Guruji",
     "sacred presence",
-    "devotional music"
+    "devotional music",
+    "darshan with music",
+    "satsang hall",
+    "garlanded Sai Baba portrait",
+    "railings",
+    "lined-up devotees",
+    "flower offerings"
    ],
    "anchors": {},
    "spoken": {},
@@ -74096,7 +74166,15 @@ window.SAILIB_SEARCH_INDEX = {
     "Sainathuni Premavaram",
     "devotional instrumental music",
     "Sri Babuji darshan",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan",
+    "darshan with music",
+    "railings",
+    "lined-up devotees",
+    "steps",
+    "night",
+    "white cap"
    ],
    "anchors": {},
    "spoken": {},
@@ -74148,7 +74226,13 @@ window.SAILIB_SEARCH_INDEX = {
     "devotional",
     "instrumental music",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan with music",
+    "garlanded Sai Baba portrait",
+    "shrine",
+    "photo collage",
+    "flower decorations"
    ],
    "anchors": {},
    "spoken": {},
@@ -74230,7 +74314,13 @@ window.SAILIB_SEARCH_INDEX = {
     "Guruji Darshan",
     "devotional instrumental music",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan with music",
+    "railings",
+    "lined-up devotees",
+    "marigold garlands",
+    "folded hands"
    ],
    "anchors": {},
    "spoken": {},
@@ -75496,7 +75586,15 @@ window.SAILIB_SEARCH_INDEX = {
     "Guruji Darshan",
     "devotional instrumental music",
     "darshan",
-    "devotional music"
+    "devotional music",
+    "instrumental",
+    "darshan with music",
+    "lamp",
+    "aarti",
+    "railings",
+    "lined-up devotees",
+    "garlanded Sai Baba statue",
+    "marigold garlands"
    ],
    "anchors": {},
    "spoken": {},
@@ -75900,6 +75998,207 @@ window.SAILIB_SEARCH_INDEX = {
     "criticizing others",
     "atma-stuti",
     "para-ninda"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "NXr9nz5FtrA",
+   "title": "Guruji’s Last Live Darshan in India On OCTOBER 31st 2010 Chennai",
+   "lang": "music",
+   "channel": "Sadguruleela",
+   "date": "2020-10-31",
+   "duration": "2:51",
+   "summary": "Guruji outdoors among lined-up devotees in Chennai, 31 October 2010. Devotional music throughout; no speech or singing.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "Guruji’s Last Live Darshan",
+    "Chennai",
+    "October 2010",
+    "darshan",
+    "darshan with music",
+    "lined-up devotees",
+    "outdoors",
+    "devotional music"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "EWXqo6a7f34",
+   "title": "* SADGURU DARSHAN *",
+   "lang": "music",
+   "channel": "Sadguruleela",
+   "date": "2024-12-13",
+   "duration": "1:30",
+   "summary": "Guruji seated in white with devotees around him, one devotee bowing at his feet. Darshan footage; the audio carries Telugu vocal content that is not yet identified, so no music/namam sub-type is assigned.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "SADGURU DARSHAN",
+    "darshan",
+    "Guruji seated",
+    "devotees",
+    "bowing at feet",
+    "white",
+    "devotional music"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "UvC5hPQ7CBE",
+   "title": "SADGURU SRI SAINATUNI SARATHBABUJI  LIVE DARSHAN.",
+   "lang": "music",
+   "channel": "Sadguruleela",
+   "date": "2018-01-20",
+   "duration": "1:39",
+   "summary": "Photo slides of Guruji’s darshan set to devotional instrumental music; no speech or singing.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "SADGURU DARSHAN",
+    "darshan",
+    "darshan with music",
+    "instrumental",
+    "photo slides",
+    "devotional instrumental music",
+    "devotional music"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "qELVAK4nJb4",
+   "title": "13 June 2025 గురు దర్శనం",
+   "lang": "music",
+   "channel": "Anantha Lakshmi Diaries",
+   "date": "2025-06-13",
+   "duration": "4:30",
+   "summary": "Guruji in a white cap seated in the satsang hall, then walking — darshan footage with devotional music; no speech or singing.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "గురు దర్శనం",
+    "Guru Darshanam",
+    "darshan",
+    "darshan with music",
+    "white cap",
+    "satsang hall",
+    "Guruji walking",
+    "devotional music"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "bibirDcndjo",
+   "title": "26 July 2026 ఎందుకయ్యా తండ్రి మాపై మీకింత దయ🙏❤️",
+   "lang": "music",
+   "channel": "Anantha Lakshmi Diaries",
+   "date": "2026-07-26",
+   "duration": "4:14",
+   "summary": "Sung Telugu devotional song ‘ఎందుకయ్యా తండ్రి మాపై మీకింత దయ’ over a photo montage of Guruji.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "ఎందుకయ్యా తండ్రి మాపై మీకింత దయ",
+    "Telugu song",
+    "sung",
+    "photo montage",
+    "devotional music",
+    "song"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "oGX8jGuidzg",
+   "title": "1 December 2025 సాయి భానుని జ్ఞాన తేజము శరత్ గురువై వెలసెను,❤️🙏",
+   "lang": "music",
+   "channel": "Anantha Lakshmi Diaries",
+   "date": "2025-12-01",
+   "duration": "4:58",
+   "summary": "Sung Telugu devotional song ‘సాయి భానుని జ్ఞాన తేజము శరత్ గురువై వెలసెను’ over a photo collage of Guruji and Baba.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "సాయి భానుని జ్ఞాన తేజము శరత్ గురువై వెలసెను",
+    "Telugu song",
+    "sung",
+    "photo collage",
+    "Guruji",
+    "Sai Baba",
+    "devotional music",
+    "song"
+   ],
+   "anchors": {},
+   "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "8UEmBw9kBWM",
+   "title": "1 December 2025 దయ సింధూ ఓ ఆత్మబంధువు ఓ,🙏🙏",
+   "lang": "music",
+   "channel": "Anantha Lakshmi Diaries",
+   "date": "2025-12-01",
+   "duration": "5:46",
+   "summary": "Sung Telugu devotional song ‘దయ సింధూ ఓ ఆత్మబంధువు ఓ’ over live darshan footage of Guruji seated and walking down steps between lined-up devotees.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "[Music — no captions available]"
+    }
+   ],
+   "keywords": [
+    "దయ సింధూ ఓ ఆత్మబంధువు ఓ",
+    "Telugu song",
+    "sung",
+    "darshan visuals",
+    "darshan",
+    "Guruji seated",
+    "walking down steps",
+    "lined-up devotees",
+    "devotional music",
+    "song"
    ],
    "anchors": {},
    "spoken": {},
