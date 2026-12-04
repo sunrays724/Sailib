@@ -15581,7 +15581,7 @@ window.SAILIB_SEARCH_INDEX = {
     {
      "ts": "00:55",
      "sec": 3300,
-     "text": "Reading: before love is triggered, read lives of saints; Ramana's rare English advice — read Meera's life; the 63 Nayanmars; a master's biography is a subtle substitute for his presence"
+     "text": "Reading: before love is triggered, read lives of saints; Ramana's rare English advice — read Milarepa's life; the 63 Nayanmars; a master's biography is a subtle substitute for his presence"
     },
     {
      "ts": "00:59",
@@ -15612,7 +15612,7 @@ window.SAILIB_SEARCH_INDEX = {
     "self-realization",
     "mukti",
     "maya",
-    "Meera",
+    "Milarepa",
     "63 Nayanmars",
     "biography",
     "lives of saints",
