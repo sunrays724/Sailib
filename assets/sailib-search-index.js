@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-12-03 03:55 UTC",
-  "video_count": 814,
+  "generated_at": "2026-12-06 05:40 UTC",
+  "video_count": 822,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -3495,8 +3495,8 @@ window.SAILIB_SEARCH_INDEX = {
     "darshan",
     "devotional music",
     "darshan with music & namam",
-   "namam",
-   "saibaba chanting",
+    "namam",
+    "saibaba chanting",
     "flower petals",
     "marigold garlands",
     "garden",
@@ -71523,8 +71523,8 @@ window.SAILIB_SEARCH_INDEX = {
     "darshan",
     "Guruji Darshan",
     "darshan with namam",
-   "namam",
-   "saibaba chanting",
+    "namam",
+    "saibaba chanting",
     "garlanded Sai Baba portrait",
     "flower garlands",
     "seated meditation"
@@ -75601,6 +75601,1498 @@ window.SAILIB_SEARCH_INDEX = {
    "phon": {}
   },
   {
+   "id": "bh45IUA9nLo",
+   "title": "నువ్వే ఎన్నుకున్నాక || Nuvve Ennukunnaka (Telugu Devotional Song)",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-03",
+   "duration": "5:16",
+   "summary": "A Telugu devotional song from the Saipatham Music Album, \"Sarath Gaanajhari\" — \"Nuvve Ennukunnaka\": after You Yourself chose me, after I reached the nearness of Your feet, what more could I ask or pray for? His grace rains on me and His blessing walks with me; knowing that not even a leaf moves without His command, and that His will is everything, what remains of me has become Yours. Lyrics by Gurubandhu, music by Sai Madhukar, sung by Sabiha.",
+   "topics": [
+    {
+     "ts": "00:01:16",
+     "sec": 76,
+     "text": "After You Yourself chose me, after I reached the nearness of Your feet"
+    },
+    {
+     "ts": "00:02:20",
+     "sec": 140,
+     "text": "His grace rains on me; His blessing walks with me"
+    },
+    {
+     "ts": "00:03:13",
+     "sec": 193,
+     "text": "Not even a leaf moves without His command; His will is everything"
+    },
+    {
+     "ts": "00:04:11",
+     "sec": 251,
+     "text": "Your form fills my eyes; Your name ever blooms on my lips"
+    }
+   ],
+   "keywords": [
+    "నువ్వే ఎన్నుకున్నాక",
+    "Nuvve Ennukunnaka",
+    "Telugu devotional song",
+    "Sarath Gaanajhari",
+    "Saipatham Music Album",
+    "Sabiha",
+    "Sai Madhukar",
+    "Gurubandhu"
+   ],
+   "anchors": {
+    "నువ్వే": [
+     76,
+     "నువ్వే ఎన్నుకున్నాక"
+    ],
+    "ఎన్నుకున్నాక": [
+     76,
+     "నువ్వే ఎన్నుకున్నాక"
+    ]
+   },
+   "spoken": {
+    "దేనికై": [
+     113,
+     "దేనికై ప్రార్థిం"
+    ],
+    "నిను": [
+     108,
+     "ఏమని అర్థించెను నిను"
+    ],
+    "సమస్తమని": [
+     193,
+     "నీ ఆజ్ఞ లేకాకైనా కదలదని తెలిసాక నీ సంకల్పమే సమస్తమని"
+    ],
+    "వర్షిస్తున్నాక": [
+     140,
+     "అనుగ్రహమై నీవు వర్షిస్తున్నాక"
+    ],
+    "చేరుకున్నాక": [
+     90,
+     "నీ పద సన్నిధి చేరుకున్నాక"
+    ],
+    "కదలదని": [
+     193,
+     "నీ ఆజ్ఞ లేకాకైనా కదలదని తెలిసాక నీ సంకల్పమే సమస్తమని"
+    ],
+    "ఆశీర్వచనమై": [
+     145,
+     "ఆశీర్వచనమై నాతో అనుగమిస్తున్నాక"
+    ],
+    "అర్థించెను": [
+     108,
+     "ఏమని అర్థించెను నిను"
+    ],
+    "అనుభవమయ్యాక": [
+     199,
+     "అనుభవమయ్యాక"
+    ],
+    "అనుగ్రహమై": [
+     140,
+     "అనుగ్రహమై నీవు వర్షిస్తున్నాక"
+    ],
+    "తెలిసాక": [
+     193,
+     "నీ ఆజ్ఞ లేకాకైనా కదలదని తెలిసాక నీ సంకల్పమే సమస్తమని"
+    ],
+    "అర్థించను": [
+     99,
+     "నీ పద సన్నిధి చేరుకున్నాక ఏమని అర్థించను"
+    ],
+    "అనుగమిస్తున్నాక": [
+     145,
+     "ఆశీర్వచనమై నాతో అనుగమిస్తున్నాక"
+    ],
+    "ఏమని": [
+     99,
+     "నీ పద సన్నిధి చేరుకున్నాక ఏమని అర్థించను"
+    ],
+    "శిరసా": [
+     42,
+     "శిరసా నమామి"
+    ],
+    "నమామి": [
+     42,
+     "శిరసా నమామి"
+    ],
+    "సన్నిధి": [
+     90,
+     "నీ పద సన్నిధి చేరుకున్నాక"
+    ],
+    "ఆజ్ఞ": [
+     193,
+     "నీ ఆజ్ఞ లేకాకైనా కదలదని తెలిసాక నీ సంకల్పమే సమస్తమని"
+    ],
+    "సంకల్పమే": [
+     193,
+     "నీ ఆజ్ఞ లేకాకైనా కదలదని తెలిసాక నీ సంకల్పమే సమస్తమని"
+    ],
+    "నాతో": [
+     145,
+     "ఆశీర్వచనమై నాతో అనుగమిస్తున్నాక"
+    ],
+    "నీవు": [
+     140,
+     "అనుగ్రహమై నీవు వర్షిస్తున్నాక"
+    ]
+   },
+   "phon": {
+    "నువ్వే": "NFF",
+    "ఎన్నుకున్నాక": "ANNKNNK",
+    "దేనికై": "TNK",
+    "నిను": "NN",
+    "సమస్తమని": "SMSTMN",
+    "వర్షిస్తున్నాక": "FRSSSTNNK",
+    "చేరుకున్నాక": "SRKNNK",
+    "కదలదని": "KTLTN",
+    "ఆశీర్వచనమై": "AXRFKNM",
+    "అర్థించెను": "AR0MSN",
+    "అనుభవమయ్యాక": "ANPFMK",
+    "అనుగ్రహమై": "ANKRHM",
+    "తెలిసాక": "TLSK",
+    "అర్థించను": "AR0MKN",
+    "అనుగమిస్తున్నాక": "ANKMSTNNK",
+    "ఏమని": "AMN",
+    "శిరసా": "XRS",
+    "నమామి": "NMM",
+    "సన్నిధి": "SNNT",
+    "ఆజ్ఞ": "AJ",
+    "సంకల్పమే": "SMKLPM",
+    "నాతో": "NT",
+    "నీవు": "NF"
+   }
+  },
+  {
+   "id": "ekeqw2ObXbo",
+   "title": "ఎంతని చెప్పను || Entani Cheppanu (Telugu Devotional Song)",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-03",
+   "duration": "9:08",
+   "summary": "A Telugu devotional song from the Saipatham Music Album, \"Sarath Gaanajhari\" — \"Entani Cheppanu\": how can I ever say how much — my resolve that never leaves the fold of Your love, Your glory that words cannot reach, the silence beyond speech. One glance of His dispels the restlessness of the mind; all bonds forgotten, He alone is my kin, and the burden is His. Lyrics by Gurubandhu, music by Sai Madhukar, sung by Srikrishna Vishnubhotla.",
+   "topics": [
+    {
+     "ts": "00:01:29",
+     "sec": 89,
+     "text": "How can I say it — my resolve that never leaves the fold of Your love"
+    },
+    {
+     "ts": "00:03:02",
+     "sec": 182,
+     "text": "One glance of His, and the mind's restlessness is set right"
+    },
+    {
+     "ts": "00:03:42",
+     "sec": 222,
+     "text": "All bonds forgotten — He alone is my kin; the burden is His"
+    },
+    {
+     "ts": "00:04:57",
+     "sec": 297,
+     "text": "I bade farewell to sorrows and lived as a celebration, holding Sai's feet"
+    }
+   ],
+   "keywords": [
+    "ఎంతని చెప్పను",
+    "Entani Cheppanu",
+    "Telugu devotional song",
+    "Sarath Gaanajhari",
+    "Saipatham Music Album",
+    "Srikrishna Vishnubhotla",
+    "Sai Madhukar",
+    "Gurubandhu"
+   ],
+   "anchors": {
+    "ఎంతని": [
+     89,
+     "ఎంతని చెప్పను"
+    ],
+    "చెప్పను": [
+     89,
+     "ఎంతని చెప్పను"
+    ]
+   },
+   "spoken": {
+    "వీడని": [
+     92,
+     "తమ ప్రేమ పొత్తిలి వీడని"
+    ],
+    "పొత్తిలి": [
+     92,
+     "తమ ప్రేమ పొత్తిలి వీడని"
+    ],
+    "ధీమ": [
+     97,
+     "నా ధీమ ఎంతని చెప్పను తమ ప్రేమ"
+    ],
+    "మహిమ": [
+     110,
+     "ఏమని చెప్ప చెప్పను తమ మహిమ"
+    ],
+    "కందని": [
+     121,
+     "మాటల కందని మౌనమన"
+    ],
+    "సెలవిచ్చాను": [
+     297,
+     "వేదనలకు సెలవిచ్చాను"
+    ],
+    "సాయిసిరి": [
+     201,
+     "సాయిసిరి"
+    ],
+    "వేదనలకు": [
+     297,
+     "వేదనలకు సెలవిచ్చాను"
+    ],
+    "మౌనమన": [
+     121,
+     "మాటల కందని మౌనమన"
+    ],
+    "మరిచాను": [
+     228,
+     "మరిచాను బంధువు తానని నమ్మాను"
+    ],
+    "పొంగిన": [
+     340,
+     "మమత పొంగిన జీవనది"
+    ],
+    "పరుగెత్తాలి": [
+     465,
+     "మీ పదముల వెంట పరుగెత్తాలి"
+    ],
+    "నిలవమంటూ": [
+     433,
+     "గుండె గుడిలో నిలవమంటూ"
+    ],
+    "నమ్మాను": [
+     228,
+     "మరిచాను బంధువు తానని నమ్మాను"
+    ],
+    "దైవమది": [
+     348,
+     "దైవమది మమత పొంగిన జీవనది"
+    ],
+    "దీవించాలి": [
+     489,
+     "దీవించాలి చల్లని మీ చేయి దీవించాలి"
+    ],
+    "తోడువది": [
+     364,
+     "తోడువది చివరి వరకు"
+    ],
+    "జీవించాను": [
+     302,
+     "వేడుకలా జీవించాను"
+    ],
+    "జీవనది": [
+     340,
+     "మమత పొంగిన జీవనది"
+    ],
+    "చుట్టాను": [
+     313,
+     "సంతపద తమును చుట్టాను"
+    ],
+    "చాచి": [
+     438,
+     "చేతులు చాచి ప్రార్థించాలి"
+    ],
+    "కాచిన": [
+     428,
+     "జన్మ జన్మలు కాచిన స్వామిని"
+    ],
+    "కలతలు": [
+     185,
+     "తనది మరి మనసు కలతలు"
+    ],
+    "అవనికి": [
+     422,
+     "అవనికి మాకై వచ్చిన ల ప్రేమని"
+    ],
+    "అంధకారము": [
+     190,
+     "చేసి సరి అంధకారము"
+    ],
+    "ఏమని": [
+     110,
+     "ఏమని చెప్ప చెప్పను తమ మహిమ"
+    ],
+    "మాటల": [
+     121,
+     "మాటల కందని మౌనమన"
+    ],
+    "తానని": [
+     228,
+     "మరిచాను బంధువు తానని నమ్మాను"
+    ],
+    "తనది": [
+     185,
+     "తనది మరి మనసు కలతలు"
+    ],
+    "కాంతుల": [
+     194,
+     "లేదు మరి అది ధవళ కాంతుల"
+    ],
+    "స్వామిని": [
+     428,
+     "జన్మ జన్మలు కాచిన స్వామిని"
+    ],
+    "పదముల": [
+     465,
+     "మీ పదముల వెంట పరుగెత్తాలి"
+    ],
+    "మమత": [
+     340,
+     "మమత పొంగిన జీవనది"
+    ],
+    "పట్టాను": [
+     308,
+     "సాయి చరణము పట్టాను"
+    ],
+    "ధవళ": [
+     194,
+     "లేదు మరి అది ధవళ కాంతుల"
+    ],
+    "ప్రార్థించాలి": [
+     438,
+     "చేతులు చాచి ప్రార్థించాలి"
+    ],
+    "చూపే": [
+     182,
+     "ఒక్క చూపే"
+    ],
+    "చరణము": [
+     308,
+     "సాయి చరణము పట్టాను"
+    ],
+    "మాకై": [
+     422,
+     "అవనికి మాకై వచ్చిన ల ప్రేమని"
+    ],
+    "బంధువు": [
+     228,
+     "మరిచాను బంధువు తానని నమ్మాను"
+    ]
+   },
+   "phon": {
+    "ఎంతని": "AMTN",
+    "చెప్పను": "SPPN",
+    "వీడని": "FTN",
+    "పొత్తిలి": "PTTL",
+    "ధీమ": "TM",
+    "మహిమ": "MHM",
+    "కందని": "KMTN",
+    "సెలవిచ్చాను": "SLFKKN",
+    "సాయిసిరి": "SSR",
+    "వేదనలకు": "FTNLK",
+    "మౌనమన": "MNMN",
+    "మరిచాను": "MRKN",
+    "పొంగిన": "PMJN",
+    "పరుగెత్తాలి": "PRJTTL",
+    "నిలవమంటూ": "NLFMMT",
+    "నమ్మాను": "NMMN",
+    "దైవమది": "TFMT",
+    "దీవించాలి": "TFMKL",
+    "తోడువది": "TTFT",
+    "జీవించాను": "JFMKN",
+    "జీవనది": "JFNT",
+    "చుట్టాను": "KTTN",
+    "చాచి": "KS",
+    "కాచిన": "KSN",
+    "కలతలు": "KLTL",
+    "అవనికి": "AFNK",
+    "అంధకారము": "AMTKRM",
+    "ఏమని": "AMN",
+    "మాటల": "MTL",
+    "తానని": "TNN",
+    "తనది": "TNT",
+    "కాంతుల": "KMTL",
+    "స్వామిని": "SFMN",
+    "పదముల": "PTML",
+    "మమత": "MMT",
+    "పట్టాను": "PTTN",
+    "ధవళ": "TFL",
+    "ప్రార్థించాలి": "PRR0MKL",
+    "చూపే": "KP",
+    "చరణము": "KRNM",
+    "మాకై": "MK",
+    "బంధువు": "PMTF"
+   }
+  },
+  {
+   "id": "oj4LJ8UgmUA",
+   "title": "సమ్మోహనాకార సాయి || Sammohanakara Sai (Telugu Devotional Song)",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-03",
+   "duration": "4:31",
+   "summary": "A Telugu devotional song from the Saipatham Music Album, \"Sarath Gaanajhari\" — \"Sammohanakara Sai\": Sai, the enchanting form, beside whom there is no other God; Sai is the very principle of Parabrahman, the formless come as the formed. He yearned to feed the hungry child and dispelled the darkness of ignorance; His form fills creation and dwells in every atom, and beholding Sai's form quenches the thirst of ages. Lyrics by Gurubandhu, music by Sai Madhukar, sung by Pavan Charan Bonila.",
+   "topics": [
+    {
+     "ts": "00:00:16",
+     "sec": 16,
+     "text": "Sammohanakara Sai — there is no God beside You"
+    },
+    {
+     "ts": "00:01:16",
+     "sec": 76,
+     "text": "He yearned to feed the hungry child; He dispelled the darkness of ignorance"
+    },
+    {
+     "ts": "00:02:24",
+     "sec": 144,
+     "text": "His universal form fills creation; He dwells in every atom"
+    },
+    {
+     "ts": "00:03:27",
+     "sec": 207,
+     "text": "His divine name carries us across the ocean of existence"
+    }
+   ],
+   "keywords": [
+    "సమ్మోహనాకార సాయి",
+    "Sammohanakara Sai",
+    "Sammohana",
+    "Telugu devotional song",
+    "Sarath Gaanajhari",
+    "Saipatham Music Album",
+    "Pavan Charan Bonila",
+    "Sai Madhukar",
+    "Gurubandhu"
+   ],
+   "anchors": {
+    "సమ్మోహనాకార": [
+     16,
+     "సమ్మోహనాకారసాయి"
+    ],
+    "సాయి": [
+     16,
+     "సమ్మోహనాకారసాయి"
+    ]
+   },
+   "spoken": {
+    "లేడోయి": [
+     20,
+     "నీసాటి దైవంబు లేడోయి లేడోయి సమ్మోహనాకారసాయి"
+    ],
+    "సమ్మోహనాకారసాయి": [
+     16,
+     "సమ్మోహనాకారసాయి"
+    ],
+    "దైవంబు": [
+     20,
+     "నీసాటి దైవంబు లేడోయి లేడోయి సమ్మోహనాకారసాయి"
+    ],
+    "రూపము": [
+     95,
+     "సాయి అవధులెరుగని అవ్యయుని రూపము ముసాయి"
+    ],
+    "సాటి": [
+     56,
+     "నీ సాటి దైవంబు లేడోయి లేడు"
+    ],
+    "హరియించెను": [
+     76,
+     "బిడ్డ ఆకలి తీర్చ తపించెను సాయి అజ్ఞాన తిమిరాలు హరియించెను సాయి"
+    ],
+    "సృష్టినే": [
+     144,
+     "సృష్టినే నింపుకొనే ఆ విశ్వరూపము"
+    ],
+    "వ్యక్త": [
+     100,
+     "అవధులెరుగని అవ్యయుని రూపము సాయి అవ్యక్త ప్రేమకు వ్యక్త రూపము సాయి అవ్యక్త"
+    ],
+    "విశ్వరూపము": [
+     144,
+     "సృష్టినే నింపుకొనే ఆ విశ్వరూపము"
+    ],
+    "రూపమ్ము": [
+     172,
+     "సాయి రూపమ్ము గాంచగ తీరె దాహము సాయి రూపమ్ము గాంచగ తీరె దాహము"
+    ],
+    "యుగముల": [
+     164,
+     "యుగముల జీవి పరితాపము ఎన్ని యుగముల జీవి పరితాపము"
+    ],
+    "భవసాగరము": [
+     207,
+     "భవసాగరము"
+    ],
+    "పరితాపము": [
+     164,
+     "యుగముల జీవి పరితాపము ఎన్ని యుగముల జీవి పరితాపము"
+    ],
+    "నీసాటి": [
+     20,
+     "నీసాటి దైవంబు లేడోయి లేడోయి సమ్మోహనాకారసాయి"
+    ],
+    "ధన్యము": [
+     237,
+     "చేరగ జన్మ ధన్యము గురుని చరణాలు చేరగ జన్మమే ధన్యము"
+    ],
+    "దాటించు": [
+     209,
+     "దాటించు ఆ భవ్య నామము ఆద్యంతమే లేని ఆ దివ్య చరణము"
+    ],
+    "తీరె": [
+     172,
+     "సాయి రూపమ్ము గాంచగ తీరె దాహము సాయి రూపమ్ము గాంచగ తీరె దాహము"
+    ],
+    "తిమిరాలు": [
+     76,
+     "బిడ్డ ఆకలి తీర్చ తపించెను సాయి అజ్ఞాన తిమిరాలు హరియించెను సాయి"
+    ],
+    "తపించెను": [
+     76,
+     "బిడ్డ ఆకలి తీర్చ తపించెను సాయి అజ్ఞాన తిమిరాలు హరియించెను సాయి"
+    ],
+    "గాంచగ": [
+     172,
+     "సాయి రూపమ్ము గాంచగ తీరె దాహము సాయి రూపమ్ము గాంచగ తీరె దాహము"
+    ],
+    "అవ్యయుని": [
+     95,
+     "సాయి అవధులెరుగని అవ్యయుని రూపము ముసాయి"
+    ],
+    "అవధులెరుగని": [
+     95,
+     "సాయి అవధులెరుగని అవ్యయుని రూపము ముసాయి"
+    ],
+    "అణువణువు": [
+     148,
+     "అణువణువు వెలసిన ఆ పూర్ణ తత్వము"
+    ],
+    "భవ్య": [
+     209,
+     "దాటించు ఆ భవ్య నామము ఆద్యంతమే లేని ఆ దివ్య చరణము"
+    ],
+    "దాహము": [
+     172,
+     "సాయి రూపమ్ము గాంచగ తీరె దాహము సాయి రూపమ్ము గాంచగ తీరె దాహము"
+    ],
+    "కృపతోనే": [
+     229,
+     "కృపతోనే శ్రీసాయి శరణ శరత్గురుని కృపతోనే శ్రీ సాయి శరణము గురుని చరణాలు"
+    ],
+    "అవ్యక్త": [
+     100,
+     "అవధులెరుగని అవ్యయుని రూపము సాయి అవ్యక్త ప్రేమకు వ్యక్త రూపము సాయి అవ్యక్త"
+    ],
+    "లేడో": [
+     28,
+     "నీసాటి దైవం బంబు లేడోయి లేడో"
+    ],
+    "తీర్చ": [
+     76,
+     "బిడ్డ ఆకలి తీర్చ తపించెను సాయి అజ్ఞాన తిమిరాలు హరియించెను సాయి"
+    ],
+    "చేరగ": [
+     237,
+     "చేరగ జన్మ ధన్యము గురుని చరణాలు చేరగ జన్మమే ధన్యము"
+    ],
+    "గురుని": [
+     229,
+     "కృపతోనే శ్రీసాయి శరణ శరత్గురుని కృపతోనే శ్రీ సాయి శరణము గురుని చరణాలు"
+    ],
+    "అజ్ఞాన": [
+     76,
+     "బిడ్డ ఆకలి తీర్చ తపించెను సాయి అజ్ఞాన తిమిరాలు హరియించెను సాయి"
+    ],
+    "పరబ్రహ్మ": [
+     34,
+     "పరబ్రహ్మ తత్వమే"
+    ],
+    "తత్వమే": [
+     34,
+     "పరబ్రహ్మ తత్వమే"
+    ],
+    "చరణాలు": [
+     229,
+     "కృపతోనే శ్రీసాయి శరణ శరత్గురుని కృపతోనే శ్రీ సాయి శరణము గురుని చరణాలు"
+    ],
+    "తత్వము": [
+     148,
+     "అణువణువు వెలసిన ఆ పూర్ణ తత్వము"
+    ],
+    "చరణము": [
+     209,
+     "దాటించు ఆ భవ్య నామము ఆద్యంతమే లేని ఆ దివ్య చరణము"
+    ],
+    "జీవి": [
+     164,
+     "యుగముల జీవి పరితాపము ఎన్ని యుగముల జీవి పరితాపము"
+    ],
+    "వెలసిన": [
+     148,
+     "అణువణువు వెలసిన ఆ పూర్ణ తత్వము"
+    ],
+    "నామము": [
+     209,
+     "దాటించు ఆ భవ్య నామము ఆద్యంతమే లేని ఆ దివ్య చరణము"
+    ]
+   },
+   "phon": {
+    "సమ్మోహనాకార": "SMMHNKR",
+    "సాయి": "S",
+    "లేడోయి": "LT",
+    "సమ్మోహనాకారసాయి": "SMMHNKRS",
+    "దైవంబు": "TFMP",
+    "రూపము": "RPM",
+    "సాటి": "SX",
+    "హరియించెను": "HRMSN",
+    "సృష్టినే": "SRSSTN",
+    "వ్యక్త": "FKT",
+    "విశ్వరూపము": "FXFRPM",
+    "రూపమ్ము": "RPMM",
+    "యుగముల": "AKML",
+    "భవసాగరము": "PFSKRM",
+    "పరితాపము": "PRTPM",
+    "నీసాటి": "NSX",
+    "ధన్యము": "TNM",
+    "దాటించు": "TTMK",
+    "తీరె": "TR",
+    "తిమిరాలు": "TMRL",
+    "తపించెను": "TPMSN",
+    "గాంచగ": "KMKK",
+    "అవ్యయుని": "AFN",
+    "అవధులెరుగని": "AFTLRKN",
+    "అణువణువు": "ANFNF",
+    "భవ్య": "PF",
+    "దాహము": "THM",
+    "కృపతోనే": "KRPTN",
+    "అవ్యక్త": "AFKT",
+    "లేడో": "LT",
+    "తీర్చ": "TRK",
+    "చేరగ": "SRK",
+    "గురుని": "KRN",
+    "అజ్ఞాన": "AJN",
+    "పరబ్రహ్మ": "PRPRHM",
+    "తత్వమే": "TTFM",
+    "చరణాలు": "KRNL",
+    "తత్వము": "TTFM",
+    "చరణము": "KRNM",
+    "జీవి": "JF",
+    "వెలసిన": "FLSN",
+    "నామము": "NMM"
+   }
+  },
+  {
+   "id": "uJG0nEjQVOc",
+   "title": "అదిగదిగో వస్తోంది శ్రీసాయి పల్లకి || Adigadigo Vasthondi Sri Sai Pallaki (Telugu Devotional Song)",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-03",
+   "duration": "6:08",
+   "summary": "A Telugu devotional song from the Saipatham Music Album, \"Sarath Gaanajhari\" — \"Adigadigo Vasthondi Sri Sai Pallaki\": behold, Sri Sai's pallaki (palanquin) is coming, the Gurudeva's pallaki that carries the Guru who rules the world. The devotees are called to come and carry the pallaki, to call out His name with all their heart, and to dance in joy; our father, our God, Sharathchandra has come, and two eyes are not enough to behold His beauty. Lyrics by Gurubandhu, music by Sai Madhukar, sung by Sai Charan Bhaskaruni.",
+   "topics": [
+    {
+     "ts": "00:01:27",
+     "sec": 87,
+     "text": "Behold, Sri Sai's pallaki is coming — the Gurudeva's pallaki"
+    },
+    {
+     "ts": "00:02:21",
+     "sec": 141,
+     "text": "Come, people, let us carry the pallaki — call out His name with all your heart"
+    },
+    {
+     "ts": "00:03:28",
+     "sec": 208,
+     "text": "Our father, our God, Sharathchandra has come — two eyes are not enough to behold Him"
+    },
+    {
+     "ts": "00:04:40",
+     "sec": 280,
+     "text": "God Himself gives aarti to God — rare, unseen, our good fortune"
+    }
+   ],
+   "keywords": [
+    "అదిగదిగో వస్తోంది శ్రీసాయి పల్లకి",
+    "Adigadigo Vasthondi Sri Sai Pallaki",
+    "Sri Sai Pallaki",
+    "Telugu devotional song",
+    "Sarath Gaanajhari",
+    "Saipatham Music Album",
+    "Sai Charan Bhaskaruni",
+    "Sai Madhukar",
+    "Gurubandhu"
+   ],
+   "anchors": {
+    "అదిగదిగో": [
+     87,
+     "అదిగదిగో వస్తోంది శ్రీ సాయి పల్లకి"
+    ],
+    "వస్తోంది": [
+     87,
+     "అదిగదిగో వస్తోంది శ్రీ సాయి పల్లకి"
+    ],
+    "పల్లకి": [
+     87,
+     "అదిగదిగో వస్తోంది శ్రీ సాయి పల్లకి"
+    ]
+   },
+   "spoken": {
+    "రారండి": [
+     141,
+     "జనులారా రారండి మోద్దాము పల్లకి ఇలలోనే లేదండి ఇట్లాంటి"
+    ],
+    "అదిగదిగా": [
+     114,
+     "అదిగదిగా వస్తోంది శ్రీ సాయి పల్లకి"
+    ],
+    "గురుదేవుని": [
+     94,
+     "గురుదేవుని పల్లకి"
+    ],
+    "వేడుకగా": [
+     237,
+     "జీవితమే వేడుకగా"
+    ],
+    "వచ్చెనండి": [
+     214,
+     "వచ్చెనండి కన్నులు రెండు చాలవు ఆందం చూడండి"
+    ],
+    "మోద్దాము": [
+     141,
+     "జనులారా రారండి మోద్దాము పల్లకి ఇలలోనే లేదండి ఇట్లాంటి"
+    ],
+    "మారేటి": [
+     244,
+     "మారేటి ప్రేమంట జీవితమే వేడుకగా"
+    ],
+    "మహిమరపై": [
+     169,
+     "నామం ఎలుగెత్తి పిలవండి ఆ పిలుపే మహిమరపై చిందేసి ఆడండి ఆ"
+    ],
+    "మనదేగా": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "ప్రేమంట": [
+     244,
+     "మారేటి ప్రేమంట జీవితమే వేడుకగా"
+    ],
+    "చిందేసి": [
+     169,
+     "నామం ఎలుగెత్తి పిలవండి ఆ పిలుపే మహిమరపై చిందేసి ఆడండి ఆ"
+    ],
+    "చాలవు": [
+     214,
+     "వచ్చెనండి కన్నులు రెండు చాలవు ఆందం చూడండి"
+    ],
+    "ఇవ్వంగా": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "ఇలలోనే": [
+     141,
+     "జనులారా రారండి మోద్దాము పల్లకి ఇలలోనే లేదండి ఇట్లాంటి"
+    ],
+    "ఆదృశ్యం": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "ఆడండి": [
+     169,
+     "నామం ఎలుగెత్తి పిలవండి ఆ పిలుపే మహిమరపై చిందేసి ఆడండి ఆ"
+    ],
+    "శిరోమణిం": [
+     39,
+     "సద్గురు శిరోమణిం శరద్గురుదేవం"
+    ],
+    "మనసారా": [
+     156,
+     "ఇలలోనే లేదండి ఎట్లాంటి పల్లకి మనసారా"
+    ],
+    "జనులారా": [
+     141,
+     "జనులారా రారండి మోద్దాము పల్లకి ఇలలోనే లేదండి ఇట్లాంటి"
+    ],
+    "ఎలుగెత్తి": [
+     163,
+     "నామం ఎలుగెత్తి పిలవండి మనసారా"
+    ],
+    "అభయమే": [
+     296,
+     "అపురూపం ఆదృశ్యం అదృష్టం మనదేగా అభయమే మనకోసం"
+    ],
+    "శ్రీ": [
+     87,
+     "అదిగదిగో వస్తోంది శ్రీ సాయి పల్లకి"
+    ],
+    "దైవానికి": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "దిగివచ్చే": [
+     302,
+     "దిగివచ్చే రారండి అభయమే మనకోసం దిగివచ్చే రారండి"
+    ],
+    "కన్నులు": [
+     214,
+     "వచ్చెనండి కన్నులు రెండు చాలవు ఆందం చూడండి"
+    ],
+    "అపురూపం": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "శరద్గురుదేవం": [
+     39,
+     "సద్గురు శిరోమణిం శరద్గురుదేవం"
+    ],
+    "పిలుపే": [
+     169,
+     "నామం ఎలుగెత్తి పిలవండి ఆ పిలుపే మహిమరపై చిందేసి ఆడండి ఆ"
+    ],
+    "జీవితమే": [
+     237,
+     "జీవితమే వేడుకగా"
+    ],
+    "మనకోసం": [
+     296,
+     "అపురూపం ఆదృశ్యం అదృష్టం మనదేగా అభయమే మనకోసం"
+    ],
+    "పిలవండి": [
+     163,
+     "నామం ఎలుగెత్తి పిలవండి మనసారా"
+    ],
+    "దైవమే": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "అదృష్టం": [
+     280,
+     "దైవానికి దైవమే హారతే ఇవ్వంగా అపురూపం ఆదృశ్యం అదృష్టం మనదేగా"
+    ],
+    "లేదండి": [
+     141,
+     "జనులారా రారండి మోద్దాము పల్లకి ఇలలోనే లేదండి ఇట్లాంటి"
+    ],
+    "దేవుడు": [
+     208,
+     "మన తండ్రి మన దేవుడు శరణ చంద్రుడు"
+    ],
+    "తండ్రి": [
+     208,
+     "మన తండ్రి మన దేవుడు శరణ చంద్రుడు"
+    ],
+    "నామం": [
+     163,
+     "నామం ఎలుగెత్తి పిలవండి మనసారా"
+    ],
+    "చూడండి": [
+     214,
+     "వచ్చెనండి కన్నులు రెండు చాలవు ఆందం చూడండి"
+    ],
+    "సద్గురు": [
+     39,
+     "సద్గురు శిరోమణిం శరద్గురుదేవం"
+    ]
+   },
+   "phon": {
+    "అదిగదిగో": "ATKTK",
+    "వస్తోంది": "FSTMT",
+    "శ్రీసాయి": "XRS",
+    "పల్లకి": "PLLK",
+    "రారండి": "RRMT",
+    "అదిగదిగా": "ATKTK",
+    "గురుదేవుని": "KRTFN",
+    "వేడుకగా": "FTKK",
+    "వచ్చెనండి": "FKSNMT",
+    "మోద్దాము": "MTTM",
+    "మారేటి": "MRX",
+    "మహిమరపై": "MHMRP",
+    "మనదేగా": "MNTK",
+    "ప్రేమంట": "PRMMT",
+    "చిందేసి": "SMTX",
+    "చాలవు": "KLF",
+    "ఇవ్వంగా": "AFFMK",
+    "ఇలలోనే": "ALLN",
+    "ఆదృశ్యం": "ATRXM",
+    "ఆడండి": "ATMT",
+    "శిరోమణిం": "XRMNM",
+    "మనసారా": "MNSR",
+    "జనులారా": "JNLR",
+    "ఎలుగెత్తి": "ALJTX",
+    "అభయమే": "APM",
+    "శ్రీ": "XR",
+    "దైవానికి": "TFNK",
+    "దిగివచ్చే": "TJFKS",
+    "కన్నులు": "KNNL",
+    "అపురూపం": "APRPM",
+    "శరద్గురుదేవం": "XRTKRTFM",
+    "పిలుపే": "PLP",
+    "జీవితమే": "JFTM",
+    "మనకోసం": "MNKSM",
+    "పిలవండి": "PLFMT",
+    "దైవమే": "TFM",
+    "అదృష్టం": "ATRSSTM",
+    "లేదండి": "LTMT",
+    "దేవుడు": "TFT",
+    "తండ్రి": "TMTR",
+    "నామం": "NMM",
+    "చూడండి": "KTMT",
+    "సద్గురు": "STKR"
+   }
+  },
+  {
+   "id": "zdBEuieSnzE",
+   "title": "ఎట్లాగయ్యా నిను తెలిసేది || Etlagayya Ninu Telisedi (Telugu Devotional Song)",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-03",
+   "duration": "4:33",
+   "summary": "A Telugu devotional song from the Saipatham Music Album, \"Sarath Gaanajhari\" — \"Etlagayya Ninu Telisedi\": how, O Lord, can I ever know You, and how can I worship You? You appear as a dear one, yet remain a question to me; the whole world my small eyes see is ruled by You, and You seem everyone's own, yet beyond all. You hear all our pleas, hold our hand and lead us, and change the very course of the world. Lyrics by Gurubandhu, music by Sai Madhukar, sung by Lipsika Bhashyam.",
+   "topics": [
+    {
+     "ts": "00:00:18",
+     "sec": 18,
+     "text": "How can I know You, and how can I worship You?"
+    },
+    {
+     "ts": "00:01:19",
+     "sec": 79,
+     "text": "The whole world my small eyes see is ruled by You"
+    },
+    {
+     "ts": "00:02:31",
+     "sec": 151,
+     "text": "You hear all our pleas, hold our hand and lead us"
+    },
+    {
+     "ts": "00:03:34",
+     "sec": 214,
+     "text": "You give us all we ask, and teach us how to ask"
+    }
+   ],
+   "keywords": [
+    "ఎట్లాగయ్యా నిను తెలిసేది",
+    "Etlagayya Ninu Telisedi",
+    "Etlagayya",
+    "Telugu devotional song",
+    "Sarath Gaanajhari",
+    "Saipatham Music Album",
+    "Lipsika Bhashyam",
+    "Sai Madhukar",
+    "Gurubandhu"
+   ],
+   "anchors": {
+    "ఎట్లాగయ్యా": [
+     18,
+     "ఎట్లాగయ్యా నిను తెలిసేది"
+    ],
+    "నిను": [
+     18,
+     "ఎట్లాగయ్యా నిను తెలిసేది"
+    ],
+    "తెలిసేది": [
+     18,
+     "ఎట్లాగయ్యా నిను తెలిసేది"
+    ]
+   },
+   "spoken": {
+    "కొలిచేది": [
+     22,
+     "ఏమని నిన్ను నే కొలిచేది"
+    ],
+    "ఏమని": [
+     22,
+     "ఏమని నిన్ను నే కొలిచేది"
+    ],
+    "నిన్ను": [
+     22,
+     "ఏమని నిన్ను నే కొలిచేది"
+    ],
+    "గరిస": [
+     120,
+     "ఏమని నిన్ను నే కొలిచేది స గరిస స గరిస"
+    ],
+    "వాడిలా": [
+     92,
+     "ఘటనా ఘటనలు శాసించే అందరి వాడిలా అనిపిస్తావు"
+    ],
+    "కనిపిస్తావు": [
+     101,
+     "అందరి వాడిలా కనిపిస్తావు అంతలోనే"
+    ],
+    "అనిపిస్తావు": [
+     92,
+     "ఘటనా ఘటనలు శాసించే అందరి వాడిలా అనిపిస్తావు"
+    ],
+    "పదాల": [
+     232,
+     "పదాల కందని భావం నీవు పదాల కందనీ భావం నీవు పరమాత్మవయ"
+    ],
+    "అందరి": [
+     92,
+     "ఘటనా ఘటనలు శాసించే అందరి వాడిలా అనిపిస్తావు"
+    ],
+    "నీవు": [
+     232,
+     "పదాల కందని భావం నీవు పదాల కందనీ భావం నీవు పరమాత్మవయ"
+    ],
+    "భావం": [
+     232,
+     "పదాల కందని భావం నీవు పదాల కందనీ భావం నీవు పరమాత్మవయ"
+    ]
+   },
+   "phon": {
+    "ఎట్లాగయ్యా": "ATLK",
+    "నిను": "NN",
+    "తెలిసేది": "TLST",
+    "కొలిచేది": "KLST",
+    "ఏమని": "AMN",
+    "నిన్ను": "NNN",
+    "గరిస": "KRS",
+    "వాడిలా": "FTL",
+    "కనిపిస్తావు": "KNPSTF",
+    "అనిపిస్తావు": "ANPSTF",
+    "పదాల": "PTL",
+    "అందరి": "AMTR",
+    "నీవు": "NF",
+    "భావం": "PFM"
+   }
+  },
+  {
+   "id": "ctlXSbV23oM",
+   "title": "Day 3: Sai Bhajana || Sri Babuji's 16th Aradhana — Festival of Grace (Telugu Bhajans)",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-06",
+   "duration": "1:42:47",
+   "summary": "Devotional bhajan singing on Day 3 of Sri Babuji's 16th Aradhana, Festival of Grace — twelve Telugu bhajans sung by devotees, opening with \"పాడితే సాయిబాబా పాట పాడాలి\" (sing Baba's song, worship Baba with devotion) and closing with \"సద్గురు సాయినాథ్ మహారాజ్ కి జై\" and \"సద్గురు శ్రీ సాయినాథు శరత్ బాబుజీకి జై\". A longer cut of the Day 3 bhajana session also posted as 1cUVal_kBQQ (86 min, captions pending); song boundaries below follow the \"సద్గురు సాయినాథ్ మహారాజ్ కి జై\" markers between songs. Song names are not given in the video — each entry below is identified by its opening line as captioned.",
+   "topics": [
+    {
+     "ts": "00:00:00",
+     "sec": 0,
+     "text": "పాడితే సాయిబాబా పాట పాడాలి — opening bhajan: sing Baba's song with devotion, worship Baba with flowers"
+    },
+    {
+     "ts": "00:05:20",
+     "sec": 320,
+     "text": "గురు మహిమ అపార మహిమ — the Guru's glory is boundless"
+    },
+    {
+     "ts": "00:09:51",
+     "sec": 591,
+     "text": "మానస భజరే గురు చరణం — O mind, worship the Guru's feet"
+    },
+    {
+     "ts": "00:14:36",
+     "sec": 876,
+     "text": "సర్వమా పూజ్య బాబా — long instrumental stretches, few lyric cues"
+    },
+    {
+     "ts": "00:21:48",
+     "sec": 1308,
+     "text": "నీవే నా గురువే నా దైవం — You alone are my Guru, my God, my life"
+    },
+    {
+     "ts": "00:31:21",
+     "sec": 1881,
+     "text": "హృదయ మందిరమే ఆవో సాయి — come into the temple of my heart, Sai"
+    },
+    {
+     "ts": "00:38:08",
+     "sec": 2288,
+     "text": "సాయి మలచిన ప్రేమరథం — the chariot of love Sai fashioned; with a శరణం (refuge) verse"
+    },
+    {
+     "ts": "00:57:08",
+     "sec": 3428,
+     "text": "శ్రీ సాయి మందిరం — Sri Sai's temple"
+    },
+    {
+     "ts": "01:04:55",
+     "sec": 3895,
+     "text": "కలయ నిజమా ఏమి భాగ్యము — is this a dream or truly my good fortune?"
+    },
+    {
+     "ts": "01:10:40",
+     "sec": 4240,
+     "text": "నీవే గురుదేవా, మా సర్వం నీవయ్యా — You alone are Gurudeva, You are our everything"
+    },
+    {
+     "ts": "01:20:15",
+     "sec": 4815,
+     "text": "శిరిడీ సాయిని భజింపరే — worship Shirdi Sai"
+    },
+    {
+     "ts": "01:27:48",
+     "sec": 5268,
+     "text": "నీవే దయా సింధువు — You are the ocean of compassion, the father who protects us"
+    }
+   ],
+   "keywords": [
+    "Sai Bhajana",
+    "Bhajan",
+    "devotional singing",
+    "Festival of Grace 2026",
+    "16th Aradhana",
+    "Aradhana 2026",
+    "Day 3",
+    "Telugu bhajans",
+    "పాడితే సాయిబాబా పాట పాడాలి",
+    "గురు మహిమ అపార మహిమ",
+    "మానస భజరే గురు చరణం",
+    "నీవే నా గురువే నా దైవం",
+    "హృదయ మందిరమే ఆవో సాయి",
+    "శ్రీ సాయి మందిరం",
+    "శిరిడీ సాయిని భజింపరే",
+    "నీవే దయా సింధువు"
+   ],
+   "anchors": {
+    "గురు": [
+     0,
+     "సద్గురు శ్రీ సాయినాధుని సరే"
+    ],
+    "నా": [
+     0,
+     "సద్గురు శ్రీ సాయినాధుని సరే"
+    ],
+    "సాయి": [
+     0,
+     "సద్గురు శ్రీ సాయినాధుని సరే"
+    ],
+    "శ్రీ": [
+     0,
+     "సద్గురు శ్రీ సాయినాధుని సరే"
+    ],
+    "పాడితే": [
+     6,
+     "శ్రీ పాడితే సాయిబాబా పాట పాడాలి"
+    ],
+    "సాయిబాబా": [
+     6,
+     "శ్రీ పాడితే సాయిబాబా పాట పాడాలి"
+    ],
+    "పాట": [
+     6,
+     "శ్రీ పాడితే సాయిబాబా పాట పాడాలి"
+    ],
+    "పాడాలి": [
+     6,
+     "శ్రీ పాడితే సాయిబాబా పాట పాడాలి"
+    ],
+    "మహిమ": [
+     200,
+     "మనసార సాయికి వెళ్దాము మహిమాలిలో"
+    ],
+    "grace": [
+     226,
+     "మహిమ వెదయాలి ఆయన మహిమ పడబడాలి"
+    ],
+    "దయా": [
+     226,
+     "మహిమ వెదయాలి ఆయన మహిమ పడబడాలి"
+    ],
+    "హృదయ": [
+     247,
+     "సాయి జయ జయ హృదయ సాయిమా"
+    ],
+    "అపార": [
+     323,
+     "అపార మహిమ గురు మహిమ"
+    ],
+    "మానస": [
+     591,
+     "మానస భజరే గురు శరణం"
+    ],
+    "భజరే": [
+     591,
+     "మానస భజరే గురు శరణం"
+    ],
+    "చరణం": [
+     617,
+     "గురుచరణం మానస భజరే"
+    ],
+    "నీవే": [
+     1315,
+     "నీవే"
+    ],
+    "గురువే": [
+     1320,
+     "నా గురువే నా దైవం"
+    ],
+    "దైవం": [
+     1320,
+     "నా గురువే నా దైవం"
+    ],
+    "మందిరమే": [
+     1881,
+     "హృదయ మందిరమే ఆవో సాయి"
+    ],
+    "ఆవో": [
+     1881,
+     "హృదయ మందిరమే ఆవో సాయి"
+    ],
+    "మందిరం": [
+     3428,
+     "జై సాయి మందిరం శ్రీ సాయి మందిరం"
+    ],
+    "శిరిడీ": [
+     4815,
+     "సాయిని భజింపబరే శిరిడీ సాయిని భజింపబరే"
+    ],
+    "సాయిని": [
+     4815,
+     "సాయిని భజింపబరే శిరిడీ సాయిని భజింపబరే"
+    ],
+    "భజింపరే": [
+     4823,
+     "సాయిని భజింపరే శిరిడీ సాయిని భజింపబరే"
+    ],
+    "సింధువు": [
+     5273,
+     "నీవే దయా సింధువు"
+    ]
+   },
+   "spoken": {
+    "నామము": [
+     3068,
+     "బాబా నామమే భవ్య నామము బాబా నామమే భవ్య నామము"
+    ],
+    "బలము": [
+     2321,
+     "సాయి బలము సాయి బలము నడిపే మహిమ బలము మమ్ము నడిపే మహిమ బలము"
+    ],
+    "మహిమా": [
+     366,
+     "గురు మహిమా పతిత పావనం"
+    ],
+    "నావే": [
+     1391,
+     "నా గురువే నావే నామ నా గురువే నా సమ"
+    ],
+    "నామమే": [
+     3068,
+     "బాబా నామమే భవ్య నామము బాబా నామమే భవ్య నామము"
+    ],
+    "సాయినా": [
+     306,
+     "సద్గురు సాయినా మహారాజ్కి జై సద్గురు శ్రీ సాయినా"
+    ],
+    "నీదేవా": [
+     4397,
+     "నా యేసు నీదేవా"
+    ],
+    "మందిరము": [
+     3570,
+     "మందిరము"
+    ],
+    "భవ్య": [
+     3068,
+     "బాబా నామమే భవ్య నామము బాబా నామమే భవ్య నామము"
+    ],
+    "విమోచన": [
+     1974,
+     "విమోచన దర్శనమే"
+    ],
+    "నడిపే": [
+     2321,
+     "సాయి బలము సాయి బలము నడిపే మహిమ బలము మమ్ము నడిపే మహిమ బలము"
+    ],
+    "నీవేనయ్యా": [
+     4457,
+     "తల్లి తండ్రి నీవేనయ్యా నీలమై"
+    ],
+    "జీవం": [
+     1325,
+     "నా గురువే నా జీవం"
+    ],
+    "నాం": [
+     1511,
+     "నా గురువే నాం నా గురువే నాం"
+    ],
+    "వెళదాము": [
+     171,
+     "రారండి సాయి స్తుతి వెళదాము సాయిబాయము"
+    ],
+    "ఉండాలయ్యా": [
+     4316,
+     "ఉండాలయ్యా అనుక్షణము"
+    ],
+    "ప్రాణం": [
+     1680,
+     "నా ప్రాణం నాగు నాం"
+    ],
+    "దైవమే": [
+     3920,
+     "దైవమే గురువాయనాడు"
+    ],
+    "ఆనందము": [
+     3185,
+     "నామము ఆనందము"
+    ],
+    "ేవా": [
+     4731,
+     "ేవా ేవా"
+    ],
+    "వతము": [
+     2306,
+     "భక్తి వరదము సాయి వతము సాయి వతము సాయి వతము సాయి వతము"
+    ],
+    "భజింపబరే": [
+     4815,
+     "సాయిని భజింపబరే శిరిడీ సాయిని భజింపబరే"
+    ],
+    "ప్రాణము": [
+     3526,
+     "ప్రాణము కోరిన కోటే"
+    ],
+    "నాగు": [
+     1680,
+     "నా ప్రాణం నాగు నాం"
+    ],
+    "నాకుే": [
+     1526,
+     "నాగువే నా బంధం నాకుే"
+    ],
+    "ధ్యానించిన": [
+     4080,
+     "ధ్యానించిన మనం"
+    ],
+    "గురువాయ": [
+     3931,
+     "దైవమే గురువాయ నాకు వలాడు దైవమే గురువాయ నాకు హృదయామా"
+    ],
+    "గుదేవా": [
+     5721,
+     "గుదేవా గుదేవా"
+    ],
+    "మనము": [
+     2437,
+     "చూపిన మనము"
+    ],
+    "నాయి": [
+     1925,
+     "సాయి నాయి"
+    ],
+    "మమ్ము": [
+     2321,
+     "సాయి బలము సాయి బలము నడిపే మహిమ బలము మమ్ము నడిపే మహిమ బలము"
+    ],
+    "స్తుతి": [
+     171,
+     "రారండి సాయి స్తుతి వెళదాము సాయిబాయము"
+    ],
+    "యేసయ్యా": [
+     3295,
+     "యేసయ్యా"
+    ],
+    "తండ్రి": [
+     287,
+     "మహిమ తండ్రి మహిమ"
+    ],
+    "సదానందము": [
+     3505,
+     "రూపు సదానందము ఎదురునున్న"
+    ],
+    "వెలచిన": [
+     5405,
+     "నీవు నాకై వెలచిన దైవము నీవు నీవు దేవము నీవు మాకై వెలిచిన దైవము నీవు"
+    ],
+    "వాతలను": [
+     3169,
+     "వరియించెడి నామము వాతలను వరియించెని నామము వాతలను వరియించడి నామము వాతలను వరియించడి"
+    ],
+    "మారెదము": [
+     154,
+     "మారెదము రారండి"
+    ],
+    "మాదయ్యా": [
+     4296,
+     "మాదయ్యా"
+    ],
+    "మనసార": [
+     186,
+     "మనసార సాయికి వెళదాము సాయిబాబా క్రీస్తు వెళదాము మనసార"
+    ]
+   },
+   "phon": {
+    "పాడితే": "PTT",
+    "సాయిబాబా": "SPP",
+    "పాట": "PT",
+    "పాడాలి": "PTL",
+    "గురు": "KR",
+    "మహిమ": "MHM",
+    "అపార": "APR",
+    "మానస": "MNS",
+    "భజరే": "PJR",
+    "చరణం": "KRNM",
+    "నీవే": "NF",
+    "నా": "N",
+    "గురువే": "KRF",
+    "దైవం": "TFM",
+    "హృదయ": "HRT",
+    "మందిరమే": "MMTRM",
+    "ఆవో": "AF",
+    "సాయి": "S",
+    "శ్రీ": "XR",
+    "మందిరం": "MMTRM",
+    "శిరిడీ": "XRT",
+    "సాయిని": "SN",
+    "భజింపరే": "PJMPR",
+    "దయా": "T",
+    "సింధువు": "SMTF",
+    "సర్వమా": "SRFM",
+    "పూజ్య": "PJ",
+    "బాబా": "PP",
+    "మలచిన": "MLSN",
+    "ప్రేమరథం": "PRMR0M",
+    "శరణం": "XRNM",
+    "కలయ": "KL",
+    "నిజమా": "NJM",
+    "ఏమి": "AM",
+    "భాగ్యము": "PJM",
+    "గురుదేవా": "KRTF",
+    "మా": "M",
+    "సర్వం": "SRFM",
+    "నీవయ్యా": "NF",
+    "నామము": "NMM",
+    "బలము": "PLM",
+    "మహిమా": "MHM",
+    "నావే": "NF",
+    "నామమే": "NMM",
+    "సాయినా": "SN",
+    "నీదేవా": "NTF",
+    "మందిరము": "MMTRM",
+    "భవ్య": "PF",
+    "విమోచన": "FMKN",
+    "నడిపే": "NTP",
+    "నీవేనయ్యా": "NFN",
+    "జీవం": "JFM",
+    "నాం": "NM",
+    "వెళదాము": "FLTM",
+    "ఉండాలయ్యా": "AMTL",
+    "ప్రాణం": "PRNM",
+    "దైవమే": "TFM",
+    "ఆనందము": "ANMTM",
+    "ేవా": "F",
+    "వతము": "FTM",
+    "భజింపబరే": "PJMPPR",
+    "ప్రాణము": "PRNM",
+    "నాగు": "NK",
+    "నాకుే": "NK",
+    "ధ్యానించిన": "TNMSN",
+    "గురువాయ": "KRF",
+    "గుదేవా": "KTF",
+    "మనము": "MNM",
+    "నాయి": "N",
+    "మమ్ము": "MMM",
+    "స్తుతి": "STX",
+    "యేసయ్యా": "AS",
+    "తండ్రి": "TMTR",
+    "సదానందము": "STNMTM",
+    "వెలచిన": "FLSN",
+    "వాతలను": "FTLN",
+    "మారెదము": "MRTM",
+    "మాదయ్యా": "MT",
+    "మనసార": "MNSR"
+   }
+  },
+  {
    "id": "1cUVal_kBQQ",
    "title": "Day 3:Sai Bhajana || SRI BABUJI'S 16TH Aradhana — FESTIVAL OF GRACE (10 -17 NOV 2026)",
    "lang": "english",
@@ -76004,6 +77496,437 @@ window.SAILIB_SEARCH_INDEX = {
    "phon": {}
   },
   {
+   "id": "iWnKaMB3yao",
+   "title": "Sri Sai Baba Satsang - Dec 3 -2026 Satsang",
+   "lang": "telugu",
+   "channel": "SaiSEEkers",
+   "date": "2026-12-03",
+   "duration": "1:59:03",
+   "summary": "A December 3, 2026 Thursday satsang on the SaiSEEkers channel, presented over Shirdi Samadhi Mandir footage. After opening stills and music, Jai chanting, and the nitya prarthana — Sri Babuji's Telugu rendering of Bhagavan Ramana Maharshi's Arunachala Padikam adapted to Sai, the devotee's prayer to be swallowed whole by Sai, to have the doer-'I' burnt in the fire of His grace, and to sing \"Sai vanti daivambu ledoyi\" in one voice — Sai Baba namam plays over Samadhi Mandir darshan footage. From 01:08:00 to 01:25:00 the discourse answers a devotee's question: should Baba be meditated upon as the saguna form, or as the nirguna form? Sri Babuji answers that the personal must be developed first — sagunopasana leads to nirgunopasana — and that no one is as saguna as Baba is. He takes Ramana Maharshi as the pinnacle of sagunopasana: Ramana never left the foot of Arunachala, yet taught the formless Atman; and the sari story — Ramana receiving a devotee's mother's sari at his feet instead of philosophizing it away. Tukaram and Kabir are hard to call saguna or nirguna, yet they said \"Rama, Rama\". \"We are saguna... Baba is important to me\": wherever Baba is, that is my heaven — even in hell I will stay if Baba is there; whatever He gives is a crore to me. The form is only a window to formlessness — don't look at the frame, look into the window. \"Even now I worship Baba and I think of Baba's form.\" Baba's own words: \"Meditate on me as bliss. If you can't do it, look at my form.\" Look at Baba's photo naturally, as you look at me — close your eyes when you feel like it, open them when you feel like it — and meditate with \"Baba is not just that\". To be happy and blissful is itself meditation on Baba. The satsang closes with the aarti, namam, live footage of Guruji seated before Baba, and two English prayer slides at 01:50:00. The full spoken discourse is now transcribed from the YouTube auto-captions (te-orig), which landed on 2026-12-04; they cover 00:18:47–01:56:19 and confirm the slide passages — Ramana's hill, the sari, Tukaram and Kabir, 'Baba is important to me', the window — adding the spoken detail between the slides. The English turns (01:16:00–01:19:15) and the closing English prayer (01:50:00–01:50:30) come out garbled in the Telugu auto-captions and are given here from the on-screen slides instead, marked [slide]. The earlier slide-based reading is preserved as a backup.",
+   "topics": [
+    {
+     "ts": "00:19:00",
+     "sec": 1140,
+     "text": "Invocation: Jai to Sadguru Sainath and to Sri Babuji"
+    },
+    {
+     "ts": "00:19:30",
+     "sec": 1170,
+     "text": "Arunachala Padikam in Sai form — Ramana's verses adapted to Sai"
+    },
+    {
+     "ts": "00:22:00",
+     "sec": 1320,
+     "text": "One prayer only: swallow this 'I' in this very moment"
+    },
+    {
+     "ts": "00:25:00",
+     "sec": 1500,
+     "text": "The 'I' rising from the heart — trample it into the source"
+    },
+    {
+     "ts": "00:29:00",
+     "sec": 1740,
+     "text": "\"Sai vanti daivambu ledoyi\" — pray with single-minded love"
+    },
+    {
+     "ts": "00:30:00",
+     "sec": 1800,
+     "text": "That is my hope, my aim, my longing"
+    },
+    {
+     "ts": "01:08:00",
+     "sec": 4080,
+     "text": "The discourse begins — do devotees feel Baba suffers?"
+    },
+    {
+     "ts": "01:09:00",
+     "sec": 4140,
+     "text": "Develop it as personal first — sagunopasana leads to nirgunopasana"
+    },
+    {
+     "ts": "01:10:00",
+     "sec": 4200,
+     "text": "Ramana: a hill as God, a lifetime gazing at it in bliss"
+    },
+    {
+     "ts": "01:11:30",
+     "sec": 4290,
+     "text": "The mother's sari at Ramana's feet"
+    },
+    {
+     "ts": "01:12:45",
+     "sec": 4365,
+     "text": "The mahatmas of the Panduranga Bhakta Vijayam"
+    },
+    {
+     "ts": "01:13:00",
+     "sec": 4380,
+     "text": "Tukaram and Kabir — \"Rama\" is not Dasaratha's son"
+    },
+    {
+     "ts": "01:13:45",
+     "sec": 4425,
+     "text": "\"We are saguna... Baba is important to me\""
+    },
+    {
+     "ts": "01:14:15",
+     "sec": 4455,
+     "text": "Whatever Baba gives is my sadgati; wherever He is, that is my heaven"
+    },
+    {
+     "ts": "01:15:00",
+     "sec": 4500,
+     "text": "\"Baba Himself is my heaven\" — Baba is God, God is Baba"
+    },
+    {
+     "ts": "01:16:30",
+     "sec": 4590,
+     "text": "The question: will devotees feel abandoned after Mahasamadhi?"
+    },
+    {
+     "ts": "01:17:00",
+     "sec": 4620,
+     "text": "I would have realized Baba was not the form at all, by the very look itself"
+    },
+    {
+     "ts": "01:17:45",
+     "sec": 4665,
+     "text": "The form is only a means to formlessness — the window"
+    },
+    {
+     "ts": "01:18:45",
+     "sec": 4725,
+     "text": "\"Even now I worship Baba and I think of Baba's form\""
+    },
+    {
+     "ts": "01:19:15",
+     "sec": 4755,
+     "text": "Baba's words: \"Meditate on me as bliss. If you can't do it, look at my form\""
+    },
+    {
+     "ts": "01:19:30",
+     "sec": 4770,
+     "text": "\"Meditate on Me as the embodiment of bliss\" — Baba's teaching"
+    },
+    {
+     "ts": "01:20:15",
+     "sec": 4815,
+     "text": "What Baba meant by 'form' — His actions themselves are His form"
+    },
+    {
+     "ts": "01:20:30",
+     "sec": 4830,
+     "text": "No need to look at the picture, basically — yet the picture too is Baba"
+    },
+    {
+     "ts": "01:21:15",
+     "sec": 4875,
+     "text": "We do not know what the embodiment of bliss is — so meditate on His form"
+    },
+    {
+     "ts": "01:22:15",
+     "sec": 4935,
+     "text": "Look at Baba's photo the same way — continuously, naturally"
+    },
+    {
+     "ts": "01:23:15",
+     "sec": 4995,
+     "text": "Don't strain — it is not some sadhana to sit straining the brain"
+    },
+    {
+     "ts": "01:24:45",
+     "sec": 5085,
+     "text": "The form is a window to the infinite Reality"
+    },
+    {
+     "ts": "01:25:00",
+     "sec": 5100,
+     "text": "To be happy and blissful is itself meditation on Baba"
+    },
+    {
+     "ts": "01:36:00",
+     "sec": 5760,
+     "text": "Closing live footage — devotees in the darshan queue; Guruji seated before Baba"
+    },
+    {
+     "ts": "01:50:00",
+     "sec": 6600,
+     "text": "Lord Sainath, take care of us, thy children (English prayer)"
+    }
+   ],
+   "keywords": [
+    "Sri Sai Baba Satsang Dec 3 2026",
+    "December 3 2026",
+    "Thursday satsang",
+    "SaiSEEkers",
+    "Arunachala Padikam",
+    "Ramana Maharshi",
+    "saguna nirguna",
+    "saguna upasana",
+    "nirguna upasana",
+    "Mahasamadhi",
+    "form and formlessness",
+    "Saipatham Shirdi",
+    "Sri Babuji",
+    "Sai vanti daivambu ledoyi",
+    "Panduranga Bhakta Vijayam",
+    "Tukaram",
+    "Kabir",
+    "window",
+    "Baba's photo",
+    "aarti",
+    "nitya prarthana",
+    "Sai Baba namam"
+   ],
+   "anchors": {
+    "baba": [
+     0,
+     "[Shirdi Samadhi Mandir footage — no readable on-screen text; the \"॥ ॐ श्री साईनाथाय नमः ॥\" banner over Baba's portrait is visible at 00:05:0"
+    ],
+    "shirdi": [
+     0,
+     "[Shirdi Samadhi Mandir footage — no readable on-screen text; the \"॥ ॐ श्री साईनाथाय नमः ॥\" banner over Baba's portrait is visible at 00:05:0"
+    ],
+    "sri": [
+     1128,
+     "[Opening Jai chanting: \"Sri Sachchidananda Sadguru Sainath Maharaj ki Jai\" — ASR, 18:48–19:46]"
+    ],
+    "sai": [
+     1830,
+     "[Sai Baba namam over Shirdi Samadhi Mandir darshan footage — no readable on-screen text; the namam stretch runs to about 01:08:00]"
+    ],
+    "namam": [
+     1830,
+     "[Sai Baba namam over Shirdi Samadhi Mandir darshan footage — no readable on-screen text; the namam stretch runs to about 01:08:00]"
+    ],
+    "mahasamadhi": [
+     4590,
+     "Guruji, Baba said if you can't meditate on me in the form of bliss, meditate on my form. For those of us attached to form, can devotees feel"
+    ],
+    "form": [
+     4590,
+     "Guruji, Baba said if you can't meditate on me in the form of bliss, meditate on my form. For those of us attached to form, can devotees feel"
+    ],
+    "formlessness": [
+     4665,
+     "The form is only a means to formlessness. That's why I always give the example of the window — Don't look at the frame, look into the window"
+    ],
+    "window": [
+     4665,
+     "The form is only a means to formlessness. That's why I always give the example of the window — Don't look at the frame, look into the window"
+    ],
+    "aarti": [
+     5115,
+     "[Aarti and Shirdi Samadhi Mandir darshan footage — no readable on-screen text]"
+    ]
+   },
+   "spoken": {
+    "ధ్యానించు": [
+     4770,
+     "\"నన్ను ఆనందస్వరూపంగా ధ్యానించు! అది సాధ్యపడకపోతే, నా ఈ రూపాన్ని ధ్యానించు!\" అన్నది శ్రీసాయ"
+    ],
+    "తండ్రీ": [
+     1350,
+     "ఓ నా తండ్రీ! నేను చిరకాలం నుండి కమలం దగ్గర కష్టలాగ నీ పాదాల దగ్గర ఉన్నాను. తుమ్మెద మాదిరి "
+    ],
+    "ఆనందస్వరూపంగా": [
+     4770,
+     "\"నన్ను ఆనందస్వరూపంగా ధ్యానించు! అది సాధ్యపడకపోతే, నా ఈ రూపాన్ని ధ్యానించు!\" అన్నది శ్రీసాయ"
+    ],
+    "సగుణమా": [
+     4170,
+     "డైరెక్ట్‌గా నిర్గుణోపాసనకి... ఏమో నాకు తెలియదుగానీ, నాకు తెలిసి అట్లా వీలుపడదు. వాళ్ళు ఒక "
+    ],
+    "నిర్గుణమా": [
+     4170,
+     "డైరెక్ట్‌గా నిర్గుణోపాసనకి... ఏమో నాకు తెలియదుగానీ, నాకు తెలిసి అట్లా వీలుపడదు. వాళ్ళు ఒక "
+    ],
+    "నన్ను": [
+     1260,
+     "ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమై పోతున్న అసంఖ్యాక జీవుల"
+    ],
+    "సాయినాథా": [
+     1260,
+     "ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమై పోతున్న అసంఖ్యాక జీవుల"
+    ],
+    "పిక్చర్": [
+     4830,
+     "బేసిక్‌గా పిక్చర్‌ను చూడాల్సిన అవసరం లేదు... పిక్చర్ అనే అవసరం లేదు. పిక్చర్ కూడా బాబానే. "
+    ],
+    "శ్రీసాయినాథుని": [
+     1140,
+     "శ్రీసచ్చిదానంద సద్గురు సాయినాథ్ మహారాజ్‌కీ జై!! సద్గురు శ్రీసాయినాథుని శరత్‌బాబూజీకీ జై!!"
+    ],
+    "చూడాల్సిన": [
+     4830,
+     "బేసిక్‌గా పిక్చర్‌ను చూడాల్సిన అవసరం లేదు... పిక్చర్ అనే అవసరం లేదు. పిక్చర్ కూడా బాబానే. "
+    ],
+    "రామా": [
+     4380,
+     "తుకారాంని సగుణమా, నిర్గుణమా అంటే చెప్పడం కష్టం. కబీర్‌ని సగుణమా, నిర్గుణమా అంటే చెప్పడం కష"
+    ],
+    "చూస్తున్నారా": [
+     4920,
+     "మీరు ఇప్పుడు నన్ను చూస్తున్నారు. కళ్ళు మూసుకొని చూస్తున్నారా? కళ్ళు తెరచుకొని చూస్తున్నారా"
+    ],
+    "చీర": [
+     4320,
+     "ఒక్కసారి అదిరిపోయి లేచి కూర్చున్నారు. ఏంటి, ఏం చేస్తున్నావు నువ్వు? అమ్మ చీర తీసుకొచ్చి కా"
+    ],
+    "కళ్ళు": [
+     4815,
+     "అక్కడ రూపం అంటే ఆయన ఉద్దేశ్యం ఏంటి? ఇట్లా కూర్చొని, రూపం మీద అట్లా కళ్ళు ఆర్పకుండా చూస్తూవ"
+    ],
+    "పర్సనల్": [
+     4110,
+     "పర్సనల్ ఎఫినిటీ లేనిదే ఇన్‌పర్సనల్ ఎఫినిటీ పెరగదా సార్? స్పిరిచ్యువల్‌గా ప్రేమించడం, ఆరాధి"
+    ],
+    "సగుణోపాసన": [
+     4140,
+     "కనుక దీన్ని పర్సనల్‌గా ముందు దాన్ని డెవలప్ చేసుకోవాలి. చేసుకోవాలి. అదేగా చెప్పేది, ఇందాకటి"
+    ],
+    "మధురైలో": [
+     4215,
+     "ఏం ఆత్మ ఎక్కడైనా లేదా, మధురైలో లేదా, అమెరికాలో లేదా, అమెరికాకు ఎందుకు పోలేదు? ఆ కొండ పాదం "
+    ],
+    "ఎఫినిటీ": [
+     4110,
+     "పర్సనల్ ఎఫినిటీ లేనిదే ఇన్‌పర్సనల్ ఎఫినిటీ పెరగదా సార్? స్పిరిచ్యువల్‌గా ప్రేమించడం, ఆరాధి"
+    ],
+    "రూపాన్ని": [
+     4770,
+     "\"నన్ను ఆనందస్వరూపంగా ధ్యానించు! అది సాధ్యపడకపోతే, నా ఈ రూపాన్ని ధ్యానించు!\" అన్నది శ్రీసాయ"
+    ],
+    "ధ్యానించాలి": [
+     5055,
+     "అది ఎంతవరకు ఉపయోగమన్నారు? అదిగాని నువ్వు పొందలేకపోతే దాన్ని (ఈ రూపాన్ని) ధ్యానించు అన్నారు"
+    ],
+    "కిటికీ": [
+     5070,
+     "కిటికీలో నుంచి చూసినప్పుడు కిటికీ ఆకాశం రూపంలో కనిపిస్తుంది. కానీ ఆకాశం కిటికీ రూపంలో లేదు"
+    ],
+    "మీమాంస": [
+     4410,
+     "కాబట్టి సగుణమా, నిర్గుణమా అనేటువంటి మీమాంస ఉండదు. సగుణమా, నిర్గుణమా అనే మీమాంస ఎవరికి వస్త"
+    ],
+    "నిర్గుణోపాసనకి": [
+     4140,
+     "కనుక దీన్ని పర్సనల్‌గా ముందు దాన్ని డెవలప్ చేసుకోవాలి. చేసుకోవాలి. అదేగా చెప్పేది, ఇందాకటి"
+    ],
+    "ధ్యానించాలా": [
+     4575,
+     "బాబాను సగుణ రూపంగా ధ్యానించాలా లేక నిర్గుణ రూపంగా ధ్యానించాలా?"
+    ],
+    "దీనుణ్ణి": [
+     1260,
+     "ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమై పోతున్న అసంఖ్యాక జీవుల"
+    ],
+    "కాసేపైన": [
+     4965,
+     "చక్కగా ఇప్పుడు నన్నెలా చూస్తున్నారో అలాగే బాబా ఫోటో వైపు కూడా చూస్తూ ఉండండి చాలు. కాసేపైన "
+    ],
+    "ఎంటనంటే": [
+     4125,
+     "ఇప్పుడు పర్సనల్ ఎఫినిటీ ఎంటనంటే, అక్కడ పర్సన్ నిజంగా లేదు కనుక, అది లాండ్ అయ్యేది ఇన్‌పర్స"
+    ],
+    "ఆనందస్వరూపం": [
+     4860,
+     "\"నన్ను ఆనందస్వరూపంగా ధ్యానించు, అలా వీలు కాకపోతే నా ఈ స్వస్వరూపాన్ని ధ్యానించు\" అన్నారు కద"
+    ],
+    "అనంటే": [
+     4395,
+     "పోనీ రామా అందామా అనంటే, అరే, నువ్వనుకున్నట్టు దశరథుని కొడుకు ఉన్నాడే, వాడు రాముడు కాదు. వా"
+    ],
+    "లేడోయి": [
+     1740,
+     "సాయివంటి దైవంబు లేడోయి లేడోయి!! ప్రజలందరి నోట సాయినామం పలకాలి! సర్వత్రా సాయిరూపం రంజిల్లాల"
+    ],
+    "సాధ్యపడకపోతే": [
+     4770,
+     "\"నన్ను ఆనందస్వరూపంగా ధ్యానించు! అది సాధ్యపడకపోతే, నా ఈ రూపాన్ని ధ్యానించు!\" అన్నది శ్రీసాయ"
+    ],
+    "లెవల్": [
+     4410,
+     "కాబట్టి సగుణమా, నిర్గుణమా అనేటువంటి మీమాంస ఉండదు. సగుణమా, నిర్గుణమా అనే మీమాంస ఎవరికి వస్త"
+    ],
+    "ఎందుకూ": [
+     1380,
+     "ఓ సాయినాథా! నేను ఈ ప్రపంచంలో సగర్వంగా తలెత్తి తిరక్కుండా నా బుద్ధిని (ప్రపంచజ్ఞానాన్ని) అప"
+    ],
+    "పాదాల": [
+     1260,
+     "ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమై పోతున్న అసంఖ్యాక జీవుల"
+    ],
+    "ఆకాశం": [
+     1470,
+     "అద్వితీయుడవైన ఓ పరిశుద్ధుడా! ఆకాశం, గాలి, అగ్ని, నీరు, భూమి (పంచభూతాలు) అనంతమైన జీవకోటి, చ"
+    ],
+    "సాయివంటి": [
+     1740,
+     "సాయివంటి దైవంబు లేడోయి లేడోయి!! ప్రజలందరి నోట సాయినామం పలకాలి! సర్వత్రా సాయిరూపం రంజిల్లాల"
+    ],
+    "లోనికి": [
+     1500,
+     "హృదయం నుండి 'నేను' (మిథ్యానేను) అని తలెత్తుతున్న వీడెవడు? నీ కరుణతో వీడినెత్తిమీద నీ పాదాన"
+    ],
+    "లాండ్": [
+     4125,
+     "ఇప్పుడు పర్సనల్ ఎఫినిటీ ఎంటనంటే, అక్కడ పర్సన్ నిజంగా లేదు కనుక, అది లాండ్ అయ్యేది ఇన్‌పర్స"
+    ],
+    "నిర్గుణానికి": [
+     4350,
+     "సగుణోపాసనలో ఉండేవాడు సగుణోపాసనలోనే ఉంటాడు, కానీ వాడు ఎప్పుడో నిర్గుణానికి వెళ్ళిపోయి ఉంటాడ"
+    ],
+    "రూపం": [
+     4770,
+     "\"నన్ను ఆనందస్వరూపంగా ధ్యానించు! అది సాధ్యపడకపోతే, నా ఈ రూపాన్ని ధ్యానించు!\" అన్నది శ్రీసాయ"
+    ]
+   },
+   "phon": {
+    "ధ్యానించు": "TNMK",
+    "తండ్రీ": "TMTR",
+    "ఆనందస్వరూపంగా": "ANMTSFRPMK",
+    "సగుణమా": "SKNM",
+    "నిర్గుణమా": "NRKNM",
+    "నన్ను": "NNN",
+    "సాయినాథా": "SN0",
+    "పిక్చర్": "PKKR",
+    "శ్రీసాయినాథుని": "XRSN0N",
+    "చూడాల్సిన": "KTLSN",
+    "రామా": "RM",
+    "చూస్తున్నారా": "KSTNNR",
+    "చీర": "SR",
+    "కళ్ళు": "KLL",
+    "పర్సనల్": "PRSNL",
+    "సగుణోపాసన": "SKNPSN",
+    "మధురైలో": "MTRL",
+    "ఎఫినిటీ": "AFNT",
+    "రూపాన్ని": "RPNN",
+    "ధ్యానించాలి": "TNMKL",
+    "కిటికీ": "KTK",
+    "మీమాంస": "MMMS",
+    "నిర్గుణోపాసనకి": "NRKNPSNK",
+    "ధ్యానించాలా": "TNMKL",
+    "దీనుణ్ణి": "TNNN",
+    "కాసేపైన": "KSPN",
+    "ఎంటనంటే": "AMTNMT",
+    "ఆనందస్వరూపం": "ANMTSFRPM",
+    "అనంటే": "ANMT",
+    "లేడోయి": "LT",
+    "సాధ్యపడకపోతే": "STPTKPT",
+    "లెవల్": "LFL",
+    "ఎందుకూ": "AMTK",
+    "పాదాల": "PTL",
+    "ఆకాశం": "AKXM",
+    "సాయివంటి": "SFMX",
+    "లోనికి": "LNK",
+    "లాండ్": "LMT",
+    "నిర్గుణానికి": "NRKNNK",
+    "రూపం": "RPM"
+   }
+  },
+  {
    "id": "NXr9nz5FtrA",
    "title": "Guruji’s Last Live Darshan in India On OCTOBER 31st 2010 Chennai",
    "lang": "music",
@@ -76202,6 +78125,500 @@ window.SAILIB_SEARCH_INDEX = {
    ],
    "anchors": {},
    "spoken": {},
+   "phon": {}
+  },
+  {
+   "id": "lpyCf4RlsaE",
+   "title": "Sri Sai Baba Satsang - Dec 5 -2026 Satsang",
+   "lang": "english",
+   "channel": "SaiSEEkers",
+   "date": "2026-12-05",
+   "duration": "3:17:01",
+   "summary": "Saturday satsang of 5 December 2026 on the SaiSEEkers channel, presented over Shirdi Samadhi Mandir footage. After opening stills and music, Jai chanting, and the nitya prarthana — Sri Babuji's Telugu rendering of Bhagavan Ramana Maharshi's Arunachala Padikam adapted to Sai — Sai Baba namam plays over darshan footage. From 00:37 to 01:29 the discourse answers, in English, what the path is: \"Guruji's path is path of clarity and fulfillment.\" Sri Babuji teaches that clarity is needed even for nirvana, mukti, or Baba's sakshatkar; that clarity must be earned, not merely received; that eighty per cent worldly responsibilities and twenty per cent spiritual need can both be experienced happily once the pulls are harmonized; that we are all pieces of iron and Baba is the magnet; and that the crux is a three-point formula — have a goal, an object; be on guard against whatever dilutes it; and focus, doing what keeps the focus up — judged by how you spend a single day. The same teaching is then given again as the subtitled \"Purity of Means\" video: nobody is worthy and nobody is unworthy, Baba's grace is the governor's signature that makes a piece of paper a currency note; the seeker is the one who has clarity of his object; analysis, not discussion, is what sadhana needs; Gangaji Maharaj's shortcut and Gandhi's Non-Cooperation Movement show that the means matter more than the end — a pure goal cannot be reached through impure means. The satsang closes with the meaning of the aarti in English, the aarti, namam, and darshan stills — the last hour silent.",
+   "topics": [
+    {
+     "ts": "00:09:42",
+     "sec": 582,
+     "text": "Opening Jai chanting (\"Sri Sachchidananda Sadguru Sainath Maharaj ki Jai\")"
+    },
+    {
+     "ts": "00:37:16",
+     "sec": 2236,
+     "text": "(In English) The discourse begins — \"Guruji's path is path of clarity and fulfillment\"; clarity needed even for nirvana, mukti, Baba's sakshatkar"
+    },
+    {
+     "ts": "00:39:00",
+     "sec": 2340,
+     "text": "Clarity is not achieved, it is earned — \"You will earn your clarity. I'm asking you to earn it\""
+    },
+    {
+     "ts": "00:40:00",
+     "sec": 2400,
+     "text": "Eighty per cent worldly, twenty per cent spiritual — harmonise the pulls"
+    },
+    {
+     "ts": "00:41:49",
+     "sec": 2509,
+     "text": "Iron and magnet — \"we are all pieces of iron and Baba is the magnet\""
+    },
+    {
+     "ts": "00:43:08",
+     "sec": 2588,
+     "text": "First have a goal, your object of love; focus; discrimination"
+    },
+    {
+     "ts": "00:46:09",
+     "sec": 2769,
+     "text": "\"I never try to put a goal in you\" — choose the goal that triggers love in your heart"
+    },
+    {
+     "ts": "00:48:12",
+     "sec": 2892,
+     "text": "Focus needs no maintenance when there is love; \"we are responsible for our own happiness\""
+    },
+    {
+     "ts": "00:51:02",
+     "sec": 3062,
+     "text": "\"To blame is to be lame\" — the three-point formula: goal, guard, focus"
+    },
+    {
+     "ts": "00:55:07",
+     "sec": 3307,
+     "text": "Shortness of life; the river and the flow — \"you will never get bored\""
+    },
+    {
+     "ts": "00:57:39",
+     "sec": 3459,
+     "text": "Gandhi and the Non-Cooperation Movement (audio telling)"
+    },
+    {
+     "ts": "01:00:58",
+     "sec": 3658,
+     "text": "Rituals — re-enacted expression of love"
+    },
+    {
+     "ts": "01:06:01",
+     "sec": 3961,
+     "text": "The offering — your talent is a gift from Baba (\"Work – A Concrete Sense of Connection\")"
+    },
+    {
+     "ts": "01:11:08",
+     "sec": 4268,
+     "text": "\"Purity of Means\" (subtitled video) — \"Don't think that people... are greater\""
+    },
+    {
+     "ts": "01:12:20",
+     "sec": 4340,
+     "text": "Nobody is worthy and nobody is unworthy — the currency note"
+    },
+    {
+     "ts": "01:14:00",
+     "sec": 4440,
+     "text": "The three-point formula — \"You are the examiner\""
+    },
+    {
+     "ts": "01:15:00",
+     "sec": 4500,
+     "text": "Clarity of what we want — the seeker vs the ordinary man"
+    },
+    {
+     "ts": "01:18:00",
+     "sec": 4680,
+     "text": "\"Do you really want to be near Baba?\" — choose an object and stick to it"
+    },
+    {
+     "ts": "01:20:00",
+     "sec": 4800,
+     "text": "Brainwash, self-inquiry, and \"theoretically you want it\""
+    },
+    {
+     "ts": "01:21:40",
+     "sec": 4900,
+     "text": "Analysis, not discussion — dissect your whole being"
+    },
+    {
+     "ts": "01:23:00",
+     "sec": 4980,
+     "text": "Gangaji Maharaj and the shortcut"
+    },
+    {
+     "ts": "01:24:20",
+     "sec": 5060,
+     "text": "The end is always abstract — means more important than the end"
+    },
+    {
+     "ts": "01:26:40",
+     "sec": 5200,
+     "text": "Gandhi and the Non-Cooperation Movement (video telling) — adherence to the means"
+    },
+    {
+     "ts": "01:29:40",
+     "sec": 5380,
+     "text": "Closing Jai card"
+    },
+    {
+     "ts": "01:30:00",
+     "sec": 5400,
+     "text": "\"Sai vanti daivambu ledoyi\" song (to ~01:35)"
+    },
+    {
+     "ts": "01:49:12",
+     "sec": 6552,
+     "text": "Sai Baba namam"
+    },
+    {
+     "ts": "02:07:30",
+     "sec": 7650,
+     "text": "(In English) The meaning of the aarti about to be performed — \"Lord Sainath, take care of us, thy children\""
+    },
+    {
+     "ts": "02:09:17",
+     "sec": 7757,
+     "text": "\"Let us now join together and perform the Aarti now\""
+    }
+   ],
+   "keywords": [
+    "December 5 2026",
+    "Saturday satsang",
+    "SaiSEEkers",
+    "nitya prarthana",
+    "Arunachala Padikam",
+    "Sai Baba namam",
+    "clarity",
+    "fulfillment",
+    "path of clarity",
+    "three-point formula",
+    "goal",
+    "object of love",
+    "iron and magnet",
+    "Baba is the magnet",
+    "purity of means",
+    "means and end",
+    "Gangaji Maharaj",
+    "shortcut",
+    "Gandhi",
+    "Non-Cooperation Movement",
+    "Chauri Chaura",
+    "Himalayan blunder",
+    "Quit India",
+    "rituals",
+    "offering",
+    "talent",
+    "Nishkama Yoga",
+    "aarti meaning",
+    "Lord Sainath",
+    "Sai vanti daivambu ledoyi",
+    "Rose Petals",
+    "Work"
+   ],
+   "anchors": {
+    "sai": [
+     582,
+     "Sree Satchidan, Sadguru Sai Na Maharaj, Sadguru Sree Sai Na Dhoni."
+    ],
+    "maharaj": [
+     582,
+     "Sree Satchidan, Sadguru Sai Na Maharaj, Sadguru Sree Sai Na Dhoni."
+    ],
+    "lord": [
+     871,
+     "Oh Lord Krishna, if you hold your feet, I will be a aggressor in the absence of wisdom"
+    ],
+    "india": [
+     889,
+     "I will accept my India."
+    ],
+    "love": [
+     1017,
+     "You are the form of love in the form of a sign."
+    ],
+    "end": [
+     1135,
+     "There is no end to this life."
+    ],
+    "vanti": [
+     1184,
+     "Sai Vanti Daivambu Ledo Ilyedo"
+    ],
+    "daivambu": [
+     1184,
+     "Sai Vanti Daivambu Ledo Ilyedo"
+    ],
+    "path": [
+     2247,
+     "They are asking me what path you are following. I said even though it is not like, just tell them, just for the sake of fun you tell them."
+    ],
+    "clarity": [
+     2257,
+     "Guruji's path is path of clarity and fulfillment. It is what important."
+    ],
+    "fulfillment": [
+     2257,
+     "Guruji's path is path of clarity and fulfillment. It is what important."
+    ],
+    "baba": [
+     2265,
+     "Everything clarity. That clarity is needed even if a Nirvana or Nibbana or Mukti or Moksha or even Baba's Akshatkar or whatever it comes."
+    ],
+    "iron": [
+     2509,
+     "As I have given you the example of a piece of iron and a magnet, the same thing, again I have played."
+    ],
+    "magnet": [
+     2509,
+     "As I have given you the example of a piece of iron and a magnet, the same thing, again I have played."
+    ],
+    "goal": [
+     2588,
+     "I always tell you that first have a goal, your object of love."
+    ],
+    "object": [
+     2588,
+     "I always tell you that first have a goal, your object of love."
+    ],
+    "work": [
+     2838,
+     "That is your goal. And I respect all the people who really work for them, dedicated."
+    ],
+    "three": [
+     3090,
+     "But the general thing is, three things always I tell you to remember."
+    ],
+    "point": [
+     3181,
+     "The third point is, first remembering the goal."
+    ],
+    "arunachala": [
+     3243,
+     "How come we are for self enquiry? For Ramana? For Bhagawan? For Arunachala? For Baba? For Guruji?"
+    ],
+    "non": [
+     3459,
+     "In 1921, there is a non-cooperation movement, such a grand success."
+    ],
+    "cooperation": [
+     3459,
+     "In 1921, there is a non-cooperation movement, such a grand success."
+    ],
+    "movement": [
+     3459,
+     "In 1921, there is a non-cooperation movement, such a grand success."
+    ],
+    "gandhi": [
+     3503,
+     "Gandhi said that the whole non-cooperation movement should be done under non-violence."
+    ],
+    "himalayan": [
+     3576,
+     "the kids said, people said that this Himalayan blunder,"
+    ],
+    "blunder": [
+     3576,
+     "the kids said, people said that this Himalayan blunder,"
+    ],
+    "means": [
+     3632,
+     "Just because of one incident there, a big movement was postponed, but that is the adherence to the means."
+    ],
+    "rituals": [
+     3658,
+     "All the rituals are there because of this. Once it was an expression of love, an action which expresses some emotion."
+    ],
+    "meaning": [
+     3725,
+     "If it becomes simple mechanical, there is no meaning in ritual. Then we can throw away the ritual."
+    ],
+    "offering": [
+     4070,
+     "A real offering to Baba, that's all. Then that has such a satisfaction."
+    ],
+    "talent": [
+     4106,
+     "What more Nishkama Yoga than that. Somebody writes that it is their talent."
+    ],
+    "nishkama": [
+     4106,
+     "What more Nishkama Yoga than that. Somebody writes that it is their talent."
+    ],
+    "yoga": [
+     4106,
+     "What more Nishkama Yoga than that. Somebody writes that it is their talent."
+    ],
+    "formula": [
+     4449,
+     "you are missing these three points. Three-point formula. Just remember this three-point formula,"
+    ],
+    "aarti": [
+     7650,
+     "Let us understand and grasp the meaning of Aarti, which we are about to perform."
+    ],
+    "sainath": [
+     7681,
+     "For Sainath, take care of us, thy children, by always keeping thy gracious eye on us."
+    ]
+   },
+   "spoken": {
+    "things": [
+     2443,
+     "Those who are really troubled by that, these things won't come."
+    ],
+    "tell": [
+     2247,
+     "They are asking me what path you are following. I said even though it is not like, just te"
+    ],
+    "police": [
+     3535,
+     "There, the police assaulted some villagers."
+    ],
+    "come": [
+     2281,
+     "We should be clear about that. Many people come to me and ask, I think, Guruji, that I rea"
+    ],
+    "stop": [
+     2784,
+     "And just like a goalkeeper, trying to stop the other balls coming and stretching this goal"
+    ],
+    "but": [
+     2374,
+     "Maybe you experience it like that. It doesn't matter. But I have to tell you, you have to "
+    ],
+    "misati": [
+     5418,
+     "Misati Dhaivambu le hoi ledoi"
+    ],
+    "some": [
+     2764,
+     "Go on doing some other pursuits which will be more beneficial to you, more profitable to y"
+    ],
+    "examination": [
+     2679,
+     "You are saying that I want to pass this examination."
+    ],
+    "way": [
+     2465,
+     "Because of our lack of clarity and understanding, those pulls, they are pulling this way a"
+    ],
+    "flowing": [
+     3392,
+     "is when we see a flowing stream, what happens is subconsciously."
+    ],
+    "dhaivambu": [
+     5418,
+     "Misati Dhaivambu le hoi ledoi"
+    ],
+    "experience": [
+     2294,
+     "Is it true that I realized it myself? I got an experience of liberation, Guruji."
+    ],
+    "village": [
+     3529,
+     "there would become, there is a village called Chawarachowri, a small village."
+    ],
+    "hours": [
+     3096,
+     "There are all the hours and hours of my chatting."
+    ],
+    "many": [
+     2281,
+     "We should be clear about that. Many people come to me and ask, I think, Guruji, that I rea"
+    ],
+    "whether": [
+     2631,
+     "Whether this is helping me to focus on my object of love or not."
+    ],
+    "violence": [
+     3503,
+     "Gandhi said that the whole non-cooperation movement should be done under non-violence."
+    ],
+    "congress": [
+     3569,
+     "And then the whole Congress party and all the other parties,"
+    ],
+    "like": [
+     2247,
+     "They are asking me what path you are following. I said even though it is not like, just te"
+    ],
+    "party": [
+     3569,
+     "And then the whole Congress party and all the other parties,"
+    ],
+    "actually": [
+     3033,
+     "how can we actually see that we are responsible?"
+    ],
+    "trace": [
+     4094,
+     "Not a trace of commercialism in it, not a trace of business in it, not a trace of selfishn"
+    ],
+    "goon": [
+     5146,
+     "We are always on the goon on the goon at every moment that we are"
+    ],
+    "anything": [
+     2308,
+     "We don't have clarity in anything. What we need first is clarity."
+    ],
+    "ritual": [
+     3725,
+     "If it becomes simple mechanical, there is no meaning in ritual. Then we can throw away the"
+    ],
+    "pass": [
+     2679,
+     "You are saying that I want to pass this examination."
+    ],
+    "because": [
+     2465,
+     "Because of our lack of clarity and understanding, those pulls, they are pulling this way a"
+    ],
+    "conflict": [
+     2422,
+     "Otherwise, you will be always in a conflict in the hands of the dilemma."
+    ],
+    "any": [
+     2500,
+     "Then we can experience every bit of it without any clash, without any conflict."
+    ],
+    "pulled": [
+     2450,
+     "So, we are pulled by different pulls."
+    ],
+    "give": [
+     2325,
+     "Fulfillment and clarity. The path is the path of clarity. Whatever the additional lengths "
+    ],
+    "such": [
+     2475,
+     "If you have harmonized them in such a way, if you put them in a proper order,"
+    ],
+    "trying": [
+     2642,
+     "And if many people have the same kind of things to do, then they help each other in trying"
+    ],
+    "towards": [
+     2929,
+     "The thoughts will be always going again and again towards them."
+    ],
+    "shot": [
+     5003,
+     "Don't come in the shot"
+    ],
+    "other": [
+     2642,
+     "And if many people have the same kind of things to do, then they help each other in trying"
+    ],
+    "remember": [
+     3090,
+     "But the general thing is, three things always I tell you to remember."
+    ],
+    "big": [
+     3517,
+     "Anyway, India is such a big country."
+    ],
+    "well": [
+     2379,
+     "People are not able to do anything fully well. What I ask them is, try to have clarity."
+    ]
+   },
    "phon": {}
   }
  ]
