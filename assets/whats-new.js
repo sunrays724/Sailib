@@ -1,6 +1,12 @@
 /* What's New — running list of major feature updates, newest first */
 window.SAILIB_WHATS_NEW = [
   {
+    date: "2026-12-07",
+    title: "Gurudeva songs — 63 more on the Music page",
+    desc: "Songs from the Gurudeva: All Songs playlist — Aradhana 2026 and Nadarpanam songs, darshan videos and namam — now searchable by title, lyrics and visuals like Guruji walking or sitting in namam.",
+    link: "/music/"
+  },
+  {
     date: "2026-12-01",
     title: "Full Length Satsangs — 19 historic satsangs in transcript style",
     desc: "Nineteen historic satsangs from 1991–2006, now as full transcriptions with topic sections, a quiz and daily-life takeaways — follow along in English and Telugu, turn by turn.",
