@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-12-06 05:40 UTC",
-  "video_count": 822,
+  "generated_at": "2026-12-11 06:24 UTC",
+  "video_count": 828,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -77093,6 +77093,520 @@ window.SAILIB_SEARCH_INDEX = {
    }
   },
   {
+   "id": "5Ey6LIuQDso",
+   "title": "నువ్వే ఎన్నుకున్నాక  || శరత్‌ గానఝరి || Sarath Gaanajhari BTS (Behind The Song)-Sabiha",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-10",
+   "duration": "1:50",
+   "summary": "A behind-the-song studio video: singer Sabiha talks about recording \"నువ్వే ఎన్నుకున్నాక\" (Nuvve Ennukunnaka) for this year's Saipatham album for Sri Babuji's Aradhana. She says she is very happy to have got the chance to sing it, that Sai Madhukar composed it beautifully and Gurubandhu wrote the lyrics. Between her words she sings a few lines of the song, and closes by hoping listeners will support it.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Sabiha introduces herself and the song — \"Nuvve Ennukunnaka\""
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Happy to sing in this year's Saipatham album for Guruji's Aradhana"
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Sings \"Nuvve Ennukunnaka — Nee padasa cherukunnaka\""
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Sai Madhukar composed it; Gurubandhu wrote the lyrics"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Asks listeners to support the song"
+    }
+   ],
+   "keywords": [
+    "Nuvve Ennukunnaka",
+    "నువ్వే ఎన్నుకున్నాక",
+    "Sabiha",
+    "behind the song",
+    "Sarath Gaanajhari",
+    "Saipatham",
+    "Sai Madhukar",
+    "Gurubandhu",
+    "Aradhana album",
+    "devotional song"
+   ],
+   "anchors": {
+    "నువ్వే": [
+     34,
+     "నువ్వే ఎన్నుకున్నాక"
+    ],
+    "ఎన్నుకున్నాక": [
+     34,
+     "నువ్వే ఎన్నుకున్నాక"
+    ]
+   },
+   "spoken": {
+    "పాటని": [
+     44,
+     "ఈ పాటని చాలా చక్కగా మధుకర్ గారు స్వరపరిచారు."
+    ],
+    "నిను": [
+     79,
+     "నిను దేనికై"
+    ],
+    "చక్కటి": [
+     29,
+     "భాగంగా ఈ సంవత్సరం నాకుొక చక్కటి పాట పాడే అవకాశం దొరికినందుకు చాలా ఆనందంగా ఉంది."
+    ],
+    "ఏమని": [
+     72,
+     "నాతో అనుగమిస్తున్నాక ఏమని అర్ధించెను"
+    ],
+    "సంవత్సరం": [
+     23,
+     "పూజ్య గురువుగారి ఆరాధన మహోత్సవానికి సాయి పథం ప్రతి సంవత్సరం చేస్తున్న ఆల్బం లో"
+    ],
+    "బాగుంది": [
+     86,
+     "నీ కాదు ఏదో అన్నావు చాలా బాగుంది చాలా బాగుంది ఏమని అర్ధించును"
+    ]
+   },
+   "phon": {
+    "నువ్వే": "NFF",
+    "ఎన్నుకున్నాక": "ANNKNNK",
+    "పాటని": "PTN",
+    "నిను": "NN",
+    "చక్కటి": "KKKX",
+    "ఏమని": "AMN",
+    "సంవత్సరం": "SMFTSRM",
+    "బాగుంది": "PKMT"
+   }
+  },
+  {
+   "id": "D6QhTpqXdkI",
+   "title": "ఎట్లాగయ్యా నిను తెలిసేది || శరత్‌ గానఝరి || Sarath Gaanajhari BTS (Behind The Song)-Lipsika Bhashyam",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-10",
+   "duration": "1:43",
+   "summary": "A behind-the-song studio video: singer Lipsika Bhashyam talks about recording \"ఎట్లాగయ్యా నిను తెలిసేది\" (Etlagayya Ninu Telisedi) for this year's Saipatham album for Sri Babuji's Aradhana. Per the video description, Gurubandhu wrote the lyrics and Sai Madhukar composed it. In the video she speaks to camera in the studio, sings at the microphone, and a flautist is shown playing; the only on-screen text is the title card, her name caption and the end card, so her spoken words are not transcribed here.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Title card \"Sarath Gaana Jhari\""
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Lipsika Bhashyam speaks to camera in the studio"
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Sings at the studio microphone"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Flautist in the studio; \"Saipatham\" end card"
+    }
+   ],
+   "keywords": [
+    "Etlagayya Ninu Telisedi",
+    "ఎట్లాగయ్యా నిను తెలిసేది",
+    "Lipsika Bhashyam",
+    "behind the song",
+    "Sarath Gaanajhari",
+    "Saipatham",
+    "Sai Madhukar",
+    "Gurubandhu",
+    "Aradhana album",
+    "devotional song"
+   ],
+   "anchors": {
+    "sarath": [
+     10,
+     "[Title card: \"Sarath Gaana Jhari\" with a sketch of Guruji]"
+    ],
+    "lipsika": [
+     20,
+     "[Lipsika Bhashyam speaking to camera; name caption \"LIPSIKA BHASHYAM\"]"
+    ],
+    "bhashyam": [
+     20,
+     "[Lipsika Bhashyam speaking to camera; name caption \"LIPSIKA BHASHYAM\"]"
+    ],
+    "saipatham": [
+     100,
+     "[End card: \"Saipatham\" over lotus art]"
+    ]
+   },
+   "spoken": {
+    "singing": [
+     50,
+     "[Lipsika Bhashyam singing at the studio microphone — no on-screen text]"
+    ],
+    "desk": [
+     30,
+     "[Studio: mixing desk — no on-screen text]"
+    ],
+    "speaking": [
+     20,
+     "[Lipsika Bhashyam speaking to camera; name caption \"LIPSIKA BHASHYAM\"]"
+    ]
+   },
+   "phon": {
+    "ఎట్లాగయ్యా": "ATLK",
+    "నిను": "NN",
+    "తెలిసేది": "TLST"
+   }
+  },
+  {
+   "id": "SmVc4YjR2tY",
+   "title": "సమ్మోహనాకార సాయి || శరత్‌ గానఝరి || Sarath Gaanajhari BTS (Behind The Song)-Pavan Charan Bonila",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-10",
+   "duration": "2:57",
+   "summary": "A behind-the-song studio video for \"సమ్మోహనాకార సాయి\" (Sammohanakara Sai). Composer Sai Madhukar talks about how the tune came to him almost at once on seeing the script — in Pantuvari raga, in a very different time signature — and singer Pavan Charan Bonila talks about the luck of getting to sing it in this year's Aradhana album. Pavan sings lines of the song in the studio, and the composer praises his gamakas, emotion and dynamics. Pavan closes by saying the line \"avyakta premaku vyakta rupamu Sai\" came from Guruji, that the song will live on, and that singing it feels like the merit of a past birth.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "The composer on how the tune came at once — Pantuvari raga"
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Pavan Charan on singing in this year's Aradhana album"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Pavan sings \"Sammohanakara Sai\" in the studio"
+    },
+    {
+     "ts": "00:02",
+     "sec": 120,
+     "text": "The lyrics \"avyakta premaku vyakta rupamu Sai\" came from Guruji"
+    },
+    {
+     "ts": "00:02",
+     "sec": 120,
+     "text": "Pavan: a song that will live on; singing it is past-birth merit"
+    }
+   ],
+   "keywords": [
+    "Sammohanakara Sai",
+    "సమ్మోహనాకార సాయి",
+    "Pavan Charan Bonila",
+    "behind the song",
+    "Sarath Gaanajhari",
+    "Saipatham",
+    "Sai Madhukar",
+    "Pantuvari raga",
+    "Aradhana album",
+    "devotional song"
+   ],
+   "anchors": {
+    "సాయి": [
+     57,
+     "అలాగ ఈ సంవత్సరం అది మా అన్నయ్య శ్రీ సాయి మధుకర్ గారు కంపోజ చేయడం ఈ పాట ముఖ్యంగా"
+    ]
+   },
+   "spoken": {
+    "పవన్": [
+     76,
+     "అలాగే మా పవన్ అతి అద్భుతంగా పాడారు నేను దాన్ని ఇంత"
+    ],
+    "పాట": [
+     23,
+     "వెంటనే ఒక్క సెకండ్ లో ట్యూన్ వస్తుంది. ఆ ఆ కేటగిరీకి చెందిన ఒక అద్భుతమైన ఆ పాట"
+    ],
+    "మధుకర్": [
+     57,
+     "అలాగ ఈ సంవత్సరం అది మా అన్నయ్య శ్రీ సాయి మధుకర్ గారు కంపోజ చేయడం ఈ పాట ముఖ్యంగా"
+    ],
+    "ట్యూన్": [
+     23,
+     "వెంటనే ఒక్క సెకండ్ లో ట్యూన్ వస్తుంది. ఆ ఆ కేటగిరీకి చెందిన ఒక అద్భుతమైన ఆ పాట"
+    ],
+    "రూపము": [
+     88,
+     "ఫెంటాస్టిక్ సింగర్ ఎత్త ప్రేమకు వ్యత్త రూపము ఎత్తరూ"
+    ],
+    "థాంక్యూ": [
+     105,
+     "థాంక్స్ పవన్ థాంక్యూ థాంక్యూ"
+    ],
+    "అదృష్టం": [
+     63,
+     "నాకు లభించడం చాలా అదృష్టం అండి నేను పాడడం నాకు చాలా అదృష్టం"
+    ],
+    "ప్రేమకు": [
+     88,
+     "ఫెంటాస్టిక్ సింగర్ ఎత్త ప్రేమకు వ్యత్త రూపము ఎత్తరూ"
+    ],
+    "అద్భుతంగా": [
+     35,
+     "అద్భుతంగా రాశారు. సో ఇది చూసిన వెంటనే ఆల్మోస్ట్ ఒక వన్ టూ మినిట్స్ లో నేను"
+    ],
+    "అద్భుతమైన": [
+     23,
+     "వెంటనే ఒక్క సెకండ్ లో ట్యూన్ వస్తుంది. ఆ ఆ కేటగిరీకి చెందిన ఒక అద్భుతమైన ఆ పాట"
+    ],
+    "లేడోయి": [
+     112,
+     "దైవం లేడోయి లేడోయి"
+    ],
+    "చూసిన": [
+     16,
+     "అందరికీ నమస్కారం అండి ఆ ఒక కంపోజర్ జీవితంలో కొన్నిసార్లు స్క్రిప్ట్ చూసిన"
+    ],
+    "లెవెల్": [
+     82,
+     "చేస్తే ఒక వేరే లెవెల్ కి తీసుకెళ్లి ఆ గమకాలు ఆ ఎమోషన్ ఆ డైనమిక్స్ హి ఇస్"
+    ],
+    "వెంటనే": [
+     23,
+     "వెంటనే ఒక్క సెకండ్ లో ట్యూన్ వస్తుంది. ఆ ఆ కేటగిరీకి చెందిన ఒక అద్భుతమైన ఆ పాట"
+    ],
+    "ఓకే": [
+     95,
+     "ఎత్తరూపము బాగుంది ఓకే ఓకే"
+    ],
+    "నమస్కారం": [
+     16,
+     "అందరికీ నమస్కారం అండి ఆ ఒక కంపోజర్ జీవితంలో కొన్నిసార్లు స్క్రిప్ట్ చూసిన"
+    ],
+    "వెరీ": [
+     152,
+     "అలాగే కొన్ని ఏంటనేది వెరీ వెరీ స్పెషల్ టు హార్ట్"
+    ],
+    "జీవితంలో": [
+     16,
+     "అందరికీ నమస్కారం అండి ఆ ఒక కంపోజర్ జీవితంలో కొన్నిసార్లు స్క్రిప్ట్ చూసిన"
+    ],
+    "డిఫరెంట్": [
+     30,
+     "ఇది అంటే నేను యాక్చువల్లీ ఒక డిఫరెంట్ చాలా డిఫరెంట్ టైం సిగ్నేచర్ లో చాలా"
+    ],
+    "అలాగే": [
+     76,
+     "అలాగే మా పవన్ అతి అద్భుతంగా పాడారు నేను దాన్ని ఇంత"
+    ],
+    "అండి": [
+     16,
+     "అందరికీ నమస్కారం అండి ఆ ఒక కంపోజర్ జీవితంలో కొన్నిసార్లు స్క్రిప్ట్ చూసిన"
+    ],
+    "గారు": [
+     57,
+     "అలాగ ఈ సంవత్సరం అది మా అన్నయ్య శ్రీ సాయి మధుకర్ గారు కంపోజ చేయడం ఈ పాట ముఖ్యంగా"
+    ],
+    "అందరికీ": [
+     16,
+     "అందరికీ నమస్కారం అండి ఆ ఒక కంపోజర్ జీవితంలో కొన్నిసార్లు స్క్రిప్ట్ చూసిన"
+    ],
+    "మాట": [
+     124,
+     "ప్రేమకు వ్యక్త రూపము సాయి అనే మాట వారి గురువు తరపు నుంచి వచ్చిన మాట అది ఎంత"
+    ],
+    "చేయడం": [
+     50,
+     "ముందుగా ఈ గురు ఆరాధన ఉత్సవాలకి ఎవ్రీ ఇయర్ ఒక ఆల్బం రిలీజ్ చేయడం జరుగుతుంది"
+    ]
+   },
+   "phon": {
+    "సమ్మోహనాకార": "SMMHNKR",
+    "సాయి": "S",
+    "పవన్": "PFN",
+    "పాట": "PT",
+    "మధుకర్": "MTKR",
+    "ట్యూన్": "TN",
+    "రూపము": "RPM",
+    "థాంక్యూ": "0MK",
+    "అదృష్టం": "ATRSSTM",
+    "ప్రేమకు": "PRMK",
+    "అద్భుతంగా": "ATPTMK",
+    "అద్భుతమైన": "ATPTMN",
+    "లేడోయి": "LT",
+    "చూసిన": "KSN",
+    "లెవెల్": "LFL",
+    "వెంటనే": "FMTN",
+    "ఓకే": "AK",
+    "నమస్కారం": "NMSKRM",
+    "వెరీ": "FR",
+    "జీవితంలో": "JFTML",
+    "డిఫరెంట్": "TFRMT",
+    "అలాగే": "ALJ",
+    "అండి": "AMT",
+    "గారు": "KR",
+    "అందరికీ": "AMTRK",
+    "మాట": "MT",
+    "చేయడం": "STM"
+   }
+  },
+  {
+   "id": "TkJbWEsSPW8",
+   "title": "ఎంతని చెప్పను  || శరత్‌ గానఝరి || Sarath Gaanajhari BTS (Behind The Song)-Sri Krishna Vishnubhotla",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-10",
+   "duration": "1:09",
+   "summary": "A behind-the-song studio video: singer Sri Krishna Vishnubhotla talks about recording \"ఎంతని చెప్పను\" (Entani Cheppanu) for this year's Saipatham album for Sri Babuji's Aradhana. Per the video description, Gurubandhu wrote the lyrics and Sai Madhukar composed it. In the video he speaks to camera in the studio and sings at the microphone; no captions were retrievable and the video carries no on-screen text, so his spoken words are not transcribed here.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Opening art; studio — no on-screen text"
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Sri Krishna Vishnubhotla speaks to camera in the studio"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Sings at the studio microphone"
+    }
+   ],
+   "keywords": [
+    "Entani Cheppanu",
+    "ఎంతని చెప్పను",
+    "Sri Krishna Vishnubhotla",
+    "behind the song",
+    "Sarath Gaanajhari",
+    "Saipatham",
+    "Sai Madhukar",
+    "Gurubandhu",
+    "Aradhana album",
+    "devotional song"
+   ],
+   "anchors": {
+    "sri": [
+     20,
+     "[Sri Krishna Vishnubhotla speaking to camera in the studio — no on-screen text]"
+    ],
+    "krishna": [
+     20,
+     "[Sri Krishna Vishnubhotla speaking to camera in the studio — no on-screen text]"
+    ],
+    "vishnubhotla": [
+     20,
+     "[Sri Krishna Vishnubhotla speaking to camera in the studio — no on-screen text]"
+    ]
+   },
+   "spoken": {
+    "speaking": [
+     20,
+     "[Sri Krishna Vishnubhotla speaking to camera in the studio — no on-screen text]"
+    ]
+   },
+   "phon": {
+    "ఎంతని": "AMTN",
+    "చెప్పను": "SPPN"
+   }
+  },
+  {
+   "id": "uces-cupVd4",
+   "title": "అదిగదిగో వస్తోంది శ్రీసాయి పల్లకి ||శరత్‌ గానఝరి||Sarath Gaanajhari BTS(Behind The Song)-Sai Charan",
+   "lang": "music",
+   "channel": "Sri Babuji",
+   "date": "2026-12-10",
+   "duration": "2:04",
+   "summary": "A behind-the-song studio video: singer Sai Charan Bhaskaruni talks about recording \"అదిగదిగో వస్తోంది శ్రీసాయి పల్లకి\" (Adigadigo Vastondi Sri Sai Pallaki). He recalls singing in Sri Babuji's earlier albums — \"Daya Sindhuvo\" and \"Mee Prema Ganilo\" — and says he got the chance to sing in yet another album under Sai Madhukar's music direction. He sings a few lines, discusses the take with the studio team, and closes by asking listeners to hear the song and support it wholeheartedly.",
+   "topics": [
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Sai Charan introduces himself — sang in Babuji's earlier albums"
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "This time singing \"Adigadigo Vastondi Sri Sai Pallaki\" under Sai Madhukar"
+    },
+    {
+     "ts": "00:00",
+     "sec": 0,
+     "text": "Sings a few lines; the tune and lyrics came out wonderfully"
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Studio talk over the take; \"I gave my best\""
+    },
+    {
+     "ts": "00:01",
+     "sec": 60,
+     "text": "Asks listeners to hear the song and support it"
+    }
+   ],
+   "keywords": [
+    "Sri Sai Pallaki",
+    "అదిగదిగో వస్తోంది శ్రీసాయి పల్లకి",
+    "Sai Charan Bhaskaruni",
+    "behind the song",
+    "Sarath Gaanajhari",
+    "Saipatham",
+    "Sai Madhukar",
+    "Aradhana album",
+    "devotional song"
+   ],
+   "anchors": {
+    "అదిగదిగో": [
+     41,
+     "అదిగదిగో వస్తుంది శ్రీసాయి పల్లకి"
+    ],
+    "శ్రీసాయి": [
+     41,
+     "అదిగదిగో వస్తుంది శ్రీసాయి పల్లకి"
+    ],
+    "పల్లకి": [
+     41,
+     "అదిగదిగో వస్తుంది శ్రీసాయి పల్లకి"
+    ],
+    "వస్తోంది": [
+     91,
+     "అదిగదిగో వస్తోంది శ్రీసాయి పల్లకి కన్నులు రెండు"
+    ]
+   },
+   "spoken": {
+    "మధుకర్": [
+     33,
+     "ఈసారి కూడా ఇంకొక ఆల్బం లో మధుకర్ గారి"
+    ],
+    "అద్భుతంగా": [
+     50,
+     "చాలా అద్భుతంగా వచ్చింది ట్యూన్ కూడా లేకపోతే లిరిక్స్ కూడా అన్ని చాలా"
+    ],
+    "గారి": [
+     21,
+     "సాయినాధుని శరత్ బాబూజీ గారి ఆల్బమ్స్ లో దయా సింధువో అలాగే మీ ప్రేమ గనిలో ఇలాంటి"
+    ],
+    "బాబూజీ": [
+     16,
+     "అందరికీ నమస్కారం అండి నేను మీ సింగర్ సాయి చరణ్ భాస్కరుని శరత్ బాబూజీ గారు"
+    ]
+   },
+   "phon": {
+    "అదిగదిగో": "ATKTK",
+    "వస్తోంది": "FSTMT",
+    "శ్రీసాయి": "XRS",
+    "పల్లకి": "PLLK",
+    "మధుకర్": "MTKR",
+    "అద్భుతంగా": "ATPTMK",
+    "గారి": "KR",
+    "బాబూజీ": "PPJ"
+   }
+  },
+  {
    "id": "1cUVal_kBQQ",
    "title": "Day 3:Sai Bhajana || SRI BABUJI'S 16TH Aradhana — FESTIVAL OF GRACE (10 -17 NOV 2026)",
    "lang": "english",
@@ -77924,6 +78438,223 @@ window.SAILIB_SEARCH_INDEX = {
     "లాండ్": "LMT",
     "నిర్గుణానికి": "NRKNNK",
     "రూపం": "RPM"
+   }
+  },
+  {
+   "id": "04lufmX0XmM",
+   "title": "Sri Sai Baba Satsang  - Dec 10 -2026 Satsang",
+   "lang": "telugu",
+   "channel": "SaiSEEkers",
+   "date": "2026-12-10",
+   "duration": "1:41:55",
+   "summary": "Thursday satsang of 10 December 2026 on the SaiSEEkers channel. After opening stills and the Jai chanting, the nitya prarthana runs in Telugu on slides — the Arunachala Padikam in its Sai form, the same fixed text as the Dec 3 and Dec 5 satsangs — followed by Sai Baba namam over Shirdi Samadhi Mandir darshan footage. Three discourse videos follow: hand the reins to the Sadguru and rest free of worry (\"సద్గురువుకి పగ్గాలు అప్పగించి నువ్వు నిశ్చింతగా ఉండు\"); be happy and blissful, do what is yours to do responsibly, and Baba will look after everything; and ask like a child asks its mother. The session closes with aarti footage of Guruji before Baba's portrait and silent Shirdi darshan stills. This file is built from the on-screen slides only — the stretches of darshan footage carry no readable text, so no discourse is rendered for them; the full spoken transcript (local ASR) is in progress and will supersede this file.",
+   "topics": [
+    {
+     "ts": "00:01:09",
+     "sec": 69,
+     "text": "Opening Jai chanting — Telugu Jai slide"
+    },
+    {
+     "ts": "00:01:30",
+     "sec": 90,
+     "text": "Nitya prarthana — Arunachala Padikam in Sai form (slides)"
+    },
+    {
+     "ts": "00:12:23",
+     "sec": 743,
+     "text": "Sai Baba namam over Shirdi Samadhi Mandir darshan"
+    },
+    {
+     "ts": "00:26:40",
+     "sec": 1600,
+     "text": "Discourse: hand the reins to the Sadguru"
+    },
+    {
+     "ts": "00:45:10",
+     "sec": 2710,
+     "text": "Darshan footage / namam"
+    },
+    {
+     "ts": "00:55:00",
+     "sec": 3300,
+     "text": "Discourse: be happy and blissful — Baba will look after everything"
+    },
+    {
+     "ts": "01:05:00",
+     "sec": 3900,
+     "text": "Darshan footage / namam"
+    },
+    {
+     "ts": "01:15:00",
+     "sec": 4500,
+     "text": "Discourse: ask like a child asks its mother"
+    },
+    {
+     "ts": "01:20:50",
+     "sec": 4850,
+     "text": "Aarti footage — Guruji before Baba's portrait"
+    },
+    {
+     "ts": "01:35:00",
+     "sec": 5700,
+     "text": "Closing Shirdi darshan stills (audio silent)"
+    }
+   ],
+   "keywords": [
+    "December 10 2026",
+    "Thursday satsang",
+    "SaiSEEkers",
+    "nitya prarthana",
+    "Arunachala Padikam",
+    "hand the reins",
+    "Sadguru",
+    "paggalu",
+    "ask like a child",
+    "aarti",
+    "Shirdi",
+    "Samadhi Mandir",
+    "Sri Babuji",
+    "Saipatham"
+   ],
+   "anchors": {
+    "nitya": [
+     120,
+     "[Nitya prarthana slide] ఇది భగవాన్ శ్రీరమణమహర్షి రచించిన 'అరుణాచలపదికా'నికి శ్రీసాయిపరమైన స్వేచ్ఛానుసరణము..."
+    ],
+    "prarthana": [
+     120,
+     "[Nitya prarthana slide] ఇది భగవాన్ శ్రీరమణమహర్షి రచించిన 'అరుణాచలపదికా'నికి శ్రీసాయిపరమైన స్వేచ్ఛానుసరణము..."
+    ],
+    "shirdi": [
+     743,
+     "[Sai Baba namam over Shirdi Samadhi Mandir darshan footage — no on-screen text]"
+    ],
+    "samadhi": [
+     743,
+     "[Sai Baba namam over Shirdi Samadhi Mandir darshan footage — no on-screen text]"
+    ],
+    "mandir": [
+     743,
+     "[Sai Baba namam over Shirdi Samadhi Mandir darshan footage — no on-screen text]"
+    ],
+    "hand": [
+     1600,
+     "[Telugu discourse video #1 begins: hand the reins to the Sadguru]"
+    ],
+    "reins": [
+     1600,
+     "[Telugu discourse video #1 begins: hand the reins to the Sadguru]"
+    ],
+    "sadguru": [
+     1600,
+     "[Telugu discourse video #1 begins: hand the reins to the Sadguru]"
+    ],
+    "ask": [
+     4500,
+     "[Telugu discourse video #3 begins: ask like a child asks its mother]"
+    ],
+    "like": [
+     4500,
+     "[Telugu discourse video #3 begins: ask like a child asks its mother]"
+    ],
+    "child": [
+     4500,
+     "[Telugu discourse video #3 begins: ask like a child asks its mother]"
+    ],
+    "aarti": [
+     4850,
+     "[Aarti footage: Guruji garlanding Baba's portrait]"
+    ]
+   },
+   "spoken": {
+    "begins": [
+     1600,
+     "[Telugu discourse video #1 begins: hand the reins to the Sadguru]"
+    ],
+    "నెత్తిమీద": [
+     2100,
+     "బాబా ఇంతకు ముందు చెప్పిన సద్గురువుల్లాగా మనకు పరిష్కారమార్గాలు సూచించడం లేదు. 'ఆ బరువు బాధ"
+    ],
+    "తండ్రీ": [
+     300,
+     "[Nitya prarthana slide] ఓ నా తండ్రీ నేను చిరకాలం నుండి కమలం దగ్గర కప్పలాగ నీ పాదాల దగ్గర ఉ"
+    ],
+    "video": [
+     1600,
+     "[Telugu discourse video #1 begins: hand the reins to the Sadguru]"
+    ],
+    "లేదోయి": [
+     720,
+     "[Nitya prarthana slide — closing verse] సాయి ప్రేమామృతధారలు అంతటా నిరంతరం వర్షించాలి! ... "
+    ],
+    "శ్రీసాయినాథుని": [
+     90,
+     "శ్రీ సచ్చిదానంద సద్గురు సాయినాథ్ మహారాజ్ కీ జై!! సద్గురు శ్రీసాయినాథుని శరత్ బాబూజీకి జై!!"
+    ],
+    "verse": [
+     600,
+     "[Nitya prarthana slide — the divine-magnet verse] ఓ సమస్తజీవుల్లారా! నేనొక క్రొత్త దివ్య అ"
+    ],
+    "పరిష్కారం": [
+     1800,
+     "అది పరిష్కారం కాదు. ఇక నావల్ల కాదు అనుకుని, అప్పుడు బాబాకు దణ్ణం పెట్టుకుంటాం - 'బాబా! ఇక "
+    ],
+    "అడగండి": [
+     4500,
+     "ఇంకా కావాలని అడుగుతుందండి. ఆనందంగా అడగండి. ఒక బిడ్డ తల్లిని అడిగినట్టుగా అడగండి."
+    ],
+    "end": [
+     3780,
+     "[Discourse #2 may end ~63:00; darshan footage follows]"
+    ],
+    "కనుక": [
+     2400,
+     "ముందుదానిలో కనుక ఇరుక్కుపోయి ఉంటే, ఇది పోయినప్పుడేది కదా అని తెలుస్తుంది. దాంట్లో సర్వీసు "
+    ],
+    "ఆనందంగా": [
+     3600,
+     "హాయిగా, ఆనందంగా ఉండండి. బాబా చూసుకుంటారు. మనం చేయాల్సింది మనం చేయాలి, బాధ్యతగా. చేయవద్దని "
+    ],
+    "నన్ను": [
+     240,
+     "[Nitya prarthana slide] ఓ సాయినాథా! నీ ముఖమే ఎరుగని నన్ను ఒక్కసారిగా మింగివేయాలని తలచి..."
+    ],
+    "శక్తి": [
+     660,
+     "[Nitya prarthana slide] దీని శక్తి పరమాద్భుతం! దీనిని ఒక్కసారి స్పృశిస్తే చాలు, మనలను చంపక"
+    ],
+    "తిరిగి": [
+     180,
+     "[Nitya prarthana slide] అయితే, అట్టి ఉన్నతభావాలను మనకు చేతనయినంత ఆర్తి ఆర్ద్రతతో తిరిగి తి"
+    ],
+    "శరత్": [
+     90,
+     "శ్రీ సచ్చిదానంద సద్గురు సాయినాథ్ మహారాజ్ కీ జై!! సద్గురు శ్రీసాయినాథుని శరత్ బాబూజీకి జై!!"
+    ],
+    "కావాలి": [
+     480,
+     "[Nitya prarthana slide] ...ఓ నా తండ్రీ! నన్ను నీలో కలుపుకో! నేను ఇది కావాలి, అది కావాలి అన"
+    ],
+    "సద్గురు": [
+     90,
+     "శ్రీ సచ్చిదానంద సద్గురు సాయినాథ్ మహారాజ్ కీ జై!! సద్గురు శ్రీసాయినాథుని శరత్ బాబూజీకి జై!!"
+    ]
+   },
+   "phon": {
+    "నెత్తిమీద": "NTTMT",
+    "తండ్రీ": "TMTR",
+    "లేదోయి": "LT",
+    "శ్రీసాయినాథుని": "XRSN0N",
+    "పరిష్కారం": "PRSSKRM",
+    "అడగండి": "ATKMT",
+    "కనుక": "KNK",
+    "ఆనందంగా": "ANMTMK",
+    "నన్ను": "NNN",
+    "శక్తి": "XKX",
+    "తిరిగి": "TRJ",
+    "శరత్": "XRT",
+    "కావాలి": "KFL",
+    "సద్గురు": "STKR"
    }
   },
   {
