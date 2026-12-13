@@ -1187,7 +1187,7 @@ function prepareBookIndex(){
 function ensureBookIndex(){
   if(bookIndexPrepared) return Promise.resolve(BOOK_INDEX);
   return Promise.all([
-    loadAssetScript("assets/sailib-book-index.js?v202612131830"),
+    loadAssetScript("assets/sailib-book-index.js?v202612131831"),
     loadAssetScript("assets/book-pages.js?v202612131800")
   ]).then(function(){
     BOOK_INDEX = window.SAILIB_BOOK_INDEX || null;
