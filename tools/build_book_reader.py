@@ -94,8 +94,8 @@ READERS = [
         # Khaparde lives on the devotee hub, built by
         # tools/build_khaparde_hub.py.
         "hub_url": "/devotees/dadasaheb-khaparde/",
-        "hub_line_en": "About Khaparde, what Guruji said about him, and more →",
-        "hub_line_te": "ఖపర్డే గురించి, ఆయన గురించి గురుజీ ఏమి చెప్పారు, మరిన్ని →",
+        "hub_line_en": "Want to know more about Khaparde in depth? Read here →",
+        "hub_line_te": "ఖపర్డే గురించి లోతుగా తెలుసుకోవాలనుకుంటున్నారా? ఇక్కడ చదవండి →",
     },
 ]
 
