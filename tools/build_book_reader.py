@@ -100,6 +100,7 @@ READERS = [
         "about_te": "",
         "about_file": GOAL / "hidden_files/intro-about.json",
         "mentions_file": GOAL / "hidden_files/mentions.json",
+        "guruji_file": GOAL / "hidden_files/guruji.json",
     },
 ]
 
@@ -376,6 +377,9 @@ def build_reader(cfg):
     mentions = []
     if cfg.get("mentions_file") and pathlib.Path(cfg["mentions_file"]).exists():
         mentions = json.loads(pathlib.Path(cfg["mentions_file"]).read_text())
+    guruji = []
+    if cfg.get("guruji_file") and pathlib.Path(cfg["guruji_file"]).exists():
+        guruji = json.loads(pathlib.Path(cfg["guruji_file"]).read_text())
     data = {"slug": cfg["slug"], "title_en": cfg["title_en"],
             "title_te": cfg["title_te"], "entries": entries}
     downloads = "".join(
@@ -447,6 +451,7 @@ var BOOK={json.dumps(data, ensure_ascii=False)};
 var DISC={{en:{json.dumps(cfg['disclaimer_en'], ensure_ascii=False)},
 te:{json.dumps(cfg['disclaimer_te'], ensure_ascii=False)}}};
 var MENTIONS={json.dumps(mentions, ensure_ascii=False)};
+var GURUJI={json.dumps(guruji, ensure_ascii=False)};
 var ABOUT={{en:{json.dumps(cfg.get("about_en",""), ensure_ascii=False)},te:{json.dumps(cfg.get("about_te",""), ensure_ascii=False)}}};
 var SUB={{en:{json.dumps(cfg['subtitle_en'], ensure_ascii=False)},
 te:{json.dumps(cfg['subtitle_te'], ensure_ascii=False)}}};
@@ -501,9 +506,12 @@ function renderSections(){{
     return '<li><a href="#'+lang+"/"+s[0]+'" style="color:var(--accent)">'+esc(lang==="te"?s[1]:s[2])+"</a></li>";
   }}).join("");
   document.getElementById("gurujiTitle").textContent=lang==="te"?SECTIONS[1][1]:SECTIONS[1][2];
-  document.getElementById("gurujiBody").innerHTML="<p>"+esc(lang==="te"
-    ?"శ్రీ బాబూజీ ఖపర్డే గురించి చెప్పిన విషయాలు సత్సంగాల నుండి సేకరించబడుతున్నాయి; త్వరలో ఇక్కడ చేర్చబడతాయి."
-    :"Sri Babuji's mentions of Khaparde are being compiled from the satsangs and will be added here shortly.")+"</p>";
+  document.getElementById("gurujiBody").innerHTML=GURUJI.map(function(g){{
+    return '<h3 style="margin:16px 0 6px;font-size:1.02rem">'+esc(lang==="te"?g.h_te:g.h_en)+"</h3>"
+      +'<blockquote style="margin:0 0 6px;padding:10px 14px;border-left:3px solid var(--accent)">'
+      +esc(lang==="te"?g.q_te:g.q_en)
+      +'<footer style="margin-top:6px;font-size:.9rem">— <a href="'+g.url+'" target="_blank" rel="noopener" style="color:var(--accent)">'
+      +esc(g.src)+"</a></footer></blockquote>";}}).join("");
   document.getElementById("diaryTitle").textContent=lang==="te"?"డైరీ":"The Diary";
   document.querySelectorAll("[data-share-label]").forEach(function(el){{
     el.textContent=lang==="te"?"లింక్ కాపీ చేయండి":"Copy link";}});
