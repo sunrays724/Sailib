@@ -1,6 +1,6 @@
 # Book passage page map — build report
 
-Passages: 4238 · with verified page: 2639 · null: 1599
+Passages: 4238 · with verified page: 3146 · null: 1092
 
 | Book | Passages | Verified page | Null | Note |
 |---|---:|---:|---:|---|
@@ -8,9 +8,9 @@ Passages: 4238 · with verified page: 2639 · null: 1599
 | satcharitra | 630 | 630 | 0 |  |
 | bound-to-love | 398 | 398 | 0 |  |
 | satcharitra-te | 299 | 299 | 0 |  |
-| paripoornatvaaniki-prathiroopam | 298 | 0 | 298 | no local source PDF |
+| paripoornatvaaniki-prathiroopam | 298 | 298 | 0 |  |
 | shirdi-guide | 249 | 0 | 249 | per-passage pNN.html links from index (u field); local PDF is a different pagination, so the 10 passages without u stay pageless (239 with u link) |
-| bhagavan-ramana-maharshi | 198 | 0 | 198 | no local source PDF |
+| bhagavan-ramana-maharshi | 198 | 198 | 0 |  |
 | smriti-sumalu | 184 | 184 | 0 |  |
 | arati-saibaba | 148 | 148 | 0 |  |
 | sbsr | 129 | 115 | 14 |  |
@@ -79,9 +79,9 @@ Passages: 4238 · with verified page: 2639 · null: 1599
 | rp-2011-jan | 8 | 0 | 8 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
 | vigraha-en | 8 | 8 | 0 |  |
 | rp-2011-feb | 6 | 0 | 6 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| ram-brown-poondi | 5 | 0 | 5 | no local source PDF |
-| small-hand-yours | 4 | 0 | 4 | no local source PDF |
-| naa-nundi-nannu | 2 | 0 | 2 | no local source PDF |
+| ram-brown-poondi | 5 | 5 | 0 |  |
+| small-hand-yours | 4 | 4 | 0 |  |
+| naa-nundi-nannu | 2 | 2 | 0 |  |
 
 ## Null passages in derived books (unverified — shown without a page)
 
@@ -121,66 +121,306 @@ Passages: 4238 · with verified page: 2639 · null: 1599
 
 ## Method counts
 
-- probe: 2209
+- probe: 2220
 - kept screen-read map; index page field agrees: 299
 - transcription marker  +8: 115
 - fuzzy: 16
+- legacy-PUA align r80=0.24 r200=0.42: 8
+- legacy-PUA align r80=0.22 r200=0.42: 7
+- legacy-PUA align r80=0.27 r200=0.53: 7
+- legacy-PUA align r80=0.23 r200=0.47: 6
+- legacy-PUA align r80=0.29 r200=0.50: 6
+- legacy-PUA align r80=0.25 r200=0.50: 6
+- legacy-PUA align r80=0.22 r200=0.40: 6
+- legacy-PUA align r80=0.22 r200=0.38: 5
+- legacy-PUA align r80=0.27 r200=0.50: 5
+- legacy-PUA align r80=0.26 r200=0.45: 5
+- legacy-PUA align r80=0.27 r200=0.47: 5
+- legacy-PUA align r80=0.17 r200=0.39: 4
+- legacy-PUA align r80=0.28 r200=0.51: 4
+- legacy-PUA align r80=0.29 r200=0.55: 4
+- legacy-PUA align r80=0.25 r200=0.43: 4
+- legacy-PUA align r80=0.22 r200=0.33: 4
+- legacy-PUA align r80=0.24 r200=0.40: 4
+- legacy-PUA align r80=0.24 r200=0.47: 4
+- legacy-PUA align r80=0.28 r200=0.45: 4
+- legacy-PUA align r80=0.29 r200=0.47: 4
+- legacy-PUA align r80=0.24 r200=0.30: 4
+- legacy-PUA align r80=0.23 r200=0.41: 3
+- legacy-PUA align r80=0.27 r200=0.49: 3
+- legacy-PUA align r80=0.26 r200=0.39: 3
+- legacy-PUA align r80=0.19 r200=0.41: 3
+- legacy-PUA align r80=0.26 r200=0.47: 3
+- legacy-PUA align r80=0.18 r200=0.43: 3
+- legacy-PUA align r80=0.26 r200=0.30: 3
+- legacy-PUA align r80=0.27 r200=0.51: 3
+- legacy-PUA align r80=0.25 r200=0.40: 3
+- legacy-PUA align r80=0.29 r200=0.37: 3
+- legacy-PUA align r80=0.26 r200=0.41: 3
+- legacy-PUA align r80=0.22 r200=0.26: 3
+- legacy-PUA align r80=0.24 r200=0.31: 3
+- legacy-PUA align r80=0.22 r200=0.47: 3
+- legacy-PUA align r80=0.26 r200=0.42: 3
+- legacy-PUA align r80=0.29 r200=0.48: 3
+- legacy-PUA align r80=0.23 r200=0.42: 3
+- legacy-PUA align r80=0.26 r200=0.49: 3
+- legacy-PUA align r80=0.26 r200=0.53: 3
+- legacy-PUA align r80=0.27 r200=0.48: 3
+- legacy-PUA align r80=0.23 r200=0.35: 3
+- legacy-PUA align r80=0.23 r200=0.40: 3
+- legacy-PUA align r80=0.31 r200=0.49: 3
+- legacy-PUA align r80=0.24 r200=0.34: 3
+- legacy-PUA align r80=0.27 r200=0.39: 3
+- legacy-PUA align r80=0.28 r200=0.49: 3
+- legacy-PUA align r80=0.25 r200=0.42: 3
+- legacy-PUA align r80=0.19 r200=0.35: 3
+- legacy-PUA align r80=0.24 r200=0.50: 3
+- legacy-PUA align r80=0.27 r200=0.35: 3
+- legacy-PUA align r80=0.19 r200=0.25: 3
+- legacy-PUA align r80=0.19 r200=0.29: 3
+- legacy-PUA align r80=0.23 r200=0.38: 2
+- legacy-PUA align r80=0.17 r200=0.38: 2
+- legacy-PUA align r80=0.19 r200=0.37: 2
+- legacy-PUA align r80=0.21 r200=0.42: 2
+- legacy-PUA align r80=0.29 r200=0.46: 2
+- legacy-PUA align r80=0.21 r200=0.27: 2
+- legacy-PUA align r80=0.25 r200=0.47: 2
+- legacy-PUA align r80=0.22 r200=0.41: 2
+- legacy-PUA align r80=0.27 r200=0.45: 2
+- legacy-PUA align r80=0.17 r200=0.42: 2
+- legacy-PUA align r80=0.18 r200=0.29: 2
+- legacy-PUA align r80=0.28 r200=0.46: 2
+- legacy-PUA align r80=0.28 r200=0.25: 2
+- legacy-PUA align r80=0.27 r200=0.42: 2
+- legacy-PUA align r80=0.33 r200=0.57: 2
+- legacy-PUA align r80=0.31 r200=0.38: 2
+- legacy-PUA align r80=0.25 r200=0.52: 2
+- legacy-PUA align r80=0.27 r200=0.43: 2
+- legacy-PUA align r80=0.31 r200=0.53: 2
+- legacy-PUA align r80=0.26 r200=0.48: 2
+- legacy-PUA align r80=0.23 r200=0.48: 2
+- legacy-PUA align r80=0.29 r200=0.39: 2
+- legacy-PUA align r80=0.16 r200=0.35: 2
+- legacy-PUA align r80=0.28 r200=0.47: 2
+- legacy-PUA align r80=0.26 r200=0.35: 2
+- legacy-PUA align r80=0.24 r200=0.48: 2
+- legacy-PUA align r80=0.26 r200=0.52: 2
+- legacy-PUA align r80=0.25 r200=0.53: 2
+- legacy-PUA align r80=0.24 r200=0.41: 2
+- legacy-PUA align r80=0.23 r200=0.39: 2
+- legacy-PUA align r80=0.22 r200=0.45: 2
+- legacy-PUA align r80=0.24 r200=0.44: 2
+- legacy-PUA align r80=0.20 r200=0.38: 2
+- legacy-PUA align r80=0.27 r200=0.36: 2
+- legacy-PUA align r80=0.24 r200=0.33: 2
+- legacy-PUA align r80=0.25 r200=0.49: 2
+- legacy-PUA align r80=0.29 r200=0.42: 2
+- legacy-PUA align r80=0.23 r200=0.37: 2
+- legacy-PUA align r80=0.29 r200=0.43: 2
+- legacy-PUA align r80=0.28 r200=0.35: 2
+- legacy-PUA align r80=0.32 r200=0.54: 2
+- legacy-PUA align r80=0.18 r200=0.28: 2
+- legacy-PUA align r80=0.23 r200=0.33: 2
+- legacy-PUA align r80=0.23 r200=0.36: 2
+- legacy-PUA align r80=0.21 r200=0.32: 2
+- legacy-PUA align r80=0.30 r200=0.57: 2
+- legacy-PUA align r80=0.25 r200=0.38: 2
+- legacy-PUA align r80=0.24 r200=0.46: 2
+- legacy-PUA align r80=0.27 r200=0.40: 2
+- legacy-PUA align r80=0.26 r200=0.50: 2
+- legacy-PUA align r80=0.26 r200=0.28: 2
+- legacy-PUA align r80=0.27 r200=0.46: 2
+- legacy-PUA align r80=0.30 r200=0.40: 2
+- legacy-PUA align r80=0.27 r200=0.44: 2
+- legacy-PUA align r80=0.24 r200=0.38: 2
+- legacy-PUA align r80=0.32 r200=0.36: 2
+- legacy-PUA align r80=0.24 r200=0.45: 2
+- legacy-PUA align r80=0.25 r200=0.24: 2
+- legacy-PUA align r80=0.31 r200=0.52: 2
+- legacy-PUA align r80=0.18 r200=0.42: 2
+- legacy-PUA align r80=0.23 r200=0.30: 1
+- legacy-PUA align r80=0.18 r200=0.24: 1
+- legacy-PUA align r80=0.19 r200=0.34: 1
+- legacy-PUA align r80=0.11 r200=0.29: 1
+- legacy-PUA align r80=0.17 r200=0.30: 1
+- legacy-PUA align r80=0.16 r200=0.16: 1
+- legacy-PUA align r80=0.12 r200=0.35: 1
+- legacy-PUA align r80=0.18 r200=0.25: 1
+- legacy-PUA align r80=0.18 r200=0.21: 1
+- legacy-PUA align r80=0.09 r200=0.17: 1
+- legacy-PUA align r80=0.24 r200=0.26: 1
+- legacy-PUA align r80=0.12 r200=0.17: 1
+- legacy-PUA align r80=0.15 r200=0.33: 1
+- legacy-PUA align r80=0.18 r200=0.40: 1
+- legacy-PUA align r80=0.15 r200=0.29: 1
+- legacy-PUA align r80=0.14 r200=0.17: 1
+- legacy-PUA align r80=0.19 r200=0.18: 1
+- legacy-PUA align r80=0.21 r200=0.35: 1
+- legacy-PUA align r80=0.28 r200=0.52: 1
+- legacy-PUA align r80=0.17 r200=0.47: 1
+- legacy-PUA align r80=0.30 r200=0.30: 1
+- legacy-PUA align r80=0.27 r200=0.55: 1
+- legacy-PUA align r80=0.31 r200=0.50: 1
+- legacy-PUA align r80=0.28 r200=0.48: 1
+- legacy-PUA align r80=0.18 r200=0.46: 1
+- legacy-PUA align r80=0.11 r200=0.41: 1
+- legacy-PUA align r80=0.14 r200=0.27: 1
+- legacy-PUA align r80=0.28 r200=0.41: 1
+- legacy-PUA align r80=0.25 r200=0.55: 1
+- legacy-PUA align r80=0.32 r200=0.60: 1
+- legacy-PUA align r80=0.14 r200=0.44: 1
+- legacy-PUA align r80=0.25 r200=0.29: 1
+- legacy-PUA align r80=0.16 r200=0.24: 1
+- legacy-PUA align r80=0.21 r200=0.30: 1
+- legacy-PUA align r80=0.22 r200=0.31: 1
+- legacy-PUA align r80=0.24 r200=0.25: 1
+- legacy-PUA align r80=0.28 r200=0.57: 1
+- legacy-PUA align r80=0.18 r200=0.38: 1
+- legacy-PUA align r80=0.29 r200=0.36: 1
+- legacy-PUA align r80=0.13 r200=0.35: 1
+- legacy-PUA align r80=0.12 r200=0.37: 1
+- legacy-PUA align r80=0.27 r200=0.27: 1
+- legacy-PUA align r80=0.30 r200=0.36: 1
+- legacy-PUA align r80=0.28 r200=0.50: 1
+- legacy-PUA align r80=0.06 r200=0.33: 1
+- legacy-PUA align r80=0.29 r200=0.15: 1
+- legacy-PUA align r80=0.13 r200=0.37: 1
+- legacy-PUA align r80=0.26 r200=0.27: 1
+- legacy-PUA align r80=0.27 r200=0.26: 1
+- legacy-PUA align r80=0.23 r200=0.50: 1
+- legacy-PUA align r80=0.27 r200=0.41: 1
+- legacy-PUA align r80=0.26 r200=0.26: 1
+- legacy-PUA align r80=0.27 r200=0.33: 1
+- legacy-PUA align r80=0.28 r200=0.39: 1
+- legacy-PUA align r80=0.18 r200=0.39: 1
+- legacy-PUA align r80=0.32 r200=0.51: 1
+- legacy-PUA align r80=0.22 r200=0.43: 1
+- legacy-PUA align r80=0.20 r200=0.41: 1
+- legacy-PUA align r80=0.23 r200=0.43: 1
+- legacy-PUA align r80=0.18 r200=0.44: 1
+- legacy-PUA align r80=0.22 r200=0.46: 1
+- legacy-PUA align r80=0.31 r200=0.51: 1
+- legacy-PUA align r80=0.26 r200=0.51: 1
+- legacy-PUA align r80=0.22 r200=0.48: 1
+- legacy-PUA align r80=0.26 r200=0.33: 1
+- legacy-PUA align r80=0.26 r200=0.46: 1
+- legacy-PUA align r80=0.19 r200=0.45: 1
+- legacy-PUA align r80=0.31 r200=0.39: 1
+- legacy-PUA align r80=0.26 r200=0.40: 1
+- legacy-PUA align r80=0.32 r200=0.53: 1
+- legacy-PUA align r80=0.16 r200=0.40: 1
+- legacy-PUA align r80=0.21 r200=0.40: 1
+- legacy-PUA align r80=0.28 r200=0.44: 1
+- legacy-PUA align r80=0.20 r200=0.39: 1
+- legacy-PUA align r80=0.16 r200=0.38: 1
+- legacy-PUA align r80=0.22 r200=0.50: 1
+- legacy-PUA align r80=0.24 r200=0.52: 1
+- legacy-PUA align r80=0.30 r200=0.50: 1
+- legacy-PUA align r80=0.21 r200=0.34: 1
+- legacy-PUA align r80=0.20 r200=0.50: 1
+- legacy-PUA align r80=0.28 r200=0.53: 1
+- legacy-PUA align r80=0.19 r200=0.30: 1
+- legacy-PUA align r80=0.21 r200=0.44: 1
+- legacy-PUA align r80=0.31 r200=0.42: 1
+- legacy-PUA align r80=0.28 r200=0.36: 1
+- legacy-PUA align r80=0.14 r200=0.38: 1
+- legacy-PUA align r80=0.27 r200=0.34: 1
+- legacy-PUA align r80=0.32 r200=0.35: 1
+- legacy-PUA align r80=0.29 r200=0.54: 1
+- legacy-PUA align r80=0.31 r200=0.36: 1
+- legacy-PUA align r80=0.19 r200=0.43: 1
+- legacy-PUA align r80=0.30 r200=0.48: 1
+- legacy-PUA align r80=0.29 r200=0.35: 1
+- legacy-PUA align r80=0.30 r200=0.34: 1
+- legacy-PUA align r80=0.30 r200=0.42: 1
+- legacy-PUA align r80=0.31 r200=0.58: 1
+- legacy-PUA align r80=0.26 r200=0.38: 1
+- legacy-PUA align r80=0.22 r200=0.44: 1
+- legacy-PUA align r80=0.34 r200=0.50: 1
+- legacy-PUA align r80=0.31 r200=0.48: 1
+- legacy-PUA align r80=0.31 r200=0.34: 1
+- legacy-PUA align r80=0.24 r200=0.29: 1
+- legacy-PUA align r80=0.29 r200=0.51: 1
+- legacy-PUA align r80=0.27 r200=0.32: 1
+- legacy-PUA align r80=0.30 r200=0.33: 1
+- legacy-PUA align r80=0.17 r200=0.35: 1
+- legacy-PUA align r80=0.20 r200=0.42: 1
+- legacy-PUA align r80=0.14 r200=0.28: 1
+- legacy-PUA align r80=0.16 r200=0.26: 1
+- legacy-PUA align r80=0.25 r200=0.34: 1
+- legacy-PUA align r80=0.30 r200=0.55: 1
+- legacy-PUA align r80=0.29 r200=0.32: 1
+- legacy-PUA align r80=0.22 r200=0.37: 1
+- legacy-PUA align r80=0.30 r200=0.41: 1
+- legacy-PUA align r80=0.29 r200=0.52: 1
+- legacy-PUA align r80=0.19 r200=0.26: 1
+- legacy-PUA align r80=0.16 r200=0.29: 1
+- legacy-PUA align r80=0.16 r200=0.21: 1
+- legacy-PUA align r80=0.31 r200=0.59: 1
+- legacy-PUA align r80=0.22 r200=0.49: 1
+- legacy-PUA align r80=0.28 r200=0.54: 1
+- legacy-PUA align r80=0.32 r200=0.40: 1
+- legacy-PUA align r80=0.20 r200=0.26: 1
+- legacy-PUA align r80=0.20 r200=0.40: 1
+- legacy-PUA align r80=0.25 r200=0.31: 1
+- legacy-PUA align r80=0.21 r200=0.46: 1
+- legacy-PUA align r80=0.21 r200=0.23: 1
+- legacy-PUA align r80=0.23 r200=0.32: 1
+- legacy-PUA align r80=0.22 r200=0.36: 1
+- legacy-PUA align r80=0.19 r200=0.40: 1
+- legacy-PUA align r80=0.33 r200=0.52: 1
+- legacy-PUA align r80=0.34 r200=0.62: 1
+- legacy-PUA align r80=0.29 r200=0.41: 1
+- legacy-PUA align r80=0.31 r200=0.41: 1
+- legacy-PUA align r80=0.31 r200=0.47: 1
+- legacy-PUA align r80=0.31 r200=0.33: 1
+- legacy-PUA align r80=0.30 r200=0.51: 1
+- legacy-PUA align r80=0.32 r200=0.55: 1
+- legacy-PUA align r80=0.32 r200=0.47: 1
+- legacy-PUA align r80=0.30 r200=0.52: 1
+- legacy-PUA align r80=0.25 r200=0.46: 1
+- legacy-PUA align r80=0.30 r200=0.43: 1
+- legacy-PUA align r80=0.19 r200=0.38: 1
+- legacy-PUA align r80=0.17 r200=0.34: 1
+- legacy-PUA align r80=0.22 r200=0.39: 1
+- legacy-PUA align r80=0.28 r200=0.32: 1
+- legacy-PUA align r80=0.22 r200=0.29: 1
+- legacy-PUA align r80=0.29 r200=0.49: 1
+- legacy-PUA align r80=0.23 r200=0.49: 1
+- legacy-PUA align r80=0.23 r200=0.46: 1
+- legacy-PUA align r80=0.26 r200=0.29: 1
+- legacy-PUA align r80=0.18 r200=0.36: 1
+- legacy-PUA align r80=0.24 r200=0.49: 1
+- legacy-PUA align r80=0.29 r200=0.38: 1
+- legacy-PUA align r80=0.21 r200=0.29: 1
+- legacy-PUA align r80=0.18 r200=0.34: 1
+- legacy-PUA align r80=0.27 r200=0.37: 1
+- legacy-PUA align r80=0.28 r200=0.38: 1
+- legacy-PUA align r80=0.25 r200=0.30: 1
+- legacy-PUA align r80=0.16 r200=0.36: 1
+- legacy-PUA align r80=0.28 r200=0.40: 1
+- legacy-PUA align r80=0.19 r200=0.39: 1
+- legacy-PUA align r80=0.16 r200=0.17: 1
+- legacy-PUA align r80=0.23 r200=0.27: 1
+- legacy-PUA align r80=0.19 r200=0.36: 1
+- legacy-PUA align r80=0.22 r200=0.34: 1
+- legacy-PUA align r80=0.22 r200=0.30: 1
+- legacy-PUA align r80=0.21 r200=0.39: 1
+- legacy-PUA align r80=0.29 r200=0.34: 1
+- legacy-PUA align r80=0.25 r200=0.48: 1
+- legacy-PUA align r80=0.21 r200=0.33: 1
+- legacy-PUA align r80=0.31 r200=0.35: 1
+- legacy-PUA align r80=0.23 r200=0.45: 1
+- legacy-PUA align r80=0.21 r200=0.38: 1
 
-## Hosting inventory for deep links (2026-12-13)
+## Hosting (R2, files.pathofsai.com)
 
-Books whose read_url cannot deep-link, and the PDF that would
-need hosting (e.g. Cloudflare R2, files.pathofsai.com) for
-`#page=N` to work. Known local copies:
-
-| Book | PDF | Size | Pages |
-|---|---|---:|---:|
-| arati-saibaba | Arati_Sai_Baba.pdf (downloaded from its Drive read_url) | 349,712 B | 83 |
-| satcharitra (en) | sailib/Sai-Satcharitra.pdf | 734,355 B | 156 |
-| devotees-experiences | 3 part PDFs | 1,134,016 B total | 89+97+99 |
-| babuji-book | sailib/Babuji.pdf | 2,502,033 B | 37 |
-| paripoornatvaaniki-prathiroopam | Drive only, no local copy | unknown | 355 |
-| bhagavan-ramana-maharshi | Drive only, no local copy | unknown | 190 |
-| naa-nundi-nannu | Drive only | unknown | 3 |
-| ram-brown-poondi | Drive only | unknown | 5 |
-| small-hand-yours | Drive only | unknown | 8 |
-
-Known total ≈ 4.7 MB. Cloudflare check 2026-12-13: stored
-token reads the zone but R2 bucket list returns 403 — no R2
-scope. Hosting needs dashboard enablement + a token with R2
-access; nothing created or uploaded.
-
-## R2 hosting done 2026-12-13 (staged site, not pushed)
-
-Bucket created by user as `patthofsai-files` (double t; internal
-name only), custom domain `files.pathofsai.com` connected, SSL
-active. Uploaded and verified serving (200, application/pdf,
-inline, exact byte lengths):
-
-- books/arati-saibaba.pdf (349,712 B, 83 pp)
-- books/satcharitra.pdf (734,355 B, 156 pp)
-- books/babuji-book.pdf (2,502,033 B, 37 pp)
-- books/devotees-experiences-part1.pdf (368,044 B, 89 pp)
-- books/devotees-experiences-part2.pdf (367,875 B, 97 pp)
-- books/devotees-experiences-part3.pdf (398,097 B, 99 pp)
-
-read_url swapped to https://files.pathofsai.com/books/<id>.pdf for
-arati-saibaba, satcharitra, babuji-book in both
-assets/sailib-book-index.js and the embedded BOOK_INDEX in
-books/index.html; ?v bumped to v202612130905 (root, /home/ via
-sync_home.py, home_split). devotees-experiences keeps read_url ""
-and links per passage part-aware from the ref ("Part N") to
-devotees-experiences-partN.pdf#page=X on books, home, home_split
-(part ranges: 1 = passages 2141-2374, 2 = 2375-2623,
-3 = 2624-2857; refs verified sequential).
-
-Fallback originals: arati-saibaba was
-https://docs.google.com/uc?id=1pH69A_2t15MDmVrS-OtbuPtJW9ZkhLNXoml6__FtLwNJffAhhlqnqFL_KU10&export=download
-satcharitra was
-https://drive.google.com/file/d/1zLNbPcKv2jIVrfGK-MYV7lNzrUdleISj/view
-babuji-book and devotees-experiences had no read_url.
-
-Verified: node --check on books/index/home_split scripts; render
-harness on all three surfaces, e.g. Arati passage 3177 renders
-https://files.pathofsai.com/books/arati-saibaba.pdf#page=9.
-Site changes are staged locally only, riding the pending bundled
-push. The PDFs themselves are already public at files.pathofsai.com.
+Deep-link PDFs hosted in Cloudflare R2 bucket
+patthofsai-files under books/<book-id>.pdf. Live since
+2026-12-13: arati-saibaba, satcharitra, babuji-book,
+devotees-experiences-part1/2/3. Added 2026-12-13 (staged
+link swap): naa-nundi-nannu (3pp), ram-brown-poondi
+(5pp V2 English), small-hand-yours (8pp),
+bhagavan-ramana-maharshi (190pp),
+paripoornatvaaniki-prathiroopam (355pp).
+Original Drive URLs kept in git history as fallback.

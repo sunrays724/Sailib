@@ -48,7 +48,34 @@ PDF_SOURCES = {
     # Downloaded 2026-12-13 from the book's own read_url (Drive uc link);
     # kept with the other book sources so this script stays reproducible.
     "arati-saibaba": [HOME / "workspace/saipatham-books/Arati_Sai_Baba.pdf"],
+    # Downloaded 2026-12-13 from the Drive Books folder (link-public).
+    # ram-brown: the folder holds 3 variants; the indexed text is
+    # "Ram-Browns-Poondi-ExperienceV2.pdf" (5pp, character-identical to
+    # the passages), NOT the 8pp Telugu scan first downloaded.
+    "naa-nundi-nannu": [HOME / "workspace/saipatham-books/drive-books/naa-nundi-nannu.pdf"],
+    "ram-brown-poondi": [HOME / "workspace/saipatham-books/drive-books/ram-brown-poondi.pdf"],
+    "small-hand-yours": [HOME / "workspace/saipatham-books/drive-books/small-hand-yours.pdf"],
 }
+
+# Legacy-PUA-font Telugu books: the PDF text layer is glyph codes
+# (U+F0xx), passages are clean Unicode vision transcriptions. A word
+# dictionary (Unicode word -> glyph word) was learned 2026-12-13 by
+# neighbour-context bootstrapping from seed pairs, cross-book agreement
+# filtering, and local-alignment expansion; stored in
+# tools/legacy-telugu-dict.json. Each passage opening (80 + 200 words)
+# is translated through the dictionary and alignment-scored against
+# every page window; a page is emitted only when the best window beats
+# every non-adjacent page by >=1.8x at ratio >=0.15, and the start
+# page is refined from the first matching block. Sampled claimed pages
+# were screen-read verified (ramana p.3/92/101, paripoorna
+# p.3/182/212/273). Passage order is NOT book order for
+# paripoornatvaaniki (blocks 273-353, 3-212, 184-271), so no
+# monotonic constraint is applied.
+LEGACY_PUA_SOURCES = {
+    "bhagavan-ramana-maharshi": HOME / "workspace/saipatham-books/drive-books/bhagavan-ramana-maharshi.pdf",
+    "paripoornatvaaniki-prathiroopam": HOME / "workspace/saipatham-books/drive-books/paripoornatvaaniki-prathiroopam.pdf",
+}
+LEGACY_DICT = ROOT / "tools" / "legacy-telugu-dict.json"
 
 # SBSR: the PDF text layer is legacy-font PUA gibberish, so passages are
 # located in the clean page-marked transcription instead. Printed folio
@@ -228,6 +255,70 @@ def sbsr_pages(passages):
     return results
 
 
+def legacy_pua_pages(bid, passages, pdf):
+    """Align dictionary-translated passage openings to PUA page windows."""
+    import difflib
+    dictionary = json.loads(LEGACY_DICT.read_text(encoding="utf-8"))[bid]
+    punct_g = set("\uf02b\uf02e\uf02c\uf021\uf028\uf029\uf027\uf02a")
+
+    def strip_g(w):
+        while w and w[-1] in punct_g:
+            w = w[:-1]
+        while w and w[0] in punct_g:
+            w = w[1:]
+        return w
+
+    out = subprocess.run(["pdftotext", "-enc", "UTF-8", str(pdf), "-"],
+                         capture_output=True, text=True, check=True).stdout
+    words, word_page = [], []
+    for pi, pg in enumerate(out.split("\f")):
+        for w in re.split(r"[\s\uf020]+", pg):
+            w = strip_g(w)
+            if w:
+                words.append(w)
+                word_page.append(pi + 1)
+    page_start = {}
+    for i, pg in enumerate(word_page):
+        page_start.setdefault(pg, i)
+    max_page = max(word_page)
+
+    def probe(words_p, n):
+        trans = [dictionary.get(w, "?" + w) for w in words_p[:n]]
+        scores = []
+        for page in range(1, max_page + 1):
+            lo = page_start.get(page, 0)
+            r = difflib.SequenceMatcher(
+                a=trans, b=words[lo:lo + max(280, n + 80)],
+                autojunk=False).ratio()
+            scores.append((r, page))
+        scores.sort(reverse=True)
+        top_r, top_p = scores[0]
+        nonadj = max(r for r, pg in scores if abs(pg - top_p) > 2)
+        return trans, top_r, top_p, nonadj
+
+    results = []
+    for p in passages:
+        words_p = [w.strip("'\".,!?;:()") for w in p["t"].split()
+                   if w.strip("'\".,!?;:()")]
+        trans80, r80, p80, na80 = probe(words_p, 80)
+        _, r200, p200, na200 = probe(words_p, 200)
+        ok = (r80 >= 0.15 and r80 >= 1.8 * na80) or \
+             (r200 >= 0.15 and r200 >= 1.8 * na200)
+        if not ok:
+            results.append((None, f"legacy-PUA alignment weak "
+                            f"r80={r80:.2f}/{na80:.2f} r200={r200:.2f}/{na200:.2f}"))
+            continue
+        # Refine start page from first matching block of the 80-word probe.
+        lo = page_start.get(max(p80 - 1, 1), 0)
+        hi = page_start.get(min(p80 + 3, max_page), len(words))
+        sm = difflib.SequenceMatcher(a=trans80, b=words[lo:hi], autojunk=False)
+        blocks = [bl for bl in sm.get_matching_blocks() if bl.size >= 2]
+        start = lo + blocks[0].b - blocks[0].a if blocks else page_start.get(p80, 0)
+        page = word_page[max(0, min(start, len(words) - 1))]
+        results.append((page, f"legacy-PUA align r80={r80:.2f} r200={r200:.2f}"))
+    return results
+
+
 def main():
     dry = "--dry-run" in sys.argv
     s = INDEX_JS.read_text(encoding="utf-8")
@@ -256,6 +347,12 @@ def main():
             continue
         if bid == "sbsr":
             res = sbsr_pages(ps)
+        elif bid in LEGACY_PUA_SOURCES:
+            pdf = LEGACY_PUA_SOURCES[bid]
+            if not pdf.exists():
+                reasons[bid] = f"source PDF missing: {pdf}"
+                continue
+            res = legacy_pua_pages(bid, ps, pdf)
         elif bid in PDF_SOURCES:
             missing = [str(p) for p in PDF_SOURCES[bid] if not p.exists()]
             if missing:
@@ -312,26 +409,16 @@ def main():
                  for _, m in detail.values() if _)
     for k, v in mc.most_common():
         lines.append(f"- {k}: {v}")
-    lines += ["", "## Hosting inventory for deep links (2026-12-13)", "",
-              "Books whose read_url cannot deep-link, and the PDF that would",
-              "need hosting (e.g. Cloudflare R2, files.pathofsai.com) for",
-              "`#page=N` to work. Known local copies:", "",
-              "| Book | PDF | Size | Pages |",
-              "|---|---|---:|---:|",
-              "| arati-saibaba | Arati_Sai_Baba.pdf (downloaded from its Drive read_url) | 349,712 B | 83 |",
-              "| satcharitra (en) | sailib/Sai-Satcharitra.pdf | 734,355 B | 156 |",
-              "| devotees-experiences | 3 part PDFs | 1,134,016 B total | 89+97+99 |",
-              "| babuji-book | sailib/Babuji.pdf | 2,502,033 B | 37 |",
-              "| paripoornatvaaniki-prathiroopam | Drive only, no local copy | unknown | 355 |",
-              "| bhagavan-ramana-maharshi | Drive only, no local copy | unknown | 190 |",
-              "| naa-nundi-nannu | Drive only | unknown | 3 |",
-              "| ram-brown-poondi | Drive only | unknown | 5 |",
-              "| small-hand-yours | Drive only | unknown | 8 |",
-              "",
-              "Known total ≈ 4.7 MB. Cloudflare check 2026-12-13: stored",
-              "token reads the zone but R2 bucket list returns 403 — no R2",
-              "scope. Hosting needs dashboard enablement + a token with R2",
-              "access; nothing created or uploaded."]
+    lines += ["", "## Hosting (R2, files.pathofsai.com)", "",
+              "Deep-link PDFs hosted in Cloudflare R2 bucket",
+              "patthofsai-files under books/<book-id>.pdf. Live since",
+              "2026-12-13: arati-saibaba, satcharitra, babuji-book,",
+              "devotees-experiences-part1/2/3. Added 2026-12-13 (staged",
+              "link swap): naa-nundi-nannu (3pp), ram-brown-poondi",
+              "(5pp V2 English), small-hand-yours (8pp),",
+              "bhagavan-ramana-maharshi (190pp),",
+              "paripoornatvaaniki-prathiroopam (355pp).",
+              "Original Drive URLs kept in git history as fallback."]
     report = "\n".join(lines) + "\n"
     print(report)
     if dry:
