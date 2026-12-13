@@ -150,7 +150,7 @@ function prepareBookIndex(){
     });
     var page = Number.isInteger(BOOK_PAGES[index]) && BOOK_PAGES[index] > 0 ? BOOK_PAGES[index] : null;
     return {
-      index: index, book: book, ref: ref, text: text, page: page,
+      index: index, book: book, ref: ref, text: text, page: page, url: row.u || null,
       titleWords: titleWords, textWords: textWords,
       titleSearch: " " + titleWords.join(" ") + " ",
       textSearch: " " + textWords.join(" ") + " "
@@ -161,8 +161,8 @@ function prepareBookIndex(){
 function ensureBookIndex(){
   if(bookIndexPrepared) return Promise.resolve(BOOK_INDEX);
   return Promise.all([
-    loadAssetScript("assets/sailib-book-index.js"),
-    loadAssetScript("assets/book-pages.js")
+    loadAssetScript("../assets/sailib-book-index.js?v202612130905"),
+    loadAssetScript("../assets/book-pages.js?v202612130826")
   ]).then(function(){
     BOOK_INDEX = window.SAILIB_BOOK_INDEX || null;
     if(!BOOK_INDEX || !Array.isArray(BOOK_INDEX.books) || !Array.isArray(BOOK_INDEX.passages))

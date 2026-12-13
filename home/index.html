@@ -538,6 +538,8 @@ footer.site a:hover{text-decoration:underline}
 .book-search-within:hover{border-color:var(--accent);color:var(--accent)}
 .book-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
 .page-number{color:var(--muted);font-size:.84em;font-weight:600;white-space:nowrap}
+.passage-source{margin:0 0 6px;font-size:.9rem}
+.passage-source .page-number{font-weight:700;color:var(--book);font-size:1em}
 .book-open{
   display:inline-flex;align-items:center;gap:7px;color:var(--book);
   font-size:.9rem;font-weight:700;text-decoration:none;
@@ -1016,8 +1018,8 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
      ============================================================ -->
 <script src="/assets/related-map.js?v202610110620"></script>
 <script src="/assets/known-words.js?v202610110620"></script>
-<script src="/assets/sailib-search-index.js?v202612110848"></script>
-<script src="/assets/sailib-digest-items.js?v202612110708"></script>
+<script src="/assets/sailib-search-index.js?v202612121824"></script>
+<script src="/assets/sailib-digest-items.js?v202612121824"></script>
 <script src="/assets/sailib-devotee-items.js?v202611262258"></script>
 <script src="/assets/today-history-data.js?v202611020719"></script>
 <script src="/assets/whats-new.js?v202612071430"></script>
@@ -1184,8 +1186,8 @@ function prepareBookIndex(){
 function ensureBookIndex(){
   if(bookIndexPrepared) return Promise.resolve(BOOK_INDEX);
   return Promise.all([
-    loadAssetScript("/assets/sailib-book-index.js?v202612110848"),
-    loadAssetScript("/assets/book-pages.js?v202612110848")
+    loadAssetScript("/assets/sailib-book-index.js?v202612130905"),
+    loadAssetScript("/assets/book-pages.js?v202612130826")
   ]).then(function(){
     BOOK_INDEX = window.SAILIB_BOOK_INDEX || null;
     if(!BOOK_INDEX || !Array.isArray(BOOK_INDEX.books) || !Array.isArray(BOOK_INDEX.passages))
@@ -2230,6 +2232,59 @@ function pageSuffixHTML(page){
     ? ' <span class="page-number">· p. ' + page + '</span>'
     : '';
 }
+/* Per-passage source line at the TOP of the passage (user rule
+   2026-12-13): exact page first, linked straight to that PDF page when
+   the book URL can deep-link; a plain page label when it cannot
+   (Drive/html/no URL). No verified page = no line, result still shown. */
+function passageSourceHTML(p){
+  var b = p.book || {};
+  if(p.url){
+    var pm = /\/p(\d+)\.html/.exec(p.url);
+    return '<p class="passage-source"><a class="startlink" href="' + esc(p.url) +
+      '" target="_blank" rel="noopener">Read this passage' +
+      (pm ? ' (<span class="page-number">p. ' + pm[1] + "</span>)" : "") + " ↗</a></p>";
+  }
+  if(p.page){
+    var part = /^Part (\d+)\b/.exec(p.ref || "");
+    var label = (part ? "Part " + part[1] + " · " : "") + "p. " + p.page;
+    if(b.kind === "gurukrupa"){
+      var gm = /^gurukrupa-(\d{4})-(\d{2})/.exec(b.id || "");
+      if(gm){
+        var gmonths = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+        var gmon = gmonths[parseInt(gm[2], 10) - 1];
+        if(gmon){
+          var gpdf = "/gurukrupa/" + gm[1] + "/" + gm[1] + " " + gmon + ".pdf#page=" + p.page;
+          return '<p class="passage-source"><a class="startlink" href="' + esc(gpdf) +
+            '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+            label + "</span>) ↗</a></p>";
+        }
+      }
+    }
+    if(b.id === "devotees-experiences" && part){
+      /* 3 part PDFs on R2; ref carries the part, page is within it */
+      var durl = "https://files.pathofsai.com/books/devotees-experiences-part" + part[1] + ".pdf#page=" + p.page;
+      return '<p class="passage-source"><a class="startlink" href="' + esc(durl) +
+        '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+        label + "</span>) ↗</a></p>";
+    }
+    if(b.read_url && /\.pdf/i.test(b.read_url)){
+      return '<p class="passage-source"><a class="startlink" href="' + esc(b.read_url + "#page=" + p.page) +
+        '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+        label + "</span>) ↗</a></p>";
+    }
+    if(b.read_url){
+      return '<p class="passage-source"><span class="page-number">' + label +
+        '</span> · <a class="startlink" href="' + esc(b.read_url) +
+        '" target="_blank" rel="noopener">open the book ↗</a></p>';
+    }
+    return '<p class="passage-source"><span class="page-number">' + label + "</span></p>";
+  }
+  if(b.kind === "rose-petals" && b.read_url){
+    return '<p class="passage-source"><a class="startlink" href="' + esc(b.read_url) +
+      '" target="_blank" rel="noopener">Read this passage ↗</a></p>';
+  }
+  return "";
+}
 function saiBooksPassageUrl(passage, rawQuery){
   /* SaiBooks reads book + passage to open and focus this exact indexed
      passage; q stays in the hash so the same matched words are highlighted. */
@@ -2241,11 +2296,6 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
   var passage = group.best.passage, book = group.book;
   var excerpt = bookExcerpt(passage.text, tokens, phrases);
   var deepLink = saiBooksPassageUrl(passage, rawQuery);
-  var pageSuffix = pageSuffixHTML(passage.page);
-  /* Per-passage source link (e.g. Shirdi Guide p. 74 on literature.saibaba.com),
-     when the index carries one for this passage; null otherwise. */
-  var sourcePage = passage.url ? (function(){ var m = /\/p(\d+)\.html/.exec(passage.url); return m ? " (p. " + m[1] + ")" : ""; })() : "";
-  var sourceLink = passage.url ? '<a class="startlink" href="' + esc(passage.url) + '" target="_blank" rel="noopener">Read this passage' + sourcePage + '</a>' : "";
   var lang = book.lang === "te" ? "Telugu" : "English";
   // Gurukrupa PDF link: gurukrupa/<year>/<year> <MON>.pdf
   var pdfLink = "";
@@ -2265,6 +2315,7 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
     '<div class="meta"><span class="badge ' + (book.lang === "te" ? "te" : "en") + '">' + lang + '</span>' +
     '<span class="book-source">Book passage</span>' +
     (passage.ref && book.kind !== "satcharitra" ? '<span>' + esc(passage.ref) + '</span>' : '') + '</div>' +
+    passageSourceHTML(passage) +
     '<p class="book-context">' + (excerpt.before ? '<span class="ellipsis">…</span>' : '') +
     highlight(excerpt.text, tokens, phrases) + (excerpt.after ? '<span class="ellipsis">…</span>' : '') + '</p>';
   // Inline expander for additional passages from the same book
@@ -2273,11 +2324,12 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
     for(var i = 1; i < group.hits.length && i < 6; i++){
       var hp = group.hits[i].passage;
       var hex = bookExcerpt(hp.text, tokens, phrases);
-      moreHtml += '<div class="book-more-passage"><p class="book-context">' +
+      moreHtml += '<div class="book-more-passage">' + passageSourceHTML(hp) +
+        '<p class="book-context">' +
         (hex.before ? '<span class="ellipsis">…</span>' : '') +
         highlight(hex.text, tokens, phrases) + (hex.after ? '<span class="ellipsis">…</span>' : '') + '</p>' +
         (hp.ref && book.kind !== "satcharitra" ? '<p class="book-ref">' + esc(hp.ref) + '</p>' : '') +
-        (hp.url ? '<p class="book-ref"><a class="startlink" href="' + esc(hp.url) + '" target="_blank" rel="noopener">Read this passage</a></p>' : '') + '</div>';
+        '</div>';
     }
     var remaining = group.hits.length - 1;
     var shown = Math.min(5, remaining);
@@ -2287,8 +2339,7 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
       '</div>';
   }
   html += '<div class="book-actions"><a class="book-open" href="' + esc(deepLink) +
-    '" target="_blank" rel="noopener">' + bookSvg + '<span>See all context in SaiBooks' + pageSuffix + '</span></a>' +
-    sourceLink +
+    '" target="_blank" rel="noopener">' + bookSvg + '<span>See all context in SaiBooks</span></a>' +
     pdfLink +
     '<button type="button" class="book-search-within" data-book-id="' + esc(book.id) + '" data-book-title="' + esc(book.title) + '">🔍 Search within this book</button>';
   if(book.read_url){
@@ -2301,7 +2352,7 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
     } else if(passage.page){
       pageLabel = " (p. " + passage.page + ")";
     }
-    html += '<a class="startlink" href="' + esc(readUrl) + '" target="_blank" rel="noopener">Read the book' + pageLabel + pageSuffix + '</a>';
+    html += '<a class="startlink" href="' + esc(readUrl) + '" target="_blank" rel="noopener">Read the book' + pageLabel + '</a>';
   }
   html += blessedOnesBookHTML(passage);
   return html + '</div></article>';

@@ -744,3 +744,6 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
 .aradhana-cta-secondary{display:inline-flex;align-self:flex-start;background:transparent;color:var(--accent-ink);border:1px solid var(--accent);border-radius:9px;padding:8px 14px;font-weight:600;text-decoration:none}
 .aradhana-cta-secondary:hover{background:var(--accent-soft)}
 @media (max-width:640px){.aradhana-banner .aradhana-link{grid-template-columns:1fr}}
+
+.passage-source{margin:0 0 6px;font-size:.9rem}
+.passage-source .page-number{font-weight:700;white-space:nowrap}

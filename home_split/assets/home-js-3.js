@@ -408,6 +408,59 @@ function pageSuffixHTML(page){
     ? ' <span class="page-number">· p. ' + page + '</span>'
     : '';
 }
+/* Per-passage source line at the TOP of the passage (user rule
+   2026-12-13): exact page first, linked straight to that PDF page when
+   the book URL can deep-link; a plain page label when it cannot
+   (Drive/html/no URL). No verified page = no line, result still shown. */
+function passageSourceHTML(p){
+  var b = p.book || {};
+  if(p.url){
+    var pm = /\/p(\d+)\.html/.exec(p.url);
+    return '<p class="passage-source"><a class="startlink" href="' + esc(p.url) +
+      '" target="_blank" rel="noopener">Read this passage' +
+      (pm ? ' (<span class="page-number">p. ' + pm[1] + "</span>)" : "") + " ↗</a></p>";
+  }
+  if(p.page){
+    var part = /^Part (\d+)\b/.exec(p.ref || "");
+    var label = (part ? "Part " + part[1] + " · " : "") + "p. " + p.page;
+    if(b.kind === "gurukrupa"){
+      var gm = /^gurukrupa-(\d{4})-(\d{2})/.exec(b.id || "");
+      if(gm){
+        var gmonths = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+        var gmon = gmonths[parseInt(gm[2], 10) - 1];
+        if(gmon){
+          var gpdf = "/gurukrupa/" + gm[1] + "/" + gm[1] + " " + gmon + ".pdf#page=" + p.page;
+          return '<p class="passage-source"><a class="startlink" href="' + esc(gpdf) +
+            '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+            label + "</span>) ↗</a></p>";
+        }
+      }
+    }
+    if(b.id === "devotees-experiences" && part){
+      /* 3 part PDFs on R2; ref carries the part, page is within it */
+      var durl = "https://files.pathofsai.com/books/devotees-experiences-part" + part[1] + ".pdf#page=" + p.page;
+      return '<p class="passage-source"><a class="startlink" href="' + esc(durl) +
+        '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+        label + "</span>) ↗</a></p>";
+    }
+    if(b.read_url && /\.pdf/i.test(b.read_url)){
+      return '<p class="passage-source"><a class="startlink" href="' + esc(b.read_url + "#page=" + p.page) +
+        '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+        label + "</span>) ↗</a></p>";
+    }
+    if(b.read_url){
+      return '<p class="passage-source"><span class="page-number">' + label +
+        '</span> · <a class="startlink" href="' + esc(b.read_url) +
+        '" target="_blank" rel="noopener">open the book ↗</a></p>';
+    }
+    return '<p class="passage-source"><span class="page-number">' + label + "</span></p>";
+  }
+  if(b.kind === "rose-petals" && b.read_url){
+    return '<p class="passage-source"><a class="startlink" href="' + esc(b.read_url) +
+      '" target="_blank" rel="noopener">Read this passage ↗</a></p>';
+  }
+  return "";
+}
 function saiBooksPassageUrl(passage, rawQuery){
   /* SaiBooks reads book + passage to open and focus this exact indexed
      passage; q stays in the hash so the same matched words are highlighted. */
@@ -425,6 +478,7 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
     '<div class="meta"><span class="badge ' + (book.lang === "te" ? "te" : "en") + '">' + lang + '</span>' +
     '<span class="book-source">Book passage</span>' +
     (passage.ref && book.kind !== "satcharitra" ? '<span>' + esc(passage.ref) + '</span>' : '') + '</div>' +
+    passageSourceHTML(passage) +
     '<p class="book-context">' + (excerpt.before ? '<span class="ellipsis">…</span>' : '') +
     highlight(excerpt.text, tokens, phrases) + (excerpt.after ? '<span class="ellipsis">…</span>' : '') + '</p>' +
     '<p class="book-count">' + group.hits.length + (group.hits.length === 1 ? ' matching passage' : ' matching passages') +
@@ -432,7 +486,9 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
     '<div class="book-actions"><a class="book-open" href="' + esc(deepLink) +
     '" target="_blank" rel="noopener">' + bookSvg + '<span>See all context in SaiBooks' + pageSuffix + '</span></a>';
   if(book.read_url){
-    html += '<a class="startlink" href="' + esc(book.read_url) + '" target="_blank" rel="noopener">Read the book' + pageSuffix + '</a>';
+    var readUrl = book.read_url;
+    if(/\.pdf/i.test(readUrl) && passage.page) readUrl += "#page=" + passage.page;
+    html += '<a class="startlink" href="' + esc(readUrl) + '" target="_blank" rel="noopener">Read the book' + pageSuffix + '</a>';
   }
   html += blessedOnesBookHTML(passage);
   return html + '</div></article>';

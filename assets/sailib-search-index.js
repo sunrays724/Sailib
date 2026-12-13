@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
   "generated_at": "2026-12-11 06:24 UTC",
-  "video_count": 828,
+  "video_count": 829,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -79350,6 +79350,94 @@ window.SAILIB_SEARCH_INDEX = {
      "People are not able to do anything fully well. What I ask them is, try to have clarity."
     ]
    },
+   "phon": {}
+  },
+  {
+   "id": "7KZ6DC6WbMU",
+   "title": "Sri Sai Baba Satsang  - Dec 12 -2026 Satsang",
+   "lang": "telugu",
+   "channel": "SaiSEEkers",
+   "date": "2026-12-12",
+   "duration": "~3:17:48",
+   "summary": "Saturday satsang of 12 December 2026 on the SaiSEEkers channel. English discourse 'Unique Mahima': Baba's acts are natural mothering, not miracles; his biography is his teaching. Telugu Satcharitra parayana, Sai Bhakti Sadhana Rahasyam Ch. 12 against horoscopes, and Q&A on children — free thought, spirit of enquiry, don't give concepts, give enquiry.",
+   "topics": [
+    {
+     "ts": "00:13:17",
+     "sec": 797,
+     "text": "Nitya prarthana — Arunachala Padikam in Sai form (Telugu)"
+    },
+    {
+     "ts": "00:24:57",
+     "sec": 1497,
+     "text": "Unique Mahima — natural mothering, not miracle"
+    },
+    {
+     "ts": "00:27:00",
+     "sec": 1620,
+     "text": "The cotton-mill manager — Go via Pune"
+    },
+    {
+     "ts": "00:31:19",
+     "sec": 1879,
+     "text": "Go and attend the pothi"
+    },
+    {
+     "ts": "00:32:25",
+     "sec": 1945,
+     "text": "Before Poondi — Narada Bhakti Sutras paper"
+    },
+    {
+     "ts": "00:53:12",
+     "sec": 3192,
+     "text": "Satcharitra parayana — Ratanji Wadia"
+    },
+    {
+     "ts": "01:21:20",
+     "sec": 4880,
+     "text": "Panchangala pattu — do not consult horoscopes"
+    },
+    {
+     "ts": "01:40:42",
+     "sec": 6042,
+     "text": "Children in satsang — free thought, no brainwashing"
+    },
+    {
+     "ts": "01:49:14",
+     "sec": 6554,
+     "text": "Parayana is the spirit of enquiry"
+    },
+    {
+     "ts": "01:55:35",
+     "sec": 6935,
+     "text": "Don't give concepts — give enquiry"
+    },
+    {
+     "ts": "02:02:22",
+     "sec": 7342,
+     "text": "Expectations — anger in bringing up a child"
+    }
+   ],
+   "keywords": [
+    "December 12 2026",
+    "Saturday satsang",
+    "SaiSEEkers",
+    "Unique Mahima",
+    "natural mothering",
+    "Narada Bhakti Sutras",
+    "Poondi",
+    "Ratanji Wadia",
+    "Panchangala pattu",
+    "astrology",
+    "children",
+    "free thought",
+    "spirit of enquiry",
+    "Chinnarulamayya",
+    "expectations",
+    "anger",
+    "Sri Babuji"
+   ],
+   "anchors": {},
+   "spoken": {},
    "phon": {}
   }
  ]
