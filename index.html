@@ -1023,7 +1023,7 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
 <script src="assets/sailib-digest-items.js?v202612121824"></script>
 <script src="assets/sailib-devotee-items.js?v202611262258"></script>
 <script src="assets/today-history-data.js?v202611020719"></script>
-<script src="assets/whats-new.js?v202612131838"></script>
+<script src="assets/whats-new.js?v202612131850"></script>
 <script>
 var SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || null;
 
@@ -1187,8 +1187,8 @@ function prepareBookIndex(){
 function ensureBookIndex(){
   if(bookIndexPrepared) return Promise.resolve(BOOK_INDEX);
   return Promise.all([
-    loadAssetScript("assets/sailib-book-index.js?v202612131831"),
-    loadAssetScript("assets/book-pages.js?v202612131800")
+    loadAssetScript("assets/sailib-book-index.js?v202612131850"),
+    loadAssetScript("assets/book-pages.js?v202612131850")
   ]).then(function(){
     BOOK_INDEX = window.SAILIB_BOOK_INDEX || null;
     if(!BOOK_INDEX || !Array.isArray(BOOK_INDEX.books) || !Array.isArray(BOOK_INDEX.passages))

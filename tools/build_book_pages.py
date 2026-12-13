@@ -118,6 +118,10 @@ KEEP_EXISTING = {
     "satcharitra-te", "satcharitra-oviovi", "khaparde-diary", "sbsr-en",
     "saipatham-mag-2002-aug", "saipatham-mag-2002-sept",
     "saipatham-mag-2002-oct", "saipatham-mag-2002-nov",
+    # Saipatham 1988/1989 vols: English translation passages, exact start
+    # page recorded at screen-read time; matcher cannot re-derive (Telugu
+    # legacy-font source). khaparde-diary-te: reader passages, no PDF page.
+    "saipatham-1988-vol1", "saipatham-1989-vol2", "khaparde-diary-te",
 }
 
 
