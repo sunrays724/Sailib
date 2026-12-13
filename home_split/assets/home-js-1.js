@@ -162,7 +162,7 @@ function ensureBookIndex(){
   if(bookIndexPrepared) return Promise.resolve(BOOK_INDEX);
   return Promise.all([
     loadAssetScript("../assets/sailib-book-index.js?v202612131745"),
-    loadAssetScript("../assets/book-pages.js?v202612131745")
+    loadAssetScript("../assets/book-pages.js?v202612131800")
   ]).then(function(){
     BOOK_INDEX = window.SAILIB_BOOK_INDEX || null;
     if(!BOOK_INDEX || !Array.isArray(BOOK_INDEX.books) || !Array.isArray(BOOK_INDEX.passages))

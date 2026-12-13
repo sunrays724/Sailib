@@ -92,8 +92,33 @@ LEGACY_DICT = ROOT / "tools" / "legacy-telugu-dict.json"
 SBSR_TXT = HOME / "workspace/saibooks/tools/sbsr-telugu.txt"
 SBSR_PDF_OFFSET = 8
 
+# Rose Petals monthly issues (kind rose-petals, id rp-YYYY-mmm) are
+# collected in yearly volumes: Vol 1 = 2011 (ROSEPETALS_2011.pdf),
+# Vol 2 = 2012, Vol 3 = 2013, Vol 4 = 2014, Vol 5 = 2015. Local copies
+# verified byte-size-identical to the downloads.saibaba.com PDFs
+# (2026-12-13), which the UI deep-links with #page=N; the issue HTML
+# stays as secondary link. Page stored in book-pages.js is the PDF page
+# within that year's volume; UI derives the volume from the book id.
+ROSE_PETALS_VOLUMES = {
+    2011: HOME / "workspace/saipatham-books/drive-books-root/SaiLib/ROSEPETALS_2011.pdf",
+    2012: HOME / "workspace/sailib/Rose_Petals_vol_2.pdf",
+    2013: HOME / "workspace/sailib/Rose_Petals_vol_3.pdf",
+    2014: HOME / "workspace/sailib/Rose_Petals_vol_4.pdf",
+    2015: HOME / "workspace/sailib/Rose_Petals_vol_5.pdf",
+}
+
 # Books whose page comes from the index itself / existing verified map.
-KEEP_EXISTING = {"satcharitra-te"}  # screen-read map, verified vs index page field
+# satcharitra-te: screen-read map. The 2026-12-13 Drive-haul books were
+# prepared externally with start-of-passage probes on the claimed page;
+# the sequential matcher is NOT authoritative for them (OviOvi chapters
+# are in scrambled order in the PDF, so sequential search loses 819
+# pages; Khaparde/SBSR-EN heading passages shift by one). Keep their
+# verified map; do not re-derive here.
+KEEP_EXISTING = {
+    "satcharitra-te", "satcharitra-oviovi", "khaparde-diary", "sbsr-en",
+    "saipatham-mag-2002-aug", "saipatham-mag-2002-sept",
+    "saipatham-mag-2002-oct", "saipatham-mag-2002-nov",
+}
 
 
 def norm(s):
@@ -328,6 +353,42 @@ def legacy_pua_pages(bid, passages, pdf):
     return results
 
 
+def rose_petals_pages(bid, passages):
+    """Exact volume page per Rose Petals issue passage.
+
+    Primary: sequential probe matching (match_passages). Fallback for
+    passages the book edition reworded or moved (footnotes): token
+    alignment of the opening 80 words against every volume page,
+    emitted only at ratio >=0.20 beating every non-adjacent page by
+    >=1.5x. Anything weaker stays null (issue HTML link fallback).
+    """
+    import difflib
+    year = int(bid[3:7])
+    pdf = ROSE_PETALS_VOLUMES.get(year)
+    if pdf is None or not pdf.exists():
+        return None
+    page_texts = pdf_pages(pdf)
+    res = match_passages(passages, page_texts)
+    page_toks = [t.split() for t in page_texts]
+    out = []
+    for p, (page, method) in zip(passages, res):
+        if page:
+            out.append((page, f"vol{year-2010} " + method))
+            continue
+        toks = norm(p["t"]).split()[:80]
+        scores = sorted(
+            ((difflib.SequenceMatcher(a=toks, b=pt, autojunk=False).ratio(), i + 1)
+             for i, pt in enumerate(page_toks)), reverse=True)
+        top_r, top_p = scores[0]
+        nonadj = max(r for r, pg in scores if abs(pg - top_p) > 1)
+        if top_r >= 0.20 and top_r >= 1.5 * nonadj:
+            out.append((top_p, f"vol{year-2010} align ratio={top_r:.2f} vs {nonadj:.2f}"))
+        else:
+            out.append((None, f"no verified match in vol{year-2010} "
+                              f"(align {top_r:.2f} vs {nonadj:.2f})"))
+    return out
+
+
 def main():
     dry = "--dry-run" in sys.argv
     s = INDEX_JS.read_text(encoding="utf-8")
@@ -351,8 +412,11 @@ def main():
         if bid in KEEP_EXISTING:
             for i in idxs:
                 new_pages[i] = old_pages[i]
-                agree = passages[i].get("page") == old_pages[i]
-                detail[i] = (old_pages[i], f"kept screen-read map; index page field {'agrees' if agree else 'DISAGREES'}")
+                if "page" in passages[i]:
+                    agree = passages[i].get("page") == old_pages[i]
+                    detail[i] = (old_pages[i], f"kept verified map; index page field {'agrees' if agree else 'DISAGREES'}")
+                else:
+                    detail[i] = (old_pages[i], "kept externally verified map")
             continue
         if bid == "sbsr":
             res = sbsr_pages(ps)
@@ -374,8 +438,10 @@ def main():
             res = match_passages(ps, page_texts,
                                  part_starts if len(PDF_SOURCES[bid]) > 1 else None)
         elif books[bid].get("kind") == "rose-petals":
-            reasons[bid] = "Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead"
-            continue
+            res = rose_petals_pages(bid, ps)
+            if res is None:
+                reasons[bid] = "Rose Petals volume PDF missing for this year"
+                continue
         elif bid == "shirdi-guide":
             reasons[bid] = ("per-passage pNN.html links from index (u field); local PDF is a "
                             "different pagination, so the 10 passages without u stay pageless")
@@ -427,7 +493,19 @@ def main():
               "(5pp V2 English), small-hand-yours (8pp),",
               "bhagavan-ramana-maharshi (190pp),",
               "paripoornatvaaniki-prathiroopam (355pp).",
-              "Original Drive URLs kept in git history as fallback."]
+              "Original Drive URLs kept in git history as fallback.",
+              "",
+              "Rose Petals volumes (2026-12-13): 827/829 issue passages",
+              "paged in their yearly volume (Vol 1 = 2011",
+              "ROSEPETALS_2011.pdf, Vol 2-5 = 2012-2015), deep-linked",
+              "at downloads.saibaba.com/publications/pdfs/ (local copies",
+              "byte-size-identical to served PDFs; no R2 upload needed).",
+              "2 passages reworded in the book edition stay null with",
+              "issue-HTML fallback. Sarathchandrikalu Telugu volumes",
+              "(2011/Vol2/Vol3, 144/195/200pp) are legacy-font glyph",
+              "text: word dictionary decodes only ~43% of tokens,",
+              "char map ambiguous (conjunct glyphs) — NOT verbatim,",
+              "not indexed; screen-read queue."]
     report = "\n".join(lines) + "\n"
     print(report)
     if dry:

@@ -1,99 +1,99 @@
 # Book passage page map — build report
 
-Passages: 6405 · with verified page: 5313 · null: 1092
-
-New books integrated 2026-12-13 (Drive Books haul, all passages paged, R2 read_urls): satcharitra-oviovi 1571, sbsr-en 220, khaparde-diary 174, saipatham-mag-2002-aug/sept/oct/nov 56/49/46/51.
+Passages: 6405 · with verified page: 6140 · null: 265
 
 | Book | Passages | Verified page | Null | Note |
 |---|---:|---:|---:|---|
-| satcharitra-oviovi | 1571 | 1571 | 0 | verse-by-verse; chapters in scrambled PDF order, refs by chapter heading |
+| satcharitra-oviovi | 1571 | 1571 | 0 |  |
 | devotees-experiences | 717 | 717 | 0 |  |
 | satcharitra | 630 | 630 | 0 |  |
 | bound-to-love | 398 | 398 | 0 |  |
 | satcharitra-te | 299 | 299 | 0 |  |
 | paripoornatvaaniki-prathiroopam | 298 | 298 | 0 |  |
-| sbsr-en | 220 | 220 | 0 | English translation, draft (translator blank, glossary truncates p.140) |
 | shirdi-guide | 249 | 0 | 249 | per-passage pNN.html links from index (u field); local PDF is a different pagination, so the 10 passages without u stay pageless (239 with u link) |
+| sbsr-en | 220 | 220 | 0 |  |
 | bhagavan-ramana-maharshi | 198 | 198 | 0 |  |
-| khaparde-diary | 174 | 174 | 0 | ref = diary date |
 | smriti-sumalu | 184 | 184 | 0 |  |
+| khaparde-diary | 174 | 174 | 0 |  |
 | arati-saibaba | 148 | 148 | 0 |  |
 | sbsr | 129 | 115 | 14 |  |
 | saipatham-mag-2002-aug | 56 | 56 | 0 |  |
-| babuji-book | 48 | 48 | 0 |  |
 | saipatham-mag-2002-nov | 51 | 51 | 0 |  |
 | saipatham-mag-2002-sept | 49 | 49 | 0 |  |
+| babuji-book | 48 | 48 | 0 |  |
 | saipatham-mag-2002-oct | 46 | 46 | 0 |  |
 | guru-booklet-en | 34 | 34 | 0 |  |
 | gp-booklet-en | 33 | 33 | 0 |  |
 | gp-booklet-te | 25 | 25 | 0 |  |
-| rp-2015-oct | 22 | 0 | 22 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-apr | 21 | 0 | 21 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-dec | 20 | 0 | 20 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-aug | 19 | 0 | 19 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-mar | 19 | 0 | 19 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-jul | 18 | 0 | 18 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-jun | 18 | 0 | 18 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-may | 18 | 0 | 18 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-nov | 18 | 0 | 18 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-aug | 17 | 0 | 17 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-feb | 17 | 0 | 17 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-jul | 17 | 0 | 17 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-jun | 17 | 0 | 17 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-nov | 17 | 0 | 17 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-oct | 16 | 0 | 16 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-jan | 16 | 0 | 16 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-apr | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-aug | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-mar | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-may | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-nov | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-sep | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-sep | 15 | 0 | 15 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-apr | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-dec | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-jan | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-jun | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-oct | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-sep | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-sep | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-jan | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-may | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-oct | 14 | 0 | 14 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-apr | 13 | 0 | 13 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-dec | 13 | 0 | 13 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-jan | 13 | 0 | 13 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-jul | 13 | 0 | 13 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-nov | 13 | 0 | 13 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2014-aug | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-feb | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-feb | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2015-feb | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-mar | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-may | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-dec | 12 | 0 | 12 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-jul | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2013-oct | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-dec | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-jul | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-jun | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-mar | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-nov | 11 | 0 | 11 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-sep | 10 | 0 | 10 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-jun | 9 | 0 | 9 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2012-mar | 9 | 0 | 9 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-apr | 9 | 0 | 9 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-may | 9 | 0 | 9 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-aug | 8 | 0 | 8 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
-| rp-2011-jan | 8 | 0 | 8 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
+| rp-2015-oct | 22 | 22 | 0 |  |
+| rp-2013-apr | 21 | 21 | 0 |  |
+| rp-2013-dec | 20 | 20 | 0 |  |
+| rp-2013-aug | 19 | 18 | 1 |  |
+| rp-2015-mar | 19 | 19 | 0 |  |
+| rp-2012-jul | 18 | 18 | 0 |  |
+| rp-2013-jun | 18 | 18 | 0 |  |
+| rp-2015-may | 18 | 18 | 0 |  |
+| rp-2015-nov | 18 | 18 | 0 |  |
+| rp-2015-aug | 17 | 17 | 0 |  |
+| rp-2014-feb | 17 | 17 | 0 |  |
+| rp-2015-jul | 17 | 17 | 0 |  |
+| rp-2015-jun | 17 | 17 | 0 |  |
+| rp-2013-nov | 17 | 17 | 0 |  |
+| rp-2014-oct | 16 | 16 | 0 |  |
+| rp-2013-jan | 16 | 16 | 0 |  |
+| rp-2012-apr | 15 | 14 | 1 |  |
+| rp-2012-aug | 15 | 15 | 0 |  |
+| rp-2014-mar | 15 | 15 | 0 |  |
+| rp-2012-may | 15 | 15 | 0 |  |
+| rp-2014-nov | 15 | 15 | 0 |  |
+| rp-2014-sep | 15 | 15 | 0 |  |
+| rp-2013-sep | 15 | 15 | 0 |  |
+| rp-2015-apr | 14 | 14 | 0 |  |
+| rp-2014-dec | 14 | 14 | 0 |  |
+| rp-2015-jan | 14 | 14 | 0 |  |
+| rp-2014-jun | 14 | 14 | 0 |  |
+| rp-2012-oct | 14 | 14 | 0 |  |
+| rp-2015-sep | 14 | 14 | 0 |  |
+| rp-2012-sep | 14 | 14 | 0 |  |
+| rp-2012-jan | 14 | 14 | 0 |  |
+| rp-2014-may | 14 | 14 | 0 |  |
+| rp-2011-oct | 14 | 14 | 0 |  |
+| rp-2014-apr | 13 | 13 | 0 |  |
+| rp-2015-dec | 13 | 13 | 0 |  |
+| rp-2014-jan | 13 | 13 | 0 |  |
+| rp-2014-jul | 13 | 13 | 0 |  |
+| rp-2012-nov | 13 | 13 | 0 |  |
+| rp-2014-aug | 12 | 12 | 0 |  |
+| rp-2012-feb | 12 | 12 | 0 |  |
+| rp-2013-feb | 12 | 12 | 0 |  |
+| rp-2015-feb | 12 | 12 | 0 |  |
+| rp-2013-mar | 12 | 12 | 0 |  |
+| rp-2013-may | 12 | 12 | 0 |  |
+| rp-2012-dec | 12 | 12 | 0 |  |
+| rp-2013-jul | 11 | 11 | 0 |  |
+| rp-2013-oct | 11 | 11 | 0 |  |
+| rp-2011-dec | 11 | 11 | 0 |  |
+| rp-2011-jul | 11 | 11 | 0 |  |
+| rp-2011-jun | 11 | 11 | 0 |  |
+| rp-2011-mar | 11 | 11 | 0 |  |
+| rp-2011-nov | 11 | 11 | 0 |  |
+| rp-2011-sep | 10 | 10 | 0 |  |
+| rp-2012-jun | 9 | 9 | 0 |  |
+| rp-2012-mar | 9 | 9 | 0 |  |
+| rp-2011-apr | 9 | 9 | 0 |  |
+| rp-2011-may | 9 | 9 | 0 |  |
+| rp-2011-aug | 8 | 8 | 0 |  |
+| rp-2011-jan | 8 | 8 | 0 |  |
 | vigraha-en | 8 | 8 | 0 |  |
-| rp-2011-feb | 6 | 0 | 6 | Rose Petals web issue (HTML) — no PDF page; per-passage issue link instead |
+| rp-2011-feb | 6 | 6 | 0 |  |
 | ram-brown-poondi | 5 | 5 | 0 |  |
 | small-hand-yours | 4 | 4 | 0 |  |
 | naa-nundi-nannu | 2 | 2 | 0 |  |
 
 ## Null passages in derived books (unverified — shown without a page)
 
+- rp-2012-apr #49 [no verified match in vol2 (align 0.15 vs 0.14)] GURUJI: Now you have a hundred pulls in your heart, a hundred desires, a hundred needs, as…
+- rp-2013-aug #111 [no verified match in vol3 (align 0.13 vs 0.11)] GURUJI: It is easy to teach bias and prejudice, it is very difficult to teach a broad, unb…
 - sbsr #3303 [front matter / unmarked] SaiBhakti Sadhana Rahasyam (Telugu) By :: Sri Sainathuni Sarath Babuji Publishers :: Saipa…
 - sbsr #3304 [front matter / unmarked] 16. ఆలయ నిర్మాణంలో అసలైన ఆగమసూత్రాలు 111-115 17. సాయిభక్తిపథంలో సాయిమందిరాలు 117-118 18. ప…
 - sbsr #3305 [front matter / unmarked] సాయిభక్తి సాధన రహస్యం అయినా, తమ పరిశోధన తపస్సు కేవలం తమ అన్వేషణలో భాగంగా మాత్రమే జరిగిందిగ…
@@ -131,9 +131,16 @@ New books integrated 2026-12-13 (Drive Books haul, all passages paged, R2 read_u
 ## Method counts
 
 - probe: 2220
-- kept screen-read map; index page field agrees: 299
+- kept externally verified map: 2167
+- kept verified map; index page field agrees: 299
+- vol5 probe: 195
+- vol3 probe: 172
+- vol4 probe: 165
+- vol2 probe: 155
+- vol1 probe: 119
 - transcription marker  +8: 115
 - fuzzy: 16
+- vol3 fuzzy: 9
 - legacy-PUA align r80=0.24 r200=0.42: 8
 - legacy-PUA align r80=0.22 r200=0.42: 7
 - legacy-PUA align r80=0.27 r200=0.53: 7
@@ -155,6 +162,8 @@ New books integrated 2026-12-13 (Drive Books haul, all passages paged, R2 read_u
 - legacy-PUA align r80=0.28 r200=0.45: 4
 - legacy-PUA align r80=0.29 r200=0.47: 4
 - legacy-PUA align r80=0.24 r200=0.30: 4
+- vol2 fuzzy: 4
+- vol4 fuzzy: 4
 - legacy-PUA align r80=0.23 r200=0.41: 3
 - legacy-PUA align r80=0.27 r200=0.49: 3
 - legacy-PUA align r80=0.26 r200=0.39: 3
@@ -421,6 +430,10 @@ New books integrated 2026-12-13 (Drive Books haul, all passages paged, R2 read_u
 - legacy-PUA align r80=0.31 r200=0.35: 1
 - legacy-PUA align r80=0.23 r200=0.45: 1
 - legacy-PUA align r80=0.21 r200=0.38: 1
+- vol3 align ratio=0.32 vs 0.10: 1
+- vol3 align ratio=0.43 vs 0.12: 1
+- vol4 align ratio=0.35 vs 0.15: 1
+- vol4 align ratio=0.24 vs 0.11: 1
 
 ## Hosting (R2, files.pathofsai.com)
 
@@ -433,3 +446,15 @@ link swap): naa-nundi-nannu (3pp), ram-brown-poondi
 bhagavan-ramana-maharshi (190pp),
 paripoornatvaaniki-prathiroopam (355pp).
 Original Drive URLs kept in git history as fallback.
+
+Rose Petals volumes (2026-12-13): 827/829 issue passages
+paged in their yearly volume (Vol 1 = 2011
+ROSEPETALS_2011.pdf, Vol 2-5 = 2012-2015), deep-linked
+at downloads.saibaba.com/publications/pdfs/ (local copies
+byte-size-identical to served PDFs; no R2 upload needed).
+2 passages reworded in the book edition stay null with
+issue-HTML fallback. Sarathchandrikalu Telugu volumes
+(2011/Vol2/Vol3, 144/195/200pp) are legacy-font glyph
+text: word dictionary decodes only ~43% of tokens,
+char map ambiguous (conjunct glyphs) — NOT verbatim,
+not indexed; screen-read queue.

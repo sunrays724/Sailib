@@ -412,6 +412,23 @@ function pageSuffixHTML(page){
    2026-12-13): exact page first, linked straight to that PDF page when
    the book URL can deep-link; a plain page label when it cannot
    (Drive/html/no URL). No verified page = no line, result still shown. */
+/* Rose Petals issues are collected in yearly volumes (Vol 1 = 2011
+   ROSEPETALS_2011.pdf, Vol 2 = 2012 ... Vol 5 = 2015) on
+   downloads.saibaba.com; book-pages.js holds the exact PDF page
+   within that year's volume. Issue HTML stays as secondary link. */
+var RP_VOLUME_PDFS = {
+  2011: "https://downloads.saibaba.com/publications/pdfs/ROSEPETALS_2011.pdf",
+  2012: "https://downloads.saibaba.com/publications/pdfs/Rose_Petals_vol_2.pdf",
+  2013: "https://downloads.saibaba.com/publications/pdfs/Rose_Petals_vol_3.pdf",
+  2014: "https://downloads.saibaba.com/publications/pdfs/Rose_Petals_vol_4.pdf",
+  2015: "https://downloads.saibaba.com/publications/pdfs/Rose_Petals_vol_5.pdf"
+};
+function rosePetalsVolume(b){
+  var m = /^rp-(\d{4})-/.exec((b && b.id) || "");
+  if(!m) return null;
+  var y = parseInt(m[1], 10);
+  return RP_VOLUME_PDFS[y] ? { vol: y - 2010, url: RP_VOLUME_PDFS[y] } : null;
+}
 function passageSourceHTML(p){
   var b = p.book || {};
   if(p.url){
@@ -421,6 +438,15 @@ function passageSourceHTML(p){
       (pm ? ' (<span class="page-number">p. ' + pm[1] + "</span>)" : "") + " ↗</a></p>";
   }
   if(p.page){
+    var rpv = (b.kind === "rose-petals") ? rosePetalsVolume(b) : null;
+    if(rpv){
+      var rlabel = "Vol " + rpv.vol + " \u00b7 p. " + p.page;
+      return '<p class="passage-source"><a class="startlink" href="' + esc(rpv.url + "#page=" + p.page) +
+        '" target="_blank" rel="noopener">Read this passage (<span class="page-number">' +
+        rlabel + "</span>) \u2197</a>" +
+        (b.read_url ? ' \u00b7 <a class="startlink" href="' + esc(b.read_url) +
+          '" target="_blank" rel="noopener">issue \u2197</a>' : "") + "</p>";
+    }
     var part = /^Part (\d+)\b/.exec(p.ref || "");
     var label = (part ? "Part " + part[1] + " · " : "") + "p. " + p.page;
     if(b.kind === "gurukrupa"){
@@ -487,8 +513,13 @@ function bookCardHTML(group, tokens, phrases, rawQuery){
     '" target="_blank" rel="noopener">' + bookSvg + '<span>See all context in SaiBooks' + pageSuffix + '</span></a>';
   if(book.read_url){
     var readUrl = book.read_url;
-    if(/\.pdf/i.test(readUrl) && passage.page) readUrl += "#page=" + passage.page;
-    html += '<a class="startlink" href="' + esc(readUrl) + '" target="_blank" rel="noopener">Read the book' + pageSuffix + '</a>';
+    var rpvCard = (book.kind === "rose-petals" && passage.page) ? rosePetalsVolume(book) : null;
+    var readSuffix = pageSuffix;
+    if(rpvCard){
+      readUrl = rpvCard.url + "#page=" + passage.page;
+      readSuffix = ' <span class="page-number">\u00b7 Vol ' + rpvCard.vol + ' \u00b7 p. ' + passage.page + '</span>';
+    } else if(/\.pdf/i.test(readUrl) && passage.page) readUrl += "#page=" + passage.page;
+    html += '<a class="startlink" href="' + esc(readUrl) + '" target="_blank" rel="noopener">Read the book' + readSuffix + '</a>';
   }
   html += blessedOnesBookHTML(passage);
   return html + '</div></article>';
