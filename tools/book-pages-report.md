@@ -1,20 +1,29 @@
 # Book passage page map — build report
 
-Passages: 4238 · with verified page: 3146 · null: 1092
+Passages: 6405 · with verified page: 5313 · null: 1092
+
+New books integrated 2026-12-13 (Drive Books haul, all passages paged, R2 read_urls): satcharitra-oviovi 1571, sbsr-en 220, khaparde-diary 174, saipatham-mag-2002-aug/sept/oct/nov 56/49/46/51.
 
 | Book | Passages | Verified page | Null | Note |
 |---|---:|---:|---:|---|
+| satcharitra-oviovi | 1571 | 1571 | 0 | verse-by-verse; chapters in scrambled PDF order, refs by chapter heading |
 | devotees-experiences | 717 | 717 | 0 |  |
 | satcharitra | 630 | 630 | 0 |  |
 | bound-to-love | 398 | 398 | 0 |  |
 | satcharitra-te | 299 | 299 | 0 |  |
 | paripoornatvaaniki-prathiroopam | 298 | 298 | 0 |  |
+| sbsr-en | 220 | 220 | 0 | English translation, draft (translator blank, glossary truncates p.140) |
 | shirdi-guide | 249 | 0 | 249 | per-passage pNN.html links from index (u field); local PDF is a different pagination, so the 10 passages without u stay pageless (239 with u link) |
 | bhagavan-ramana-maharshi | 198 | 198 | 0 |  |
+| khaparde-diary | 174 | 174 | 0 | ref = diary date |
 | smriti-sumalu | 184 | 184 | 0 |  |
 | arati-saibaba | 148 | 148 | 0 |  |
 | sbsr | 129 | 115 | 14 |  |
+| saipatham-mag-2002-aug | 56 | 56 | 0 |  |
 | babuji-book | 48 | 48 | 0 |  |
+| saipatham-mag-2002-nov | 51 | 51 | 0 |  |
+| saipatham-mag-2002-sept | 49 | 49 | 0 |  |
+| saipatham-mag-2002-oct | 46 | 46 | 0 |  |
 | guru-booklet-en | 34 | 34 | 0 |  |
 | gp-booklet-en | 33 | 33 | 0 |  |
 | gp-booklet-te | 25 | 25 | 0 |  |

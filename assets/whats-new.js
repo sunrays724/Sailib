@@ -1,6 +1,12 @@
 /* What's New — running list of major feature updates, newest first */
 window.SAILIB_WHATS_NEW = [
   {
+    date: "2026-12-13",
+    title: "New books in SaiBooks",
+    desc: "Khaparde's Shirdi Diary, Sai Bhakti Sadhana Rahasyam in English, the 2002 Saipatham magazines, and the verse-by-verse Ovi Satcharitra are now searchable, each passage linked to its exact PDF page.",
+    link: "/books/"
+  },
+  {
     date: "2026-12-07",
     title: "Gurudeva songs — 63 more on the Music page",
     desc: "Songs from the Gurudeva: All Songs playlist — Aradhana 2026 and Nadarpanam songs, darshan videos and namam — now searchable by title, lyrics and visuals like Guruji walking or sitting in namam.",

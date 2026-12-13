@@ -55,6 +55,15 @@ PDF_SOURCES = {
     "naa-nundi-nannu": [HOME / "workspace/saipatham-books/drive-books/naa-nundi-nannu.pdf"],
     "ram-brown-poondi": [HOME / "workspace/saipatham-books/drive-books/ram-brown-poondi.pdf"],
     "small-hand-yours": [HOME / "workspace/saipatham-books/drive-books/small-hand-yours.pdf"],
+    # New books integrated 2026-12-13 from the Drive Books folder haul;
+    # PDFs also on R2 (files.pathofsai.com/books/<id>.pdf) as read_urls.
+    "khaparde-diary": [HOME / "workspace/saipatham-books/drive-books-root/khapardedairy.pdf"],
+    "sbsr-en": [HOME / "workspace/saipatham-books/drive-books-root/Saipatham Publications/SBSR_English_Draft.pdf"],
+    "saipatham-mag-2002-aug": [HOME / "workspace/drive-books-locked/English/2002-Aug.pdf"],
+    "saipatham-mag-2002-sept": [HOME / "workspace/drive-books-locked/English/2002-Sept.pdf"],
+    "saipatham-mag-2002-oct": [HOME / "workspace/drive-books-locked/English/2002-Oct.pdf"],
+    "saipatham-mag-2002-nov": [HOME / "workspace/drive-books-locked/English/2002-Nov.pdf"],
+    "satcharitra-oviovi": [HOME / "workspace/saipatham-books/drive-books-root/SaiLib/SaiSatcharitra_OviOvi.pdf"],
 }
 
 # Legacy-PUA-font Telugu books: the PDF text layer is glyph codes
