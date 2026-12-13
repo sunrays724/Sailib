@@ -90,17 +90,12 @@ READERS = [
         "pdf_out": GOAL / "files/khaparde-diary-telugu.pdf",
         "portrait": "/photos/assets/devotees/119odoHBpDzZYHemArqYH5Vel57-5Vcg7.jpg",
         "portrait_caption": "G. S. Khaparde (Dadasaheb Khaparde)",
-        "about_images": [
-            ("/photos/assets/devotees/119odoHBpDzZYHemArqYH5Vel57-5Vcg7.jpg",
-             "G. S. Khaparde (Dadasaheb Khaparde)"),
-            ("/photos/assets/devotees/1uBtTI6kvRpT-LaDbR3lAxYZ9_zXy-d7_.jpg",
-             "Mrs Khaparde"),
-        ],
-        "about_en": "",
-        "about_te": "",
-        "about_file": GOAL / "hidden_files/intro-about.json",
-        "mentions_file": GOAL / "hidden_files/mentions.json",
-        "guruji_file": GOAL / "hidden_files/guruji.json",
+        # Pure book only (user ruling 2026-12-13): all context about
+        # Khaparde lives on the devotee hub, built by
+        # tools/build_khaparde_hub.py.
+        "hub_url": "/devotees/dadasaheb-khaparde/",
+        "hub_line_en": "About Khaparde, what Guruji said about him, and more →",
+        "hub_line_te": "ఖపర్డే గురించి, ఆయన గురించి గురుజీ ఏమి చెప్పారు, మరిన్ని →",
     },
 ]
 
@@ -371,15 +366,6 @@ render("all");
 
 def build_reader(cfg):
     entries = reader_data(cfg)
-    if cfg.get("about_file") and pathlib.Path(cfg["about_file"]).exists():
-        about = json.loads(pathlib.Path(cfg["about_file"]).read_text())
-        cfg = {**cfg, "about_te": about["about_te"], "about_en": about["about_en"]}
-    mentions = []
-    if cfg.get("mentions_file") and pathlib.Path(cfg["mentions_file"]).exists():
-        mentions = json.loads(pathlib.Path(cfg["mentions_file"]).read_text())
-    guruji = []
-    if cfg.get("guruji_file") and pathlib.Path(cfg["guruji_file"]).exists():
-        guruji = json.loads(pathlib.Path(cfg["guruji_file"]).read_text())
     data = {"slug": cfg["slug"], "title_en": cfg["title_en"],
             "title_te": cfg["title_te"], "entries": entries}
     downloads = "".join(
@@ -424,23 +410,8 @@ color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:6px 12
 <button id="fontUp" aria-label="Larger text">A+</button></span>
 {downloads}
 </div>
-<nav class="card" aria-label="Contents" style="padding:14px 20px">
-<strong id="tocTitle">విషయసూచిక</strong>
-<ol id="mainToc" style="margin:8px 0 0;padding-left:22px;line-height:2"></ol></nav>
+<p style="text-align:center;margin:0 0 14px"><a id="hubLink" href="{cfg.get('hub_url','/devotees/dadasaheb-khaparde/')}" style="color:var(--accent);font-weight:600"></a></p>
 <div class="disclaimer" id="disclaimer"></div>
-<section class="card" id="sec-intro" aria-label="Introduction">
-<h2 style="margin:0 0 12px;font-size:1.2rem" id="aboutTitle">డైరీ రచయిత గురించి</h2>
-<div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-bottom:12px">
-{''.join(f'<figure style="margin:0;text-align:center"><img src="{src}" alt="{cap}" loading="lazy" style="width:140px;height:auto;border-radius:12px;border:1.5px solid var(--line)"><figcaption style="color:var(--muted);font-size:.85rem;margin-top:5px">{cap}</figcaption></figure>' for src,cap in cfg.get('about_images',[]))}
-</div><div id="aboutText" style="line-height:1.8"></div>
-<p><button type="button" class="btn gold" data-share="intro">🔗 <span data-share-label>Copy link</span></button></p></section>
-<section class="card" id="sec-guruji" aria-label="What Guruji said about Khaparde">
-<h2 style="margin:0 0 12px;font-size:1.2rem" id="gurujiTitle"></h2>
-<div id="gurujiBody" style="line-height:1.8"></div>
-<p><button type="button" class="btn gold" data-share="guruji">🔗 <span data-share-label>Copy link</span></button></p></section>
-<section class="card" id="sec-devotees" aria-label="Khaparde in fellow devotees accounts">
-<div id="mentions"></div>
-<p><button type="button" class="btn gold" data-share="devotees">🔗 <span data-share-label>Copy link</span></button></p></section>
 <section id="sec-diary"><h2 id="diaryTitle" style="font-size:1.3rem"></h2>
 <details class="toc" id="toc"><summary id="tocSummary">విషయసూచిక · Contents</summary><div id="tocBody"></div></details>
 <div class="prevnext" id="prevNextTop"></div>
@@ -450,9 +421,8 @@ color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:6px 12
 var BOOK={json.dumps(data, ensure_ascii=False)};
 var DISC={{en:{json.dumps(cfg['disclaimer_en'], ensure_ascii=False)},
 te:{json.dumps(cfg['disclaimer_te'], ensure_ascii=False)}}};
-var MENTIONS={json.dumps(mentions, ensure_ascii=False)};
-var GURUJI={json.dumps(guruji, ensure_ascii=False)};
-var ABOUT={{en:{json.dumps(cfg.get("about_en",""), ensure_ascii=False)},te:{json.dumps(cfg.get("about_te",""), ensure_ascii=False)}}};
+var HUB={{en:{json.dumps(cfg.get("hub_line_en",""), ensure_ascii=False)},
+te:{json.dumps(cfg.get("hub_line_te",""), ensure_ascii=False)}}};
 var SUB={{en:{json.dumps(cfg['subtitle_en'], ensure_ascii=False)},
 te:{json.dumps(cfg['subtitle_te'], ensure_ascii=False)}}};
 (function(){{
@@ -468,17 +438,9 @@ function render(){{
   document.getElementById("bookTitle").textContent=lang==="te"?BOOK.title_te:BOOK.title_en;
   document.getElementById("bookSub").textContent=SUB[lang];
   document.getElementById("disclaimer").textContent=DISC[lang];
-  document.getElementById("aboutText").innerHTML=ABOUT[lang].split(/\\n\\s*\\n/).map(function(p){{return "<p style='margin:0 0 12px'>"+esc(p)+"</p>";}}).join("");
-  document.getElementById("aboutTitle").textContent=lang==="te"?"డైరీ రచయిత గురించి":"About the diarist";
-  var mIntro=lang==="te"?"‘బ్లెస్డ్ వన్స్’లో ఖపర్డేకు స్వంత పరిచయ పేజీ లేదు; అయితే తోటి భక్తులు తమ వృత్తాంతాలలో ఆయనను ప్రస్తావించారు:"
-    :"Khaparde has no profile of his own in Blessed Ones, but fellow devotees mention him in their accounts:";
-  document.getElementById("mentions").innerHTML=MENTIONS.length?
-    '<h3 style="margin:18px 0 8px">'+(lang==="te"?"తోటి భక్తుల వృత్తాంతాలలో ఖపర్డే":"Khaparde in fellow devotees\' accounts")+"</h3>"
-    +'<p style="line-height:1.8;margin:0 0 12px">'+esc(mIntro)+"</p>"
-    +MENTIONS.map(function(m){{return '<blockquote style="margin:0 0 14px;padding:10px 14px;border-left:3px solid var(--accent);line-height:1.8">'
-      +esc(lang==="te"?m.te:m.en)
-      +'<footer style="margin-top:6px;font-size:.9rem">— <a href="'+m.url+'" target="_blank" rel="noopener" style="color:var(--accent)">'
-      +esc(m.profile)+", Blessed Ones (saibaba.com)</a></footer></blockquote>";}}).join(""):"";
+  document.getElementById("hubLink").textContent=HUB[lang];
+  document.getElementById("diaryTitle").textContent=lang==="te"?"డైరీ":"The Diary";
+  document.getElementById("tocSummary").textContent=lang==="te"?"విషయసూచిక · Contents":"Contents · విషయసూచిక";
   document.getElementById("langTe").setAttribute("aria-pressed",lang==="te");
   document.getElementById("langEn").setAttribute("aria-pressed",lang==="en");
   var title=lang==="te"?cur.title_te:cur.title_en;
@@ -497,24 +459,7 @@ function render(){{
   pn+=next?'<a class="btn gold" href="#'+lang+"/"+next.id+'">'+esc(lang==="te"?next.title_te:next.title_en)+" →</a>":"<span></span>";
   document.getElementById("prevNextTop").innerHTML=pn;
   document.getElementById("prevNextBottom").innerHTML=pn;
-  renderToc(); renderSections(); save();
-}}
-var SECTIONS=[["intro","పరిచయం","Introduction"],["guruji","ఖపర్డే గురించి గురుజీ ఏమి చెప్పారు","What Guruji said about Khaparde"],["devotees","తోటి భక్తుల వృత్తాంతాలలో ఖపర్డే","Khaparde in fellow devotees' accounts"],["diary","డైరీ","The Diary"]];
-function renderSections(){{
-  document.getElementById("tocTitle").textContent=lang==="te"?"విషయసూచిక":"Contents";
-  document.getElementById("mainToc").innerHTML=SECTIONS.map(function(s){{
-    return '<li><a href="#'+lang+"/"+s[0]+'" style="color:var(--accent)">'+esc(lang==="te"?s[1]:s[2])+"</a></li>";
-  }}).join("");
-  document.getElementById("gurujiTitle").textContent=lang==="te"?SECTIONS[1][1]:SECTIONS[1][2];
-  document.getElementById("gurujiBody").innerHTML=GURUJI.map(function(g){{
-    return '<h3 style="margin:16px 0 6px;font-size:1.02rem">'+esc(lang==="te"?g.h_te:g.h_en)+"</h3>"
-      +'<blockquote style="margin:0 0 6px;padding:10px 14px;border-left:3px solid var(--accent)">'
-      +esc(lang==="te"?g.q_te:g.q_en)
-      +'<footer style="margin-top:6px;font-size:.9rem">— <a href="'+g.url+'" target="_blank" rel="noopener" style="color:var(--accent)">'
-      +esc(g.src)+"</a></footer></blockquote>";}}).join("");
-  document.getElementById("diaryTitle").textContent=lang==="te"?"డైరీ":"The Diary";
-  document.querySelectorAll("[data-share-label]").forEach(function(el){{
-    el.textContent=lang==="te"?"లింక్ కాపీ చేయండి":"Copy link";}});
+  renderToc(); save();
 }}
 function renderToc(){{
   var years={{}}, order=[];
@@ -528,12 +473,11 @@ function renderToc(){{
   }}).join("");
 }}
 function fromHash(){{
-  var m=/^#(te|en)\/(\d{{4}}-\d{{2}}-\d{{2}}|intro|guruji|devotees|diary)$/.exec(location.hash||"");
+  var m=/^#(te|en)\/(\d{{4}}-\d{{2}}-\d{{2}}|intro|guruji|devotees|context|diary)$/.exec(location.hash||"");
   if(m){{
     lang=m[1];
     if(byId[m[2]]){{cur=byId[m[2]];}}
-    else{{setTimeout(function(){{var el=document.getElementById("sec-"+m[2]);
-      if(el)el.scrollIntoView();}},50);}}
+    else if(m[2]!=="diary"){{location.replace("/devotees/dadasaheb-khaparde/#"+lang+"/"+m[2]);return true;}}
     return true;
   }}
   return false;

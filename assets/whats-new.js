@@ -3,7 +3,7 @@ window.SAILIB_WHATS_NEW = [
   {
     date: "2026-12-13",
     title: "Read Books + Khaparde Diary in Telugu",
-    desc: "SaiBooks now has a Read Books section: read books on the site or download PDFs. First on-site book: Dadasaheb Khaparde's Shirdi Diary, readable in Telugu and English with a downloadable Telugu PDF.",
+    desc: "SaiBooks now has a Read Books section: read books on the site or download PDFs. First on-site book: Dadasaheb Khaparde's Shirdi Diary, readable in Telugu and English with a downloadable Telugu PDF. Everything about Khaparde — Sri Babuji's Saipatham introduction, what Guruji said about him, fellow devotees' accounts — is gathered on his Devotees page.",
     link: "/books/read/"
   },
   {
