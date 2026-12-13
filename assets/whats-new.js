@@ -2,6 +2,12 @@
 window.SAILIB_WHATS_NEW = [
   {
     date: "2026-12-13",
+    title: "Read Books + Khaparde Diary in Telugu",
+    desc: "SaiBooks now has a Read Books section: read books on the site or download PDFs. First on-site book: Dadasaheb Khaparde's Shirdi Diary, readable in Telugu and English with a downloadable Telugu PDF.",
+    link: "/books/read/"
+  },
+  {
+    date: "2026-12-13",
     title: "New books in SaiBooks",
     desc: "Khaparde's Shirdi Diary, Sai Bhakti Sadhana Rahasyam in English, the 2002 Saipatham magazines, and the verse-by-verse Ovi Satcharitra are now searchable, each passage linked to its exact PDF page.",
     link: "/books/"

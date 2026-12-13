@@ -816,6 +816,7 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
     <a href="/" class="active" aria-current="page">Home</a>
     <a href="/digests/">Digests</a>
     <a href="/books/">Books</a>
+    <a href="/books/read/">Read Books</a>
     <a href="/music/">Music</a>
     <a href="/photos/">Photos</a>
     <a href="/devotees/">Devotees</a>
@@ -1186,7 +1187,7 @@ function prepareBookIndex(){
 function ensureBookIndex(){
   if(bookIndexPrepared) return Promise.resolve(BOOK_INDEX);
   return Promise.all([
-    loadAssetScript("assets/sailib-book-index.js?v202612131745"),
+    loadAssetScript("assets/sailib-book-index.js?v202612131830"),
     loadAssetScript("assets/book-pages.js?v202612131800")
   ]).then(function(){
     BOOK_INDEX = window.SAILIB_BOOK_INDEX || null;

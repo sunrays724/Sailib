@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Books · SaiBooks</title>
+<meta name="description" content="Read books on pathofsai.com or download PDFs — English and Telugu.">
+<style>
+:root{color-scheme:light dark;--bg:#11162f;--card:rgba(20,19,34,.88);--ink:#fff8e8;
+--muted:#d8ccb9;--line:rgba(244,216,163,.26);--accent:#e0b45c;--accent-deep:#f2ce82;
+--accent-soft:rgba(224,180,92,.15);--book:#73cdb9;--book-bg:rgba(115,205,185,.14);
+--badge-en:#efad72;--badge-te:#73cdb9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Georgia,'Noto Serif Telugu','Times New Roman',serif;color:var(--ink);
+background:linear-gradient(180deg,#0d1228 0%,#171b38 40%,#342e40 75%,#57463e 100%);min-height:100vh}
+.wrap{max-width:880px;margin:0 auto;padding:18px 18px 60px}
+.sitenav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding:12px 0}
+.sitenav a{color:var(--accent);font-size:.92rem;font-weight:600;text-decoration:none;
+border:1.5px solid var(--accent);border-radius:999px;padding:8px 20px}
+.sitenav a:hover{background:var(--accent-soft)}
+.sitenav a.active{background:var(--accent);color:#211a14}
+.breadcrumb{margin:0 0 14px;font-size:.84rem}
+.breadcrumb a{color:var(--accent);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb .sep{color:var(--muted);margin:0 7px}
+.breadcrumb .cur{font-weight:600}
+.subnav{display:flex;gap:10px;justify-content:center;margin:0 0 22px;flex-wrap:wrap}
+.subnav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;
+border:1.5px solid var(--line);border-radius:999px;padding:8px 22px;background:rgba(255,255,255,.03)}
+.subnav a.active{background:var(--accent);color:#211a14;border-color:var(--accent)}
+h1{font-size:2rem;line-height:1.25;margin:6px 0 8px;text-align:center}
+.sub{color:var(--muted);text-align:center;margin:0 auto 18px;max-width:640px;line-height:1.55}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+padding:20px 22px;margin:14px 0;box-shadow:0 12px 34px rgba(4,5,18,.24)}
+.btn{display:inline-flex;align-items:center;gap:7px;color:var(--book);font-size:.92rem;
+font-weight:600;text-decoration:none;background:var(--book-bg);
+border:1.5px solid var(--book);border-radius:10px;padding:8px 14px;cursor:pointer;
+font-family:inherit}
+.btn:hover{text-decoration:underline}
+.btn.gold{color:var(--accent-deep);background:var(--accent-soft);border-color:var(--accent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;
+border-radius:999px;padding:2px 9px;border:1px solid currentColor;vertical-align:middle}
+.badge.en{color:var(--badge-en)} .badge.te{color:var(--badge-te)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 18px}
+.chip{font-family:inherit;font-size:.9rem;font-weight:600;color:var(--ink);cursor:pointer;
+background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:999px;padding:7px 16px}
+.chip[aria-selected="true"]{background:var(--accent);color:#211a14;border-color:var(--accent)}
+footer.site{margin-top:36px;text-align:center;color:var(--muted);font-size:.88rem}
+footer.site a{color:var(--accent)}
+</style></head>
+<body><main class="wrap">
+<nav class="sitenav" aria-label="Site navigation">
+<a href="/">Home</a><a href="/digests/">Digests</a>
+<a href="/books/" class="active">Books</a><a href="/music/">Music</a>
+<a href="/photos/">Photos</a><a href="/devotees/">Devotees</a></nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">›</span><a href="/books/">Books</a><span class="sep">›</span><span class="cur" aria-current="page">Read Books</span></nav>
+<nav class="subnav" aria-label="SaiBooks sections"><a href="/books/">🔍 Search Books</a><a href="/books/read/" class="active" aria-current="page">📖 Read Books</a></nav>
+<h1>📖 Read Books</h1>
+<p class="sub">Books you can read on this site or download as PDF — in English and Telugu.
+Search within any book from <a href="/books/" style="color:var(--accent)">Search Books</a>.</p>
+<div class="chips" role="tablist" aria-label="Filter books" id="filters">
+<button class="chip" data-f="all" aria-selected="true">All</button>
+<button class="chip" data-f="en" aria-selected="false">English</button>
+<button class="chip" data-f="te" aria-selected="false">Telugu</button>
+<button class="chip" data-f="reader" aria-selected="false">Read on site</button>
+<button class="chip" data-f="pdf" aria-selected="false">PDF</button>
+</div>
+<p class="sub" id="count" aria-live="polite"></p>
+<section id="grid" aria-label="Readable books"></section>
+<script src="/assets/readable-books.js"></script>
+<script>
+(function(){
+"use strict";
+var books=(window.READABLE_BOOKS||[]).filter(function(b){return b.catalog!==false;});
+var params=new URLSearchParams(location.search);
+var collection=params.get("collection")||"";
+function hasKind(b,k){return b.versions.some(function(v){return v.kind===k;});}
+function hasLang(b,l){return b.versions.some(function(v){return v.lang===l||v.lang==="te-en";});}
+books.sort(function(a,b){
+  var ra=hasKind(a,"reader")?0:1, rb=hasKind(b,"reader")?0:1;
+  return ra-rb || a.title.localeCompare(b.title);
+});
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;")
+  .replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function badge(lang){
+  if(lang==="te")return '<span class="badge te">తెలుగు</span>';
+  if(lang==="te-en")return '<span class="badge te">తెలుగు</span> <span class="badge en">English</span>';
+  return '<span class="badge en">English</span>';
+}
+function versionBtn(v){
+  var icon=v.kind==="reader"?"📖 ":(v.download?"⬇ ":"📄 ");
+  var dl=v.download?' download':"";
+  var ext=v.url.indexOf("http")===0?' target="_blank" rel="noopener"':"";
+  return '<a class="btn" href="'+esc(v.url)+'"'+ext+dl+'>'+icon+esc(v.label)+'</a>';
+}
+function render(filter){
+  var list=books.filter(function(b){
+    if(collection && b.kind!==collection) return false;
+    if(filter==="en") return hasLang(b,"en");
+    if(filter==="te") return hasLang(b,"te");
+    if(filter==="reader") return hasKind(b,"reader");
+    if(filter==="pdf") return hasKind(b,"pdf");
+    return true;
+  });
+  document.getElementById("count").textContent=list.length+" book"+(list.length===1?"":"s")+
+    (collection?" in this collection":"")+" to read or download";
+  document.getElementById("grid").innerHTML=list.map(function(b){
+    var cover=b.cover?'<img src="'+esc(b.cover)+'" alt="" loading="lazy" style="width:52px;height:auto;border-radius:4px;float:left;margin:0 14px 8px 0">':"";
+    return '<article class="card">'+cover+'<h3 style="margin:0 0 6px;font-size:1.08rem;line-height:1.35">'
+      +esc(b.title)+' '+badge(b.lang)+'</h3>'
+      +'<div class="actions" style="clear:both">'
+      +b.versions.map(versionBtn).join("")
+      +'<a class="btn gold" href="/books/#/book='+encodeURIComponent(b.id)+'">🔍 Search within</a>'
+      +'</div></article>';
+  }).join("") || '<p class="sub">No books match this filter yet.</p>';
+}
+var chips=document.querySelectorAll("#filters .chip");
+chips.forEach(function(c){c.addEventListener("click",function(){
+  chips.forEach(function(x){x.setAttribute("aria-selected","false");});
+  c.setAttribute("aria-selected","true"); render(c.getAttribute("data-f"));
+});});
+render("all");
+})();
+</script>
+<footer class="site"><a href="/books/">SaiBooks</a> · <a href="/books/read/">Read Books</a> ·
+<a href="/whats-new/">What's New</a></footer>
+</main></body></html>
