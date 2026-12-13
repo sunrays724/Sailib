@@ -8,7 +8,7 @@ what Guruji said, fellow devotees' accounts, Khaparde and Baba
 
 Sources (goal workspace): intro-about.json, guruji.json, mentions.json,
 khaparde-rich-context.md. Existing devotee-page fragments (meta table,
-Satcharitra story, Rigopoulos quote) are preserved in
+Satcharitra story) are preserved in
 tools/khaparde_hub_fragments.json. Images in
 devotees/dadasaheb-khaparde/assets/ (HIGH-confidence plates only).
 """
@@ -284,8 +284,6 @@ table.timeline th{width:190px}
     guruji_sec = f"""
 <section class="hub" id="sec-guruji">{h2(*sec['guruji'])}
 {guruji_items}
-<h3><span data-lang="en">Dr Antonio Rigopoulos, in conversation with Guruji</span><span data-lang="te" hidden>డా. ఆంటోనియో రిగోపౌలోస్, గురుజీతో సంభాషణలో</span></h3>
-{frag['rigopoulos']}
 {share('guruji')}</section>"""
 
     mention_items = "".join(
@@ -336,7 +334,7 @@ table.timeline th{width:190px}
 {context_sec}
 {diary_sec}
 <h2><span data-lang="en">Sources</span><span data-lang="te" hidden>మూలాలు</span></h2>
-<ul><li>Satcharitra Ch. 4, 6, 7, 27, 42</li><li>Saipatham Magazine, Jan–Aug 2001 (Khaparde Diary serial, introduction by Sri Babuji)</li><li>Blessed Ones, saibaba.com</li><li>Guruji Rigopoulos conversation (MMkJeNKPFFQ) 01:10:24</li><li><i>Correspondence and Diary of G. S. Khaparde 1897–1934</i>, Vol. VII, Government of Maharashtra (plates, courtesy Kesari-Maratha Trust)</li></ul>
+<ul><li>Satcharitra Ch. 4, 6, 7, 27, 42</li><li>Saipatham Magazine, Jan–Aug 2001 (Khaparde Diary serial, introduction by Sri Babuji)</li><li>Blessed Ones, saibaba.com</li><li><i>Correspondence and Diary of G. S. Khaparde 1897–1934</i>, Vol. VII, Government of Maharashtra (plates, courtesy Kesari-Maratha Trust)</li></ul>
 <p class="src">Photos: SaiLib devotee photo collection; plates as credited.</p>
 <nav class="pager"><a href="/devotees/bapusaheb-jog/">← Bapusaheb Jog</a><a href="/devotees/gopal-rao-buti/">Gopal Rao Buti (Bapusaheb Buti) →</a></nav></main>
 <footer><a href="/">Home</a> · <a href="/digests/">Digests</a> · <a href="/books/">Books</a> · <a href="/music/">Music</a> · <a href="/photos/">Photos</a> · <a href="/devotees/">Devotees</a> · <a href="/whats-new/">What&rsquo;s New</a><br>Devotee stories are quoted verbatim from the sources cited on each page.</footer>
