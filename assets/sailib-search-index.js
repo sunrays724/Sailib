@@ -23267,7 +23267,7 @@ window.SAILIB_SEARCH_INDEX = {
   },
   {
    "id": "MMkJeNKPFFQ",
-   "title": "Conversation with Dr Antonio Rigopoulos — Oct 31, 2026",
+   "title": "Live Seminar by Dr Antonio Rigopoulos — Oct 31, 2026",
    "lang": "english",
    "channel": "Sri Saibaba Mandir - MN",
    "date": "2026-10-31",
