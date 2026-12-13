@@ -1166,7 +1166,7 @@ function prepareBookIndex(){
     var ref = row.ref || "", text = row.t || "";
     /* Normalise once after load so toggling Books stays responsive even
        across the complete passage snapshot. */
-    var titleWords = wordSplit((book.title || "") + " " + ref);
+    var titleWords = wordSplit((book.title || "") + " " + (book.aliases || "") + " " + ref);
     var textWords = wordSplit(text);
     var seen = {};
     titleWords.concat(textWords).forEach(function(word){

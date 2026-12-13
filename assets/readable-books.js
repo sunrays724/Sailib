@@ -2919,7 +2919,7 @@ window.READABLE_BOOKS = [
  },
  {
   "id": "khaparde-diary-te",
-  "title": "ఖాపర్డే డైరీ (Khaparde Diary — Telugu)",
+  "title": "ఖపర్డే డైరీ (Khaparde Diary — Telugu)",
   "lang": "te",
   "kind": "book",
   "versions": [
