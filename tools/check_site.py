@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""Site-wide regression check for pathofsai.com. Run before EVERY push.
+
+Why this exists (2026-12-13): the Saipatham 1988/89 push spliced the new
+book index into the OLD embedded copy inside books/index.html (11 MB ->
+22 MB, invalid JS). SaiBooks search and the book shelf were dead on the
+served page, while home search (shared asset) stayed fine and the
+"served verification" only checked the asset file. Nobody ran a syntax
+check on the page itself. This script is that check, for every page.
+
+Checks (working tree):
+  1. Every inline <script> in every .html parses (node --check).
+  2. Every assets/**/*.js parses (node --check).
+  3. Every local <script src>/<link href> target exists on disk
+     (a missing asset aborts home search entirely -- 2026-10-31 lesson).
+  4. No embedded copy of the book index (var BOOK_INDEX = {...}) --
+     books/index.html must load assets/sailib-book-index.js like home.
+  5. sailib-book-index.js / sailib-digest-items.js ?v= params agree
+     across index.html, home/index.html, home_split/index.html,
+     books/index.html (stale ?v = stale search -- 2026-10-15 lesson).
+  6. No bare YouTube watch links (watch?v= without &t=) in data JS
+     (exact-timestamp rule -- 2026-10-15 lesson).
+  7. Any tracked file that grew >50% and >1 MB vs HEAD is flagged
+     (the splice doubled books/index.html; growth like that is a bug
+     until proven otherwise). Override with --allow-growth.
+  8. Digest search-index parity (tools/check_digest_index.py).
+
+With --served: also fetch the key live pages, syntax-check their inline
+scripts as served, and assert each page's load-bearing markers exist
+(e.g. /books/ must reference sailib-book-index.js and contain the shelf
+grid). Run this AFTER the Pages deploy lands and the cache is purged,
+before telling Sai anything is live. A page that renders in the repo
+but not as served is not done.
+
+Exit 0 = clean, 1 = failures (printed). Warnings do not fail.
+Requires node.
+"""
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.request
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FAILURES = []
+WARNINGS = []
+
+
+def fail(msg):
+    FAILURES.append(msg)
+    print("FAIL:", msg)
+
+
+def warn(msg):
+    WARNINGS.append(msg)
+    print("warn:", msg)
+
+
+def node_check(source, label):
+    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
+        f.write(source)
+        path = f.name
+    try:
+        r = subprocess.run(["node", "--check", path],
+                           capture_output=True, text=True)
+        if r.returncode != 0:
+            first = (r.stderr.strip().splitlines() or ["syntax error"])[-1]
+            fail(f"{label}: JS syntax error ({first[:160]})")
+            return False
+        return True
+    finally:
+        os.unlink(path)
+
+
+SCRIPT_RE = re.compile(r"<script(?:\s[^>]*)?>(.*?)</script>", re.S)
+SRC_RE = re.compile(r'<(?:script|link)[^>]+(?:src|href)="([^"]+)"')
+
+
+def html_files():
+    out = []
+    for root, dirs, files in os.walk(BASE):
+        dirs[:] = [d for d in dirs if d not in (".git", "__pycache__")]
+        for fn in files:
+            if fn.endswith(".html"):
+                out.append(os.path.join(root, fn))
+    return sorted(out)
+
+
+def check_html(path, html=None):
+    rel = os.path.relpath(path, BASE)
+    if html is None:
+        html = open(path, encoding="utf-8", errors="replace").read()
+    for i, script in enumerate(SCRIPT_RE.findall(html)):
+        if script.strip():
+            node_check(script, f"{rel} inline script #{i}")
+    if re.search(r"var BOOK_INDEX\s*=\s*\{", html):
+        fail(f"{rel}: embedded BOOK_INDEX copy -- load "
+             "assets/sailib-book-index.js instead (2026-12-13 splice)")
+    for ref in SRC_RE.findall(html):
+        if ref.startswith(("http://", "https://", "//", "data:", "#")):
+            continue
+        target = ref.split("?")[0].split("#")[0]
+        if not target:
+            continue
+        if target.startswith("/"):
+            full = os.path.join(BASE, target.lstrip("/"))
+        else:
+            full = os.path.normpath(os.path.join(os.path.dirname(path), target))
+        if not os.path.exists(full):
+            fail(f"{rel}: local reference missing on disk: {ref}")
+
+
+def check_assets():
+    for root, dirs, files in os.walk(os.path.join(BASE, "assets")):
+        dirs[:] = [d for d in dirs if d != "__pycache__"]
+        for fn in sorted(files):
+            if fn.endswith(".js"):
+                p = os.path.join(root, fn)
+                src = open(p, encoding="utf-8", errors="replace").read()
+                node_check(src, os.path.relpath(p, BASE))
+                for m in re.finditer(r"youtube\.com/watch\?v=[\w-]+(?![\w-]*&t=)", src):
+                    # bare if the URL has no &t= before the closing quote
+                    tail = src[m.end():m.end() + 40]
+                    if "&t=" not in tail.split('"')[0].split("'")[0]:
+                        warn(f"{os.path.relpath(p, BASE)}: bare YouTube link "
+                             f"(no &t=): ...{src[max(0,m.start()-20):m.end()+20]}...")
+                        break
+
+
+def check_version_params():
+    pages = ["index.html", "home/index.html", "home_split/index.html",
+             "books/index.html"]
+    for asset in ("sailib-book-index.js", "sailib-digest-items.js",
+                  "book-pages.js", "readable-books.js"):
+        seen = {}
+        for page in pages:
+            p = os.path.join(BASE, page)
+            if not os.path.exists(p):
+                continue
+            for v in re.findall(re.escape(asset) + r"\?v=?([\w]+)",
+                                open(p, encoding="utf-8", errors="replace").read()):
+                seen.setdefault(v, []).append(page)
+        if len(seen) > 1:
+            fail(f"{asset} ?v= mismatch across pages: {seen}")
+
+
+def check_growth():
+    if "--allow-growth" in sys.argv:
+        return
+    r = subprocess.run(["git", "-C", BASE, "diff", "--numstat", "HEAD"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        return
+    for line in r.stdout.splitlines():
+        parts = line.split("\t")
+        if len(parts) < 3:
+            continue
+        rel = parts[-1]
+        full = os.path.join(BASE, rel)
+        if not os.path.isfile(full):
+            continue
+        old = subprocess.run(["git", "-C", BASE, "cat-file", "-s",
+                              f"HEAD:{rel}"], capture_output=True, text=True)
+        if old.returncode != 0:
+            continue
+        old_size, new_size = int(old.stdout), os.path.getsize(full)
+        if new_size > old_size * 1.5 and new_size - old_size > 1_000_000:
+            fail(f"{rel} grew {old_size/1e6:.1f} MB -> {new_size/1e6:.1f} MB "
+                 "vs HEAD -- spliced/duplicated data? "
+                 "(--allow-growth if intentional)")
+
+
+def check_digest_parity():
+    script = os.path.join(BASE, "tools", "check_digest_index.py")
+    if not os.path.exists(script):
+        return
+    r = subprocess.run([sys.executable, script], capture_output=True, text=True)
+    if r.returncode != 0:
+        tail = "\n".join((r.stdout + r.stderr).strip().splitlines()[-5:])
+        fail(f"digest index parity check failed:\n{tail}")
+
+
+SERVED_PAGES = {
+    "/": ["sailib-digest-items.js"],
+    "/books/": ["sailib-book-index.js", 'id="shelfGrid"'],
+    "/books/read/": ["readable-books.js"],
+    "/digests/": [],
+    "/music/": [],
+    "/devotees/": [],
+}
+
+
+def check_served():
+    for path, markers in SERVED_PAGES.items():
+        url = "https://pathofsai.com" + path
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "check_site"})
+            html = urllib.request.urlopen(req, timeout=60).read().decode(
+                "utf-8", errors="replace")
+        except Exception as e:
+            fail(f"served {path}: fetch failed ({e})")
+            continue
+        print(f"served {path}: {len(html)/1024:.0f} KB")
+        for marker in markers:
+            if marker not in html:
+                fail(f"served {path}: missing marker {marker!r}")
+        for i, script in enumerate(SCRIPT_RE.findall(html)):
+            if script.strip():
+                node_check(script, f"served {path} inline script #{i}")
+
+
+def main():
+    pages = html_files()
+    print(f"checking {len(pages)} html pages + assets ...")
+    for p in pages:
+        check_html(p)
+    check_assets()
+    check_version_params()
+    check_growth()
+    check_digest_parity()
+    if "--served" in sys.argv:
+        check_served()
+    print(f"\n{len(FAILURES)} failure(s), {len(WARNINGS)} warning(s)")
+    return 1 if FAILURES else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
