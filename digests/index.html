@@ -44041,7 +44041,7 @@ function readalongNoteHtml(d){
 /* Clip heading: slide title + original-language marking on the same line,
    shown before the first section of each clip (one lengthy clip or several
    short clips per session). */
-function clipKey(s){ return s && s.clipTitle ? s.clipTitle + '|' + (s.clipOriginal || '') : ''; }
+function clipKey(s){ return s && s.clipTitle ? s.clipTitle : ''; }
 function clipLabel(s){ return s.clipTitle + ' (original ' + s.clipOriginal + ')'; }
 function clipHeadHtml(s, n, canonical, video, langSuffix){
   var id = 'clip' + (langSuffix || '') + '-' + n;
