@@ -37527,7 +37527,7 @@ function renderTeluguPane(d, canonical){
   html += '</ol></nav>';
   html += '<div class="deep-head" id="dtranscript-te"><h2>పూర్తి ప్రతిలిపి (ఆంగ్లంలో)</h2><p>' + esc(t.note) + '</p></div>';
   t.sections.forEach(function(section, i){
-    var href = d.video + '&t=' + section.seconds + 's';
+    var href = (section.video || d.video) + '&t=' + section.seconds + 's';
     html += '<article class="point transcript-entry" id="pt-te-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
       '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-te-' + (i + 1)) + '</span></div>' +
       '<div class="body">' + section.html + '</div></article>';
@@ -37581,7 +37581,7 @@ function quizLangPane(d, canonical, lang){
     var prevClip = '', clipN = 0;
     sections.forEach(function(section){
       if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipHeadHtml(section, clipN, canonical, d.video, '-' + lang); prevClip = clipKey(section); }
-      var href = d.video + '&t=' + section.seconds + 's';
+      var href = (section.video || d.video) + '&t=' + section.seconds + 's';
       html += '<article class="point transcript-entry" id="pt-' + lang + '-' + section.n + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
         '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + lang + '-' + section.n) + '</span></div>' +
         '<div class="body">' + section.html + '</div></article>';
@@ -37620,7 +37620,7 @@ function renderHindiPane(d, canonical){
   html += '</ol></nav>';
   html += '<div class="deep-head" id="dtranscript-hi"><h2>हिंदी में सत्संग</h2><p>' + esc(t.note) + '</p></div>';
   t.sections.forEach(function(section, i){
-    var href = d.video + '&t=' + section.seconds + 's';
+    var href = (section.video || d.video) + '&t=' + section.seconds + 's';
     html += '<article class="point transcript-entry" id="pt-hi-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
       '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-hi-' + (i + 1)) + '</span></div>' +
       '<div class="body">' + section.html + '</div></article>';
@@ -37647,7 +37647,7 @@ function renderBengaliPane(d, canonical){
   html += '</ol></nav>';
   html += '<div class="deep-head" id="dtranscript-bn"><h2>বাংলায় সৎসঙ্গ</h2><p>' + esc(t.note) + '</p></div>';
   t.sections.forEach(function(section, i){
-    var href = d.video + '&t=' + section.seconds + 's';
+    var href = (section.video || d.video) + '&t=' + section.seconds + 's';
     html += '<article class="point transcript-entry" id="pt-bn-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
       '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-bn-' + (i + 1)) + '</span></div>' +
       '<div class="body">' + section.html + '</div></article>';
@@ -37670,7 +37670,7 @@ function clipKey(s){ return s && s.clipTitle ? s.clipTitle + '|' + (s.clipOrigin
 function clipLabel(s){ return s.clipTitle + ' (original ' + s.clipOriginal + ')'; }
 function clipHeadHtml(s, n, canonical, video, langSuffix){
   var id = 'clip' + (langSuffix || '') + '-' + n;
-  var href = video + '&t=' + s.seconds + 's';
+  var href = (s.video || video) + '&t=' + s.seconds + 's';
   return '<div class="deep-head clip-head" id="' + id + '"><h2>' + esc(clipLabel(s)) + '</h2>' +
     '<p class="clip-meta">Clip ' + n + ' &middot; <a href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(s.time) + '</a> ' +
     shareLinkHtml(canonical, id) + '</p></div>';
@@ -37746,7 +37746,7 @@ function renderReadalong(d, canonical){
     var prevClip = '', clipN = 0;
     d.sections.forEach(function(section, i){
       if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipHeadHtml(section, clipN, canonical, d.video, ''); prevClip = clipKey(section); }
-      var href = d.video + '&t=' + section.seconds + 's';
+      var href = (section.video || d.video) + '&t=' + section.seconds + 's';
       html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
         '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + (i + 1)) + '</span></div>' +
         '<div class="body">' + section.html + '</div></article>';
@@ -37799,7 +37799,7 @@ function renderReadalong(d, canonical){
   html += '</ol></nav>';
   html += '<div class="deep-head" id="dtranscript"><h2>' + esc(d.transcriptHeading || 'Post Satsang review transcript') + '</h2><p>' + esc(d.transcriptSub || 'Open a timestamp to hear the passage in the original satsang.') + '</p></div>';
   d.sections.forEach(function(section, i){
-    var href = d.video + '&t=' + section.seconds + 's';
+    var href = (section.video || d.video) + '&t=' + section.seconds + 's';
     html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
       '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + (i + 1)) + '</span></div>' +
       '<div class="body">' + section.html + '</div></article>';
