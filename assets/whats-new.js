@@ -2,6 +2,12 @@
 window.SAILIB_WHATS_NEW = [
   {
     date: "2026-12-16",
+    title: "Aradhana 2025 digests complete",
+    desc: "All 15 sessions of Sri Babuji's 15th Aradhana (Festival of Grace 2025) now have digests — each Guruji extract clip titled with its original language, topics under each clip, and an Original tab with the words exactly as spoken.",
+    link: "/digests/#collection-aradhana-2025"
+  },
+  {
+    date: "2026-12-16",
     title: "Aradhana 2025 digests begin",
     desc: "Sri Babuji's 15th Aradhana satsang extracts are being digested day by day, morning and evening, each marked English or Telugu original. First: Day 6 evening's Telugu extract, 'The real Sai tattvam Sai devotees must know' — paraninda, chetta matalu, and sadgati here.",
     link: "/digests/#collection-aradhana-2025"
