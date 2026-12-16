@@ -393,6 +393,7 @@
   .clip-head .clip-meta{color:var(--muted);font-size:.9rem;margin-top:2px}
   .full-callout{border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;margin:14px 0;background:var(--surface)}
   .full-callout p{margin:0}
+  .ai-banner{border-left-color:#c98a1b}
   .related-links{margin:8px 0 18px;padding-left:22px}
   .related-links li{margin:4px 0}
   .readalong-toc li{display:flex; gap:10px; align-items:baseline; padding:5px 0; border-bottom:1px solid var(--line)}
@@ -41669,6 +41670,11 @@ function renderReadalong(d, canonical){
   }
   if (d.summaryBn) {
     html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-bn" target="_self">বাংলায় সারাংশ (Summary in Bengali)</a></div>';
+  }
+  if (d.aiTranslation) {
+    html += '<div class="full-callout ai-banner"><p><strong>Original: ' + esc(d.aiTranslation.original) + '.</strong> ' +
+      esc(d.aiTranslation.translation) + ' translation is <strong>AI-based and unreviewed</strong> — best effort, to be corrected over time. ' +
+      'The Original tab carries the words exactly as spoken.</p></div>';
   }
   if (d.fullSatsang) {
     var fs = d.fullSatsang;
