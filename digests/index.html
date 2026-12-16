@@ -41664,6 +41664,11 @@ function renderReadalong(d, canonical){
       d.eventParts.map(function(x){ return '<a href="#' + esc(x.hash) + '" target="_self">' + esc(x.label) + '</a>'; }).join(' &middot; ') +
       '.</p></div>';
   }
+  if (d.relatedReading && d.relatedReading.length) {
+    html += '<div class="full-callout"><p><strong>Related reading:</strong> ' +
+      d.relatedReading.map(function(x){ return '<a href="' + esc(x.href) + '"' + (/^https?:/.test(x.href) ? ' target="_blank" rel="noopener"' : ' target="_self"') + '>' + esc(x.label) + '</a>' + (x.note ? ' — ' + esc(x.note) : ''); }).join(' &middot; ') +
+      '</p></div>';
+  }
   if (d.topicsNav) {
     var nClips = clipCount(d.sections);
     html += '<nav class="toc" id="dtopics" aria-label="Main topics"><span class="toc-h">' + (nClips ? 'Clips &amp; main topics' : 'Main topics') + '</span>' +
