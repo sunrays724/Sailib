@@ -393,6 +393,8 @@
   .clip-head .clip-meta{color:var(--muted);font-size:.9rem;margin-top:2px}
   .full-callout{border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;margin:14px 0;background:var(--surface)}
   .full-callout p{margin:0}
+  .related-links{margin:8px 0 18px;padding-left:22px}
+  .related-links li{margin:4px 0}
   .readalong-toc li{display:flex; gap:10px; align-items:baseline; padding:5px 0; border-bottom:1px solid var(--line)}
   .readalong-toc li:last-child{border-bottom:0}
   .readalong-toc time{flex:none; min-width:88px; color:var(--accent-ink); font-weight:700; font-variant-numeric:tabular-nums}
@@ -41515,11 +41517,12 @@ function quizLangPane(d, canonical, lang){
     sections.forEach(function(section){
       if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipHeadHtml(section, clipN, canonical, d.video, '-' + lang); prevClip = clipKey(section); }
       var href = (section.video || d.video) + '&t=' + section.seconds + 's';
-      html += '<article class="point transcript-entry" id="pt-' + lang + '-' + section.n + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
+      html += '<article class="point transcript-entry" id="pt-' + lang + '-' + section.n + '"><div class="transcript-head"><h3>' + esc(section.title) + relatedAsterisks(d, section.n, lang) + '</h3><span class="section-links">' +
         '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + lang + '-' + section.n) + '</span></div>' +
         '<div class="body">' + section.html + '</div></article>';
     });
   }
+  html += relatedLinksHtml(d, lang);
   if (summary) {
     html += '<article class="point in-brief" id="dsummary-' + lang + '"><h3>' + L.summaryTitle + '</h3><p>' + esc(summary) + '</p><p><a href="#' + canonical + '/dsummary" target="_self">English summary</a></p></article>';
   }
@@ -41611,6 +41614,22 @@ function clipHeadHtml(s, n, canonical, video, langSuffix){
 function clipTocLi(s, target){
   return '<li class="clip-toc" data-go="' + target + '"><time>' + esc(s.time) + '</time><a data-go="' + target + '" tabindex="0">' + esc(clipLabel(s)) + '</a></li>';
 }
+function relatedAsterisks(d, secN, pane){
+  if (!d.relatedReading) return '';
+  var out = '';
+  d.relatedReading.forEach(function(x, i){
+    if (x.section === secN) out += ' <sup><a data-go="related-' + pane + '-' + (i + 1) + '" tabindex="0" title="Related reading: ' + esc(x.label) + '" aria-label="Related reading: ' + esc(x.label) + '">*</a></sup>';
+  });
+  return out;
+}
+function relatedLinksHtml(d, pane){
+  if (!d.relatedReading || !d.relatedReading.length) return '';
+  var html = '<div class="deep-head" id="drelated-' + pane + '"><h2>Related links</h2></div><ol class="related-links">';
+  d.relatedReading.forEach(function(x, i){
+    html += '<li id="related-' + pane + '-' + (i + 1) + '"><a href="' + esc(x.href) + '"' + (/^https?:/.test(x.href) ? ' target="_blank" rel="noopener"' : ' target="_self"') + '>' + esc(x.label) + '</a>' + (x.note ? ' — ' + esc(x.note) : '') + '</li>';
+  });
+  return html + '</ol>';
+}
 function clipCount(sections){
   var seen = {}, n = 0;
   sections.forEach(function(s){ var k = clipKey(s); if (k && !seen[k]) { seen[k] = 1; n++; } });
@@ -41664,11 +41683,6 @@ function renderReadalong(d, canonical){
       d.eventParts.map(function(x){ return '<a href="#' + esc(x.hash) + '" target="_self">' + esc(x.label) + '</a>'; }).join(' &middot; ') +
       '.</p></div>';
   }
-  if (d.relatedReading && d.relatedReading.length) {
-    html += '<div class="full-callout"><p><strong>Related reading:</strong> ' +
-      d.relatedReading.map(function(x){ return '<a href="' + esc(x.href) + '"' + (/^https?:/.test(x.href) ? ' target="_blank" rel="noopener"' : ' target="_self"') + '>' + esc(x.label) + '</a>' + (x.note ? ' — ' + esc(x.note) : ''); }).join(' &middot; ') +
-      '</p></div>';
-  }
   if (d.topicsNav) {
     var nClips = clipCount(d.sections);
     html += '<nav class="toc" id="dtopics" aria-label="Main topics"><span class="toc-h">' + (nClips ? 'Clips &amp; main topics' : 'Main topics') + '</span>' +
@@ -41698,7 +41712,7 @@ function renderReadalong(d, canonical){
     d.sections.forEach(function(section, i){
       if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipHeadHtml(section, clipN, canonical, d.video, ''); prevClip = clipKey(section); }
       var href = (section.video || d.video) + '&t=' + section.seconds + 's';
-      html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
+      html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + relatedAsterisks(d, i + 1, 'en') + '</h3><span class="section-links">' +
         '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + (i + 1)) + '</span></div>' +
         '<div class="body">' + section.html + '</div></article>';
     });
@@ -41707,6 +41721,7 @@ function renderReadalong(d, canonical){
        old 1:35:00 wording for digests that never set one */
     if (d.endNote) html += '<p class="section-note"><em>' + esc(d.endNote) + '</em></p>';
     else html += '<p class="section-note"><em>End of satsang discourse. The stream continues silently after about 1:35:00.</em></p>';
+    html += relatedLinksHtml(d, 'en');
     html += '<article class="point in-brief" id="dsummary"><h3>Summary</h3><p>' + esc(d.inBrief) + '</p></article>';
     html += '<article class="point in-brief" id="dkeypoints"><h3>Key points</h3>';
     d.keyPointGroups.forEach(function(group){
@@ -41751,7 +41766,7 @@ function renderReadalong(d, canonical){
   html += '<div class="deep-head" id="dtranscript"><h2>' + esc(d.transcriptHeading || 'Post Satsang review transcript') + '</h2><p>' + esc(d.transcriptSub || 'Open a timestamp to hear the passage in the original satsang.') + '</p></div>';
   d.sections.forEach(function(section, i){
     var href = (section.video || d.video) + '&t=' + section.seconds + 's';
-    html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + '</h3><span class="section-links">' +
+    html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + relatedAsterisks(d, i + 1, 'en') + '</h3><span class="section-links">' +
       '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + (i + 1)) + '</span></div>' +
       '<div class="body">' + section.html + '</div></article>';
   });
