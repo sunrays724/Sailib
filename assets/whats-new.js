@@ -2,6 +2,12 @@
 window.SAILIB_WHATS_NEW = [
   {
     date: "2026-12-16",
+    title: "Event digest collections 2020–2026",
+    desc: "New Year, Marriage Anniversary, Gurupoornima, Vijayadasami and Aradhana digests for every year — clips marked with original language, Original/English/Telugu tabs, and full satsang narrations linked both ways.",
+    link: "/digests/"
+  },
+  {
+    date: "2026-12-16",
     title: "Aradhana 2025 digests complete",
     desc: "All 15 sessions of Sri Babuji's 15th Aradhana (Festival of Grace 2025) now have digests — each Guruji extract clip titled with its original language, topics under each clip, and an Original tab with the words exactly as spoken.",
     link: "/digests/#collection-aradhana-2025"
