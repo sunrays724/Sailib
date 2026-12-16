@@ -34426,7 +34426,12 @@ var MAHASAMADHI_NAME = "Baba's Mahasamadhi \u2014 October 15, 1918";
    Aradhana is Sri Babuji channel only (Nov 19): the Nov 13 + Nov 14
    SaiSEEkers sessions carry no flag and stay out of the collection. */
 function isAradhana2025(d){ return !!d && d.aradhanaYear === 2025; }
-function isAradhana(d){ return !!d && !isAradhana2025(d) && (d.aradhana === true || /Aradhana Day/.test(d.name)); }
+function isAradhana(d){ return !!d && !isAradhana2025(d) && !d.eventCollection && !d.aradhanaYear && (d.aradhana === true || /Aradhana Day/.test(d.name)); }
+/* Event collections (Sai, 2026-12-16): New Year / Marriage Anniversary /
+   Gurupoornima / Vijayadasami / Aradhana, one collection per event-year.
+   A digest joins by carrying eventCollection:"new-year-2026" +
+   eventLabel:"New Year 2026" (+ optional eventDesc on any one digest). */
+function eventCollectionOf(d){ return d && d.eventCollection ? d.eventCollection : ""; }
 /* Full Length Satsangs (user section, 2026-11-29): full-length satsangs of
    Sri Babuji, presented as complete question-and-answer sessions. Entries
    carry d.fullLength === true, mirroring the Aradhana flag — keep in sync. */
@@ -34467,6 +34472,22 @@ var COLLECTIONS = [
    desc:"Day-by-day events from Sai Baba\u2019s and Sri Babuji\u2019s lives.",
    kinds:["history"], collapsed:"history"}
 ];
+(function(){
+  var seen = {}, derived = [];
+  (DIGESTS.readalongs || []).forEach(function(d){
+    var slug = eventCollectionOf(d);
+    if (!slug || seen[slug]) return;
+    seen[slug] = 1;
+    derived.push({slug:slug, name:d.eventLabel || slug,
+      desc:d.eventDesc || ((d.eventLabel || slug) + ": Sri Babuji's satsang extracts from the sessions, each clip titled with its original language, English or Telugu."),
+      kinds:["readalong"], newestFirst:true,
+      only:(function(s){ return function(x){ return eventCollectionOf(x) === s; }; })(slug)});
+  });
+  derived.sort(function(a,b){ return a.slug < b.slug ? 1 : -1; });
+  var at = 0;
+  COLLECTIONS.forEach(function(c,i){ if (c.slug === "aradhana-2025") at = i + 1; });
+  COLLECTIONS.splice.apply(COLLECTIONS, [at, 0].concat(derived));
+})();
 function digestsByKind(kind){
   if (kind === "readalong") return DIGESTS.readalongs || [];
   if (kind === "story") return DIGESTS.stories || [];
@@ -35683,7 +35704,15 @@ function prevNextHtml(cur){
   if (i < 0) return "";
   var list = ORDER, idx = i, label = "More digests";
   var curEntry = registry[cur];
-  if (curEntry && curEntry.data && isAradhana(curEntry.data)) {
+  if (curEntry && curEntry.data && eventCollectionOf(curEntry.data)) {
+    var evSlug = eventCollectionOf(curEntry.data);
+    list = ORDER.filter(function(o){ var e = registry[o.s]; return e && e.data && eventCollectionOf(e.data) === evSlug; }).reverse();
+    idx = -1;
+    for (k = 0; k < list.length; k++) if (list[k].s === cur) { idx = k; break; }
+    if (idx < 0) return "";
+    label = "More " + (curEntry.data.eventLabel || "event") + " digests";
+  }
+  else if (curEntry && curEntry.data && isAradhana(curEntry.data)) {
     /* Aradhana digests step through only the Aradhana set, in chronological
        order (Day 1 morning → Day 7 evening), so "Next" from Day 3 reaches
        Day 4 — instead of wandering the whole digest list newest-first. */
@@ -35777,12 +35806,14 @@ function route(e, routeKey){
        tap. Other pages keep the plain Digests breadcrumb and back link. */
     var isAr = isAradhana(r.data);
     var isAr25 = isAradhana2025(r.data);
+    var evSlug = eventCollectionOf(r.data), evLabel = r.data.eventLabel || "";
     var isFl = isFullLength(r.data);
     var crumbParent = document.getElementById("digest-crumb-parent");
-    if (crumbParent) crumbParent.innerHTML = isAr25 ? '<a href="#collection-aradhana-2025" target="_self">Aradhana 2025</a><span class="breadcrumb-separator" aria-hidden="true"> › </span>' : isAr ? '<a href="#collection-aradhana-2026" target="_self">Aradhana 2026</a><span class="breadcrumb-separator" aria-hidden="true"> › </span>' : (isFl ? '<a href="#collection-full-length-satsangs" target="_self">Full Length Satsangs</a><span class="breadcrumb-separator" aria-hidden="true"> › </span>' : "");
+    if (crumbParent) crumbParent.innerHTML = evSlug ? '<a href="#collection-' + evSlug + '" target="_self">' + esc(evLabel) + '</a><span class="breadcrumb-separator" aria-hidden="true"> \u203a </span>' : isAr25 ? '<a href="#collection-aradhana-2025" target="_self">Aradhana 2025</a><span class="breadcrumb-separator" aria-hidden="true"> › </span>' : isAr ? '<a href="#collection-aradhana-2026" target="_self">Aradhana 2026</a><span class="breadcrumb-separator" aria-hidden="true"> › </span>' : (isFl ? '<a href="#collection-full-length-satsangs" target="_self">Full Length Satsangs</a><span class="breadcrumb-separator" aria-hidden="true"> › </span>' : "");
     var backLink = document.getElementById("digest-back");
     if (backLink) {
-      if (isAr25) { backLink.href = "#collection-aradhana-2025"; backLink.innerHTML = "&larr; All Aradhana 2025 digests"; }
+      if (evSlug) { backLink.href = "#collection-" + evSlug; backLink.innerHTML = "&larr; All " + esc(evLabel) + " digests"; }
+      else if (isAr25) { backLink.href = "#collection-aradhana-2025"; backLink.innerHTML = "&larr; All Aradhana 2025 digests"; }
       else if (isAr) { backLink.href = "#collection-aradhana-2026"; backLink.innerHTML = "&larr; All Aradhana digests"; }
       else if (isFl) { backLink.href = "#collection-full-length-satsangs"; backLink.innerHTML = "&larr; All Full Length Satsangs"; }
       else { backLink.href = "#/"; backLink.innerHTML = "&larr; All digests"; }
