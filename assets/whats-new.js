@@ -1,6 +1,12 @@
 /* What's New — running list of major feature updates, newest first */
 window.SAILIB_WHATS_NEW = [
   {
+    date: "2026-12-16",
+    title: "Aradhana 2025 digests begin",
+    desc: "Sri Babuji's 15th Aradhana satsang extracts are being digested day by day, morning and evening, each marked English or Telugu original. First: Day 6 evening's Telugu extract, 'The real Sai tattvam Sai devotees must know' — paraninda, chetta matalu, and sadgati here.",
+    link: "/digests/#collection-aradhana-2025"
+  },
+  {
     date: "2026-12-13",
     title: "Saipatham 1988 & 1989 in SaiBooks",
     desc: "The first two years of Saipatham Magazine are now searchable in English translation, each passage linked to its exact page in the Telugu original.",

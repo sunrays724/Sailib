@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-12-11 06:24 UTC",
-  "video_count": 829,
+  "generated_at": "2026-12-15 05:51 UTC",
+  "video_count": 830,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -79439,6 +79439,501 @@ window.SAILIB_SEARCH_INDEX = {
    "anchors": {},
    "spoken": {},
    "phon": {}
+  },
+  {
+   "id": "XyGfQbZ3MS8",
+   "title": "Sri Sai Baba Satsang  - Dec 13 -2026 Satsang",
+   "lang": "telugu",
+   "channel": "SaiSEEkers",
+   "date": "2026-12-14",
+   "duration": "5:09:13",
+   "summary": "Sunday satsang of 13 December 2026 on the SaiSEEkers channel. Shirdi Samadhi Mandir darshan stills open the stream, followed by the Jai slide and the nitya prarthana in Telugu on slides (00:14–00:24), then darshan stills again. The spoken portion is a Telugu discourse of Sri Babuji presented with on-screen Telugu slides (00:40–01:16): a group asks his blessings for a pada yatra to deepen attachment to Baba, and he answers at length — the real yatra happens in the heart, not with the feet; do not do a \"treadmill walk\"; the unwell should not force themselves or the pada yatra becomes a \"badha yatra\"; he never told anyone to do it and never prescribes techniques — each must invent his own path, as a scientist invents, and his effort is to give them their own house, not a rented house; follow the principle, whose name is Baba, not him; no arrangements, publicity, money, organisation or group-leader feeling; take only the burdens needed; the whole satsang starts the moment they set out; medicines should be taken like gold, not neglected; one cell phone only, no inviting others, and no rule that they must update him — \"Rule number one, you have to update\" is not his rule. Crowd footage and darshan stills follow, then archival footage of Sri Babuji among devotees and seated before Baba's portrait, the English \"Lord Sainath, take care of us, thy children\" slide, aarti footage, and darshan stills to the close (01:46–05:09). This file is built from the on-screen slides only — the long darshan stretches carry no readable text, so nothing is rendered for them.",
+   "topics": [
+    {
+     "ts": "00:00:00",
+     "sec": 0,
+     "text": "Shirdi Samadhi Mandir darshan stills (no on-screen text)"
+    },
+    {
+     "ts": "00:14:00",
+     "sec": 840,
+     "text": "Jai slide; nitya prarthana in Telugu on slides"
+    },
+    {
+     "ts": "00:25:00",
+     "sec": 1500,
+     "text": "Darshan stills (no on-screen text)"
+    },
+    {
+     "ts": "00:39:50",
+     "sec": 2390,
+     "text": "Discourse slides begin: pada yatra — blessings asked"
+    },
+    {
+     "ts": "00:41:20",
+     "sec": 2480,
+     "text": "The real yatra is in the heart, not with the feet"
+    },
+    {
+     "ts": "00:41:50",
+     "sec": 2510,
+     "text": "Do not do a treadmill walk"
+    },
+    {
+     "ts": "00:42:20",
+     "sec": 2540,
+     "text": "For the unwell, pada yatra becomes badha yatra"
+    },
+    {
+     "ts": "00:43:20",
+     "sec": 2600,
+     "text": "\"I have come to listen to what you say\""
+    },
+    {
+     "ts": "00:44:50",
+     "sec": 2690,
+     "text": "He never prescribes techniques; each invents his own path"
+    },
+    {
+     "ts": "00:46:20",
+     "sec": 2780,
+     "text": "Physical needs and comforts pull the mind"
+    },
+    {
+     "ts": "00:47:50",
+     "sec": 2870,
+     "text": "Travel with Baba as the goal, free of worry"
+    },
+    {
+     "ts": "00:48:20",
+     "sec": 2900,
+     "text": "No publicity for pada yatra"
+    },
+    {
+     "ts": "00:49:20",
+     "sec": 2960,
+     "text": "The sadhu whose hair fell on his face — walk the way the wind is favourable"
+    },
+    {
+     "ts": "00:50:50",
+     "sec": 3050,
+     "text": "Thousands of steps make one step"
+    },
+    {
+     "ts": "00:53:20",
+     "sec": 3200,
+     "text": "Sai oosu, Sai dhyaasa — no other path"
+    },
+    {
+     "ts": "00:54:50",
+     "sec": 3290,
+     "text": "The satsang starts the moment they set out"
+    },
+    {
+     "ts": "00:55:50",
+     "sec": 3350,
+     "text": "No money; bhiksha as Baba's prasad only"
+    },
+    {
+     "ts": "00:56:50",
+     "sec": 3410,
+     "text": "Duties without a group-leader feeling"
+    },
+    {
+     "ts": "00:59:50",
+     "sec": 3590,
+     "text": "Do as much as health and work allow — even ten steps"
+    },
+    {
+     "ts": "01:00:20",
+     "sec": 3620,
+     "text": "Do not say Guruji told us to do pada yatra"
+    },
+    {
+     "ts": "01:01:20",
+     "sec": 3680,
+     "text": "Invent your own path, like a scientist — Newton, Einstein"
+    },
+    {
+     "ts": "01:02:20",
+     "sec": 3740,
+     "text": "His effort: give them their own house, not a rented house"
+    },
+    {
+     "ts": "01:03:20",
+     "sec": 3800,
+     "text": "\"Do not follow me\" — follow the principle named Baba"
+    },
+    {
+     "ts": "01:04:50",
+     "sec": 3890,
+     "text": "Baba: \"Our tradition is different\" — think different, no routine"
+    },
+    {
+     "ts": "01:08:20",
+     "sec": 4100,
+     "text": "Baba is reached through Baba; goal and path are Baba"
+    },
+    {
+     "ts": "01:10:20",
+     "sec": 4220,
+     "text": "Starting on the 26th; planning details are theirs"
+    },
+    {
+     "ts": "01:10:50",
+     "sec": 4250,
+     "text": "Medicines: take them like gold, do not neglect"
+    },
+    {
+     "ts": "01:13:20",
+     "sec": 4400,
+     "text": "Put the burden on Baba and set out"
+    },
+    {
+     "ts": "01:14:20",
+     "sec": 4460,
+     "text": "One cell phone; do not give the number to anyone"
+    },
+    {
+     "ts": "01:15:20",
+     "sec": 4520,
+     "text": "Do not invite anyone; do not carry their burden"
+    },
+    {
+     "ts": "01:16:20",
+     "sec": 4580,
+     "text": "No rule to update him"
+    },
+    {
+     "ts": "01:17:00",
+     "sec": 4620,
+     "text": "Crowd footage with Sri Babuji (small Telugu subtitle at 01:18)"
+    },
+    {
+     "ts": "01:19:00",
+     "sec": 4740,
+     "text": "Darshan stills (no on-screen text)"
+    },
+    {
+     "ts": "01:29:00",
+     "sec": 5340,
+     "text": "Archival footage: Sri Babuji among devotees, seated before Baba's portrait (no on-screen text sampled)"
+    },
+    {
+     "ts": "01:44:00",
+     "sec": 6240,
+     "text": "English slide: \"Lord Sainath, take care of us, thy children\""
+    },
+    {
+     "ts": "01:45:00",
+     "sec": 6300,
+     "text": "Aarti footage"
+    },
+    {
+     "ts": "01:46:00",
+     "sec": 6360,
+     "text": "Darshan stills to the close (no on-screen text)"
+    }
+   ],
+   "keywords": [
+    "December 13 2026",
+    "Sunday satsang",
+    "SaiSEEkers",
+    "nitya prarthana",
+    "pada yatra",
+    "padayatra",
+    "treadmill walk",
+    "badha yatra",
+    "invent your own path",
+    "techniques",
+    "own house rented house",
+    "think different",
+    "follow the principle Baba",
+    "no publicity",
+    "no money",
+    "bhiksha",
+    "group leader",
+    "medicines",
+    "cell phone",
+    "do not invite",
+    "update",
+    "Lord Sainath take care of us",
+    "aarti",
+    "Shirdi",
+    "Samadhi Mandir",
+    "Sri Babuji",
+    "Saipatham"
+   ],
+   "anchors": {
+    "shirdi": [
+     0,
+     "[Shirdi Samadhi Mandir darshan stills — no on-screen text]"
+    ],
+    "samadhi": [
+     0,
+     "[Shirdi Samadhi Mandir darshan stills — no on-screen text]"
+    ],
+    "mandir": [
+     0,
+     "[Shirdi Samadhi Mandir darshan stills — no on-screen text]"
+    ],
+    "nitya": [
+     900,
+     "[Nitya prarthana slide] ఇది మామూలు ప్రార్థనల వంటిది కాదు. ఇందులోని భావాన్ని హృదయగతం చేసుకుని శ్రద్ధగా చదివితే దీని ప్రభావమూ అసాధారణంగానే ఉంట"
+    ],
+    "prarthana": [
+     900,
+     "[Nitya prarthana slide] ఇది మామూలు ప్రార్థనల వంటిది కాదు. ఇందులోని భావాన్ని హృదయగతం చేసుకుని శ్రద్ధగా చదివితే దీని ప్రభావమూ అసాధారణంగానే ఉంట"
+    ],
+    "think": [
+     3950,
+     "ఆపిల్ కంప్యూటర్స్ వాళ్ళు ఒక స్లోగన్ వ్రాస్తారు, Think different అని. ఏమి డిఫరెంట్ ఉంది? కంప్యూటర్స్ అవే కంప్యూటర్లే. అవే సెల్‌ఫోన్లే, అవే ఐప"
+    ],
+    "different": [
+     3950,
+     "ఆపిల్ కంప్యూటర్స్ వాళ్ళు ఒక స్లోగన్ వ్రాస్తారు, Think different అని. ఏమి డిఫరెంట్ ఉంది? కంప్యూటర్స్ అవే కంప్యూటర్లే. అవే సెల్‌ఫోన్లే, అవే ఐప"
+    ],
+    "update": [
+     4580,
+     "అప్‌డేట్ చెయ్యాలని రూలేమీ లేదు. Rule number one, you have to update. అటువంటిదేమీ లేదు. అవకాశం ఉంటే చెయ్యండి. లేకపోతే లేదు."
+    ],
+    "sri": [
+     4620,
+     "[Crowd footage with Sri Babuji — no readable on-screen text]"
+    ],
+    "babuji": [
+     4620,
+     "[Crowd footage with Sri Babuji — no readable on-screen text]"
+    ],
+    "baba": [
+     5340,
+     "[Archival footage: Sri Babuji among devotees, then seated before Baba's portrait — no on-screen text sampled]"
+    ],
+    "lord": [
+     6240,
+     "Lord Sainath, take care of us, thy children, by always, keeping thy gracious eye on us: If we know the truth we find that thou pervade the w"
+    ],
+    "sainath": [
+     6240,
+     "Lord Sainath, take care of us, thy children, by always, keeping thy gracious eye on us: If we know the truth we find that thou pervade the w"
+    ],
+    "take": [
+     6240,
+     "Lord Sainath, take care of us, thy children, by always, keeping thy gracious eye on us: If we know the truth we find that thou pervade the w"
+    ],
+    "care": [
+     6240,
+     "Lord Sainath, take care of us, thy children, by always, keeping thy gracious eye on us: If we know the truth we find that thou pervade the w"
+    ],
+    "aarti": [
+     6300,
+     "[Aarti footage]"
+    ]
+   },
+   "spoken": {
+    "పాదయాత్ర": [
+     2450,
+     "సార్! మీతో, బాబాతో అటాచ్‌మెంట్ ఇంకా బాగా ఉండటం కోసంగా పాదయాత్ర చేసుకుందామనుకుంటున్నాము సార"
+    ],
+    "ఇంకేంటయ్యా": [
+     2600,
+     "ఇంకేంటయ్యా? చెప్పండి, చక్కగా ఏదన్నా ఉంటే మాట్లాడండయ్యా! మనమందరము కలసి కూర్చొని మాట్లాడుకుం"
+    ],
+    "చెయ్యండి": [
+     2480,
+     "ఆ విషయాన్ని గుర్తుపెట్టుకొని చెయ్యాలి పాదయాత్ర. ఎందుకోసం పాదయాత్ర చేస్తున్నాము అనే విషయం గ"
+    ],
+    "నడుస్తున్నారు": [
+     4010,
+     "వాళ్ళు అదే రోడ్డు మీద నడుస్తున్నారు. మీరు అదే రోడ్డు మీద నడుస్తున్నారు. But the difference"
+    ],
+    "చెయ్యడానికి": [
+     2510,
+     "ట్రెడ్మిల్ వాక్ అంటే తెలుసుగా? ఇంట్లో వాకింగ్ చెయ్యడానికి వసతి లేక ఎక్సర్సైజ్ లాగా, ఇంట్లో"
+    ],
+    "పబ్లిసిటీ": [
+     2900,
+     "అన్ని అరేంజ్మెంట్లు చేసుకొని దానికి ఒక పెద్ద హంగు, ఆర్భాటం చేసుకొని, పబ్లిసిటీ ఇచ్చి దానిక"
+    ],
+    "ఫాలో": [
+     3770,
+     "అన్నీ చేయలేకపోయినా, మీరు చెప్పింది ఫాలో కావాలనేదే కదా మా ప్రయత్నం. గురువును ఆశ్రయించినప్పు"
+    ],
+    "కాసేపు": [
+     2990,
+     "ఈ జుట్టు ఊరికూరికినే మొహాన పడుతోంది. నాకు అంతకు ముందుండేదే జుట్టు, అట్లా ఉందన్నమాట. ఇట్లా "
+    ],
+    "బరువులు": [
+     3110,
+     "దానికి సరిపడా మాత్రమే బరువులు తీసుకుపోండి. ఇప్పటికే మనకు చాలా ఉన్నాయి ఇక్కడ బరువులు. ఆ బరు"
+    ],
+    "ట్రెడ్మిల్": [
+     2510,
+     "ట్రెడ్మిల్ వాక్ అంటే తెలుసుగా? ఇంట్లో వాకింగ్ చెయ్యడానికి వసతి లేక ఎక్సర్సైజ్ లాగా, ఇంట్లో"
+    ],
+    "చెయ్యకండి": [
+     2540,
+     "కాబట్టి ట్రెడ్మిల్ వాక్ చెయ్యకండి. తరువాత ఆరోగ్యం బాగలేనివాళ్ళు ఏదో రకంగా చెయ్యాలి అని బలవ"
+    ],
+    "కూడానూ": [
+     2480,
+     "ఆ విషయాన్ని గుర్తుపెట్టుకొని చెయ్యాలి పాదయాత్ర. ఎందుకోసం పాదయాత్ర చేస్తున్నాము అనే విషయం గ"
+    ],
+    "చెయ్యొద్దు": [
+     4040,
+     "అటువంటిది ఇది, మా మార్గమే వేరు అని బాబా చెప్పిన దాంట్లో. ఎక్కడికి ఏ గమ్యం లేకుండా వాక్‌కి "
+    ],
+    "ఎందుకూ": [
+     960,
+     "[Nitya prarthana slide] ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమ"
+    ],
+    "వాళ్ళను": [
+     2810,
+     "ముందు రూమ్ చూసుకోవడానికోసంగా అక్కడ నుంచే ఫోన్ చేస్తారు, ఇక్కడుండే వాళ్ళకెవరికో. ఇక్కడుండే "
+    ],
+    "జాయిన్": [
+     3530,
+     "పాదయాత్ర మధ్యలోనో, లాస్ట్‌లోనో జాయిన్ అవ్వచ్చా? ఏదో టైంలో ఒక ఫోర్ డేస్, ఒక ఫైవ్ డేస్ అట్లా"
+    ],
+    "నన్ను": [
+     960,
+     "[Nitya prarthana slide] ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమ"
+    ],
+    "మార్గం": [
+     2660,
+     "బాబాతో, మీతో అటాచ్మెంట్ పెంచుకొనేందానికి ఇదొక మార్గం అని ఇప్పుడే నీ ఎదురుగానే చెప్పాడు కదా"
+    ],
+    "చేసుకోండి": [
+     2570,
+     "వీలైనంతవరకు చక్కగా మీలాగా యువకులు, యూత్గా ఉండేవాళ్ళు, వాళ్ళే చేసుకోండి. నాలాంటి ముసలీముతకన"
+    ],
+    "సాధువు": [
+     2960,
+     "అసలు నిజమైన పాదయాత్ర ఎట్లా చెయ్యాలంటే, 'వార్తాలాపం'లో నిత్యానందస్వామి ప్రకాశానందస్వామికి ఒ"
+    ],
+    "వాక్": [
+     2510,
+     "ట్రెడ్మిల్ వాక్ అంటే తెలుసుగా? ఇంట్లో వాకింగ్ చెయ్యడానికి వసతి లేక ఎక్సర్సైజ్ లాగా, ఇంట్లో"
+    ],
+    "జుట్టు": [
+     2990,
+     "ఈ జుట్టు ఊరికూరికినే మొహాన పడుతోంది. నాకు అంతకు ముందుండేదే జుట్టు, అట్లా ఉందన్నమాట. ఇట్లా "
+    ],
+    "గ్రూప్": [
+     3440,
+     "ఈయన గ్రూప్ లీడర్, ఈయన చెప్పినట్టుగా వినాలి... వినకూడదని కూడా ఏమీ లేదు, అది వేరే విషయం. ఆ భ"
+    ],
+    "వెయ్యమ్మా": [
+     3380,
+     "ఒక ముద్ద ఉంటే వెయ్యమ్మా అని అడగండిగాని, ఒక రూపాయి ఉంటే వెయ్యమ్మా అని అడగకండి. తిన్నామా, చే"
+    ],
+    "మొహాన": [
+     2990,
+     "ఈ జుట్టు ఊరికూరికినే మొహాన పడుతోంది. నాకు అంతకు ముందుండేదే జుట్టు, అట్లా ఉందన్నమాట. ఇట్లా "
+    ],
+    "బాడుగ": [
+     3710,
+     "అలా మీలో నుంచి తేవడానికి ప్రయత్నం చేస్తున్నాను. ఆ ప్రయత్నానికి అది అడ్డు అవుతుంది. అందుకు "
+    ],
+    "నడుస్తున్నాం": [
+     4070,
+     "ఏదో వేరే మార్గాలని కాదు అవేవో. అదే, అది ఇలా చేస్తాం. అప్పుడు మనమందరం కూడానూ బాబా ఫాలోయర్స్"
+    ],
+    "నడిచేది": [
+     4160,
+     "ఇది నెమ్మదిగా ఒక్కో స్టెప్ ఒక్కో స్టెప్ మళ్ళీ దానికి దారితీస్తుంది. అవసరమైతే అది కూడా జరుగ"
+    ],
+    "దీనుణ్ణి": [
+     960,
+     "[Nitya prarthana slide] ఓ సాయినాథా! ఏమి లాభం పొందుదామని సంసారసాగరంలో మునుగుతూ తేలుతూ నాశనమ"
+    ],
+    "చెయ్యమని": [
+     2660,
+     "బాబాతో, మీతో అటాచ్మెంట్ పెంచుకొనేందానికి ఇదొక మార్గం అని ఇప్పుడే నీ ఎదురుగానే చెప్పాడు కదా"
+    ],
+    "చంద్రుడిని": [
+     3860,
+     "చంద్రుడు అట్లా మూవ్ అవుతుంటాడు. మనమేదో చంద్రుడిని ఫాలో అవుతున్నట్లు అనిపిస్తుంటుంది. మనమేమ"
+    ],
+    "గురువుగారింటికి": [
+     2840,
+     "రాగానే ఫ్యాన్ ఉందా? బెడ్ ఉందా? దోమలున్నాయా? మస్కిటో మెష్ ఉందా? ఇదసలు గురువుగారింటికి దూరమా"
+    ],
+    "కంప్యూటర్స్": [
+     3950,
+     "ఆపిల్ కంప్యూటర్స్ వాళ్ళు ఒక స్లోగన్ వ్రాస్తారు, Think different అని. ఏమి డిఫరెంట్ ఉంది? కం"
+    ],
+    "ఇన్వెంట్": [
+     2690,
+     "ఏదైనా సరే, సాయి ఊసు, సాయి ధ్యాసలో ఉంటూ, బాబాకు ఇంకా మనం దగ్గరవుతున్నాము అనేటువంటి భావాన్ని"
+    ],
+    "అటువంటిదేమీ": [
+     4280,
+     "అంత బ్యాడ్‌గా ఎందుకు చూస్తారు మందుని మీరు? అదేదో బ్యాస్ట్‌లాగా. బంగారంగా తీసుకోండి. తీసుకో"
+    ],
+    "రోడ్డు": [
+     2870,
+     "వీటి సంగతేమీ ఆలోచించకుండా అట్లా రోడ్డు మీద పడి నిశ్చింతగా... బాబా ఏమన్నారు? 'నిశ్చింతగా ఉం"
+    ],
+    "గురువుగారూ": [
+     2900,
+     "అన్ని అరేంజ్మెంట్లు చేసుకొని దానికి ఒక పెద్ద హంగు, ఆర్భాటం చేసుకొని, పబ్లిసిటీ ఇచ్చి దానిక"
+    ],
+    "వేరు": [
+     3890,
+     "బాబా ఏమన్నారు? ‘మా సాంప్రదాయమే వేరు’ అన్నారు. ఎట్లా వేరో చెప్పలేదాయన. ఆ వేరు అనడంలో ఉద్దేశ"
+    ],
+    "మార్గాలు": [
+     2690,
+     "ఏదైనా సరే, సాయి ఊసు, సాయి ధ్యాసలో ఉంటూ, బాబాకు ఇంకా మనం దగ్గరవుతున్నాము అనేటువంటి భావాన్ని"
+    ],
+    "ప్లానింగ్": [
+     4220,
+     "గురువుగారూ! 26th నుంచి బయలుదేరాలని అనుకున్నాము సార్. ప్లానింగ్ ఉంటే ఆ ప్లానింగ్ చేసుకోండి."
+    ]
+   },
+   "phon": {
+    "పాదయాత్ర": "PTTR",
+    "ఇంకేంటయ్యా": "AMKMT",
+    "చెయ్యండి": "SMT",
+    "నడుస్తున్నారు": "NTSTNNR",
+    "చెయ్యడానికి": "STNK",
+    "పబ్లిసిటీ": "PPLST",
+    "ఫాలో": "FL",
+    "కాసేపు": "KSP",
+    "బరువులు": "PRFL",
+    "ట్రెడ్మిల్": "TRTML",
+    "చెయ్యకండి": "SKMT",
+    "కూడానూ": "KTN",
+    "చెయ్యొద్దు": "STT",
+    "ఎందుకూ": "AMTK",
+    "వాళ్ళను": "FLLN",
+    "జాయిన్": "JN",
+    "నన్ను": "NNN",
+    "మార్గం": "MRKM",
+    "చేసుకోండి": "SSKMT",
+    "సాధువు": "STF",
+    "వాక్": "FK",
+    "జుట్టు": "JTT",
+    "గ్రూప్": "KRP",
+    "వెయ్యమ్మా": "FMM",
+    "మొహాన": "MHN",
+    "బాడుగ": "PTK",
+    "నడుస్తున్నాం": "NTSTNNM",
+    "నడిచేది": "NTST",
+    "దీనుణ్ణి": "TNNN",
+    "చెయ్యమని": "SMN",
+    "చంద్రుడిని": "KMTRTN",
+    "గురువుగారింటికి": "KRFKRMTK",
+    "కంప్యూటర్స్": "KMPTRS",
+    "ఇన్వెంట్": "ANFMT",
+    "అటువంటిదేమీ": "ATFMTTM",
+    "రోడ్డు": "RTT",
+    "గురువుగారూ": "KRFKR",
+    "వేరు": "FR",
+    "మార్గాలు": "MRKL",
+    "ప్లానింగ్": "PLNMJ"
+   }
   }
  ]
 };
