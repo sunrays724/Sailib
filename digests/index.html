@@ -120960,7 +120960,14 @@ function renderReadalong(d, canonical){
     ['orig','en','te'].forEach(function(k){
       if (!d.fullTranscript[k]) return;
       html += '<details class="full-transcript"><summary>' + ftLabels[k] + '</summary>' +
-        d.fullTranscript[k].split(/\n\s*\n/).map(function(par){ return '<p>' + esc(par.trim()) + '</p>'; }).join('') + '</details>';
+        d.fullTranscript[k].split(/\n\s*\n/).flatMap(function(par){
+          par = par.trim(); if (!par) return [];
+          if (par.length <= 700) return [par];
+          var sents = par.match(/[^.!?।]+[.!?।]+["”']?\s*/g) || [par]; var out = [], cur = '';
+          sents.forEach(function(s){ if ((cur + s).length > 600 && cur) { out.push(cur.trim()); cur = s; } else cur += s; });
+          if (cur.trim()) out.push(cur.trim());
+          return out;
+        }).map(function(par){ return '<p>' + esc(par) + '</p>'; }).join('') + '</details>';
     });
   }
   if (d.summaryTe) {
