@@ -394,6 +394,8 @@
   .full-callout{border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;margin:14px 0;background:var(--surface)}
   .full-callout p{margin:0}
   .ai-banner{border-left-color:#c98a1b}
+  .full-transcript{margin:10px 0;border:1px solid var(--border,#ddd);border-radius:10px;padding:10px 14px}
+  .full-transcript summary{font-weight:700;cursor:pointer}
   .related-links{margin:8px 0 18px;padding-left:22px}
   .related-links li{margin:4px 0}
   .readalong-toc li{display:flex; gap:10px; align-items:baseline; padding:5px 0; border-bottom:1px solid var(--line)}
@@ -120953,6 +120955,14 @@ function renderReadalong(d, canonical){
     '<div><span class="meta-label">Date</span><strong>' + esc(d.date) + '</strong></div>' +
     '</div>';
   html += '<div class="readalong-top-links">' + (d.originalSections ? '<a href="#" onclick="downloadTranscript(\'' + canonical + '\', \'orig\');return false;">Download original transcript (.txt)</a> <span aria-hidden="true">·</span> ' : '') + '<a href="#" onclick="downloadTranscript(\'' + canonical + '\', \'en\');return false;">Download full English transcript (.txt)</a>' + ((d.teluguSections || (d.telugu && d.telugu.sections)) ? ' <span aria-hidden="true">·</span> <a href="#" onclick="downloadTranscript(\'' + canonical + '\', \'te\');return false;">Download full Telugu transcript (.txt)</a>' : '') + '</div>';
+  if (d.fullTranscript) {
+    var ftLabels = {orig: 'Full transcript — Original', en: 'Full transcript — English', te: 'Full transcript — Telugu'};
+    ['orig','en','te'].forEach(function(k){
+      if (!d.fullTranscript[k]) return;
+      html += '<details class="full-transcript"><summary>' + ftLabels[k] + '</summary>' +
+        d.fullTranscript[k].split(/\n\s*\n/).map(function(par){ return '<p>' + esc(par.trim()) + '</p>'; }).join('') + '</details>';
+    });
+  }
   if (d.summaryTe) {
     html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-te" target="_self">తెలుగులో సారాంశం (Summary in Telugu)</a></div>';
   }
