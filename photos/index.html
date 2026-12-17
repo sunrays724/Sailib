@@ -11,6 +11,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Sri Babuji Photos</title>
+<meta name="description" content="Search photos from Sri Babuji's Flickr photostream, devotee portraits, timeline entries, and Rose Petals photos.">
+<link rel="canonical" href="https://pathofsai.com/photos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SaiLib">
+<meta property="og:title" content="Sri Babuji Photos">
+<meta property="og:description" content="Search photos from Sri Babuji's Flickr photostream, devotee portraits, timeline entries, and Rose Petals photos.">
+<meta property="og:url" content="https://pathofsai.com/photos/">
+<meta property="og:image" content="https://pathofsai.com/photos/assets/oval-portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sri Babuji Photos">
+<meta name="twitter:description" content="Search photos from Sri Babuji's Flickr photostream, devotee portraits, timeline entries, and Rose Petals photos.">
+<meta name="twitter:image" content="https://pathofsai.com/photos/assets/oval-portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
@@ -45,7 +57,7 @@ a{color:inherit}
 .shell{width:min(1180px,100%);margin:0 auto;padding:28px 24px 54px}
 .sitenav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding:12px 0}
 .sitenav a{
-  color:var(--accent);font-size:.92rem;font-weight:600;text-decoration:none;
+  color:var(--accent-deep);font-size:.92rem;font-weight:600;text-decoration:none;
   display:inline-flex;align-items:center;
   border:1.5px solid var(--accent);background:transparent;
   border-radius:999px;padding:8px 20px;
@@ -711,7 +723,7 @@ mark{padding:.02em .12em;border-radius:3px;background:var(--mark);color:inherit}
     /* Land on home with EVERY collection checked: a scoped src= silently
        drops Books/Music/Photos from home results (e.g. Rigopoulos). */
     var links=CROSS_TYPES.map(function(t){
-      return '<a href="/?q='+encodeURIComponent(q)+'&src=videos,digests,books,photos,music">'+t[1]+'</a>';
+      return '<a href="/?q='+encodeURIComponent(q)+'&src=videos,digests,books,photos,music,devotees">'+t[1]+'</a>';
     }).join(' · ');
     el.innerHTML='Search &ldquo;'+escapeHTML(q)+'&rdquo; across SaiLib: '+links;
     el.hidden=false;

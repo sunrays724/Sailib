@@ -11,6 +11,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>SaiBooks</title>
+<meta name="description" content="Search Guruji's books — Rose Petals, Satcharitra, and more. Every result shows the exact passage.">
+<link rel="canonical" href="https://pathofsai.com/books/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SaiLib">
+<meta property="og:title" content="SaiBooks">
+<meta property="og:description" content="Search Guruji's books — Rose Petals, Satcharitra, and more. Every result shows the exact passage.">
+<meta property="og:url" content="https://pathofsai.com/books/">
+<meta property="og:image" content="https://pathofsai.com/books/assets/mast-oval.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SaiBooks">
+<meta name="twitter:description" content="Search Guruji's books — Rose Petals, Satcharitra, and more. Every result shows the exact passage.">
+<meta name="twitter:image" content="https://pathofsai.com/books/assets/mast-oval.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
@@ -1656,7 +1668,7 @@ function crossLinksHTML(raw){
   /* Land on home with EVERY collection checked: a scoped src= silently
      drops Books/Music/Photos from home results (e.g. Rigopoulos). */
   var links = types.map(function(t){
-    return '<a href="/?q=' + encodeURIComponent(q) + "&src=videos,digests,books,photos,music" + '">' + t[1] + "</a>";
+    return '<a href="/?q=' + encodeURIComponent(q) + "&src=videos,digests,books,photos,music,devotees" + '">' + t[1] + "</a>";
   }).join(" · ");
   return '<p class="cross-links">Search \u201c' + esc(q) + "\u201d across SaiLib: " + links + "</p>";
 }

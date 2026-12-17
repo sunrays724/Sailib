@@ -9,6 +9,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
     <title>Satsang Quiz</title>
+<meta name="description" content="An interactive evening across Sri Babuji's satsangs: his analogies, the saints he speaks of, Sai Baba's leelas, and the Satcharitra as he teaches it.">
+<link rel="canonical" href="https://pathofsai.com/quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SaiLib">
+<meta property="og:title" content="Satsang Quiz">
+<meta property="og:description" content="An interactive evening across Sri Babuji's satsangs: his analogies, the saints he speaks of, Sai Baba's leelas, and the Satcharitra as he teaches it.">
+<meta property="og:url" content="https://pathofsai.com/quiz/">
+<meta property="og:image" content="https://pathofsai.com/assets/guruji-baba-oval.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Satsang Quiz">
+<meta name="twitter:description" content="An interactive evening across Sri Babuji's satsangs: his analogies, the saints he speaks of, Sai Baba's leelas, and the Satcharitra as he teaches it.">
+<meta name="twitter:image" content="https://pathofsai.com/assets/guruji-baba-oval.jpg">
     <style>
       :root{
         --bg:#FFF8EE;
@@ -68,6 +80,15 @@
         -webkit-text-size-adjust:100%;
       }
       .te{ font-family:"Noto Sans Telugu", ui-sans-system, system-ui, sans-serif; }
+
+      .sitenav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0;padding:14px 12px 4px}
+      .sitenav a{color:var(--saffron-deep);font-size:.92rem;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;border:1.5px solid var(--saffron-deep);border-radius:999px;padding:8px 20px}
+      .sitenav a:hover{background:var(--saffron-tint)}
+      .sitenav a:focus-visible{outline:2px solid var(--saffron-deep);outline-offset:2px;border-radius:999px}
+      .breadcrumb{text-align:center;font-size:.85rem;color:var(--ink-soft);padding:6px 12px 10px}
+      .breadcrumb a{color:var(--saffron-deep);text-decoration:none}
+      .breadcrumb a:hover{text-decoration:underline}
+      @media print{ .sitenav,.breadcrumb{ display:none; } }
 
       /* ---------- tab bar ---------- */
       .tabbar{
@@ -153,7 +174,7 @@
       .cardnum{
         position:absolute; top:14px; right:16px;
         font-family:Georgia, serif; font-weight:700;
-        color:var(--saffron); font-size:22px; opacity:.85;
+        color:var(--saffron-deep); font-size:22px; opacity:.85;
       }
       .q{ font-size:23px; font-weight:600; line-height:1.4; margin:0 34px 12px 0; }
       .q.small{ font-size:21px; }
@@ -257,7 +278,7 @@
       .team .btns button.neg{ background:var(--card); color:var(--maroon); }
       @media (prefers-color-scheme: dark){
         .team .btns button{ background:var(--saffron); border-color:var(--saffron); color:#2A1408; }
-        .team .btns button.neg{ background:var(--card); color:var(--saffron); }
+        .team .btns button.neg{ background:var(--card); color:var(--saffron-deep); }
       }
 
       /* ---------- plain content blocks ---------- */
@@ -448,6 +469,15 @@
     </style>
   </head>
   <body>
+    <nav class="sitenav" aria-label="Site navigation">
+      <a href="/">Home</a>
+      <a href="/digests/">Digests</a>
+      <a href="/books/">Books</a>
+      <a href="/music/">Music</a>
+      <a href="/photos/">Photos</a>
+      <a href="/devotees/">Devotees</a>
+    </nav>
+    <nav class="breadcrumb noprint" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> › </span><span aria-current="page">Satsang Quiz</span></nav>
     <nav class="tabbar noprint" role="tablist" aria-label="Quiz rounds">
       <button class="tab-btn active" data-tab="tab-start"><span class="n">1</span>Start Here</button>
       <button class="tab-btn" data-tab="tab-icebreakers"><span class="n">2</span>Icebreakers</button>

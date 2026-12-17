@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /home_split/
+
+Sitemap: https://pathofsai.com/sitemap.xml

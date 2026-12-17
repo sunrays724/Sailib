@@ -8,6 +8,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>Sri Babuji Digests</title>
+<meta name="description" content="Curated from Sri Babuji's satsang videos — various saints and themes. Every point links to the exact moment on video.">
+<link rel="canonical" href="https://pathofsai.com/digests/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SaiLib">
+<meta property="og:title" content="Sri Babuji Digests">
+<meta property="og:description" content="Curated from Sri Babuji's satsang videos — various saints and themes. Every point links to the exact moment on video.">
+<meta property="og:url" content="https://pathofsai.com/digests/">
+<meta property="og:image" content="https://pathofsai.com/digests/assets/oval-portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sri Babuji Digests">
+<meta name="twitter:description" content="Curated from Sri Babuji's satsang videos — various saints and themes. Every point links to the exact moment on video.">
+<meta name="twitter:image" content="https://pathofsai.com/digests/assets/oval-portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -91,7 +103,7 @@
   .filter .ico{position:absolute; right:16px; top:50%; transform:translateY(-50%); color:var(--muted); pointer-events:none}
   mark{background:rgba(212,160,112,.35); border-radius:3px; padding:0 1px; color:inherit}
   .cross-links{margin:26px auto 8px; max-width:720px; text-align:center; color:var(--muted); font-size:.92rem}
-  .cross-links a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; margin:0 2px}
+  .cross-links a{color:var(--accent-ink); text-decoration:underline; text-underline-offset:2px; margin:0 2px}
   /* ---- groups ---- */
   .group-title{font-size:1.5rem; font-weight:600; margin:34px 0 4px; padding-bottom:8px;
     border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px}
@@ -218,7 +230,7 @@
   /* ---- site navigation (consistent across all pages) ---- */
   .sitenav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding:12px 0}
   .sitenav a{
-    color:var(--accent);font-size:.92rem;font-weight:600;text-decoration:none;
+    color:var(--accent-ink);font-size:.92rem;font-weight:600;text-decoration:none;
     display:inline-flex;align-items:center;
     border:1.5px solid var(--accent);background:transparent;
     border-radius:999px;padding:8px 20px;
@@ -233,7 +245,7 @@
   .breadcrumb a:hover{color:var(--accent-ink); text-decoration:underline}
   .breadcrumb a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
   .topbar{display:flex; justify-content:flex-end; gap:8px; flex-wrap:wrap; margin:-2px 0 10px}
-  .toplink{color:var(--accent); font-size:.86rem; font-weight:600; text-decoration:none;
+  .toplink{color:var(--accent-ink); font-size:.86rem; font-weight:600; text-decoration:none;
     display:inline-flex; align-items:center; border:1.5px solid var(--accent); background:var(--accent-soft);
     border-radius:999px; padding:6px 14px}
   .toplink:hover{background:var(--accent); color:#211a14}
@@ -121347,7 +121359,7 @@ function updateCrossLinks(raw){
   /* Land on home with EVERY collection checked: a scoped src= silently
      drops Books/Music/Photos from home results (e.g. Rigopoulos). */
   var links = types.map(function(t){
-    return '<a href="/?q=' + encodeURIComponent(q) + '&src=videos,digests,books,photos,music">' + t[1] + "</a>";
+    return '<a href="/?q=' + encodeURIComponent(q) + '&src=videos,digests,books,photos,music,devotees">' + t[1] + "</a>";
   }).join(" · ");
   el.innerHTML = "Search &ldquo;" + esc(q) + "&rdquo; across SaiLib: " + links;
   el.hidden = false;
@@ -121800,7 +121812,7 @@ function renderStories(d, canonical){
 }
 function renderTeluguPane(d, canonical){
   var t = d.telugu;
-  var html = '<div class="lang-pane" data-lang-pane="te">';
+  var html = '<div class="lang-pane" data-lang-pane="te" lang="te">';
   html += '<article class="point in-brief" id="dsummary-te"><h3>సారాంశం</h3>' + readableParasHtml(t.inBrief) + '</article>';
   html += '<article class="point in-brief" id="dkeypoints-te"><h3>ముఖ్యాంశాలు</h3>';
   t.keyPointGroups.forEach(function(group){
@@ -121847,7 +121859,7 @@ function langTabsHtml(d){
   if (langs.length < 2) return "";
   return '<nav class="lang-tabs" role="tablist" aria-label="Language">' + langs.map(function(code, i){
     var label = code === "en" ? "English" : READALONG_LANGS[code].label;
-    return '<button type="button" class="lang-tab' + (i === 0 ? ' on' : '') + '" data-lang-tab="' + code + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + label + '</button>';
+    return '<button type="button" class="lang-tab' + (i === 0 ? ' on' : '') + '" data-lang-tab="' + code + '"' + (code === "orig" ? "" : ' lang="' + code + '"') + ' aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + label + '</button>';
   }).join("") + '</nav>';
 }
 /* One translated pane for a quiz digest: contents, transcript, summary, key points.
@@ -121857,7 +121869,7 @@ function quizLangPane(d, canonical, lang){
   var summary = lang === "te" ? d.summaryTe : lang === "hi" ? d.summaryHi : lang === "bn" ? d.summaryBn : null;
   var sections = lang === "orig" ? d.originalSections : lang === "te" ? d.teluguSections : lang === "hi" ? d.hindiSections : d.bengaliSections;
   var kp = lang === "te" ? d.keyPointGroupsTe : lang === "hi" ? d.keyPointGroupsHi : lang === "bn" ? d.keyPointGroupsBn : null;
-  var html = '<div class="lang-pane' + ((lang === "orig" || (lang === "te" && !d.originalSections && d.originalLanguage === "Telugu")) ? " on" : "") + '" data-lang-pane="' + lang + '">';
+  var html = '<div class="lang-pane' + ((lang === "orig" || (lang === "te" && !d.originalSections && d.originalLanguage === "Telugu")) ? " on" : "") + '" data-lang-pane="' + lang + '"' + (lang === "orig" ? "" : ' lang="' + lang + '"') + '>';
   if (sections) {
     if (!d.topicsNav) {
       html += '<nav class="toc" aria-label="Contents"><span class="toc-h">' + L.toc + '</span><ol class="readalong-toc">';
@@ -121896,7 +121908,7 @@ function quizLangPane(d, canonical, lang){
 }
 function renderHindiPane(d, canonical){
   var t = d.hindi;
-  var html = '<div class="lang-pane" data-lang-pane="hi">';
+  var html = '<div class="lang-pane" data-lang-pane="hi" lang="hi">';
   html += '<article class="point in-brief" id="dsummary-hi"><h3>सारांश (हिंदी में)</h3>' + readableParasHtml(t.inBrief) + '</article>';
   html += '<article class="point in-brief" id="dkeypoints-hi"><h3>मुख्य बिंदु</h3>';
   t.keyPointGroups.forEach(function(group){
@@ -121923,7 +121935,7 @@ function renderHindiPane(d, canonical){
 }
 function renderBengaliPane(d, canonical){
   var t = d.bengali;
-  var html = '<div class="lang-pane" data-lang-pane="bn">';
+  var html = '<div class="lang-pane" data-lang-pane="bn" lang="bn">';
   html += '<article class="point in-brief" id="dsummary-bn"><h3>সারাংশ (বাংলায়)</h3>' + readableParasHtml(t.inBrief) + '</article>';
   html += '<article class="point in-brief" id="dkeypoints-bn"><h3>মূল বিষয়গুলি</h3>';
   t.keyPointGroups.forEach(function(group){
@@ -122022,20 +122034,20 @@ function renderReadalong(d, canonical){
     var ftLangs = d.fullTranscriptLangs || ['orig','en','te'].filter(function(k){ return d.fullTranscript && d.fullTranscript[k]; });
     ftLangs.forEach(function(k){
       if (d.fullTranscript && d.fullTranscript[k]) {
-        html += '<details class="full-transcript"><summary>' + ftLabels[k] + '</summary>' + ftParagraphsHtml(d.fullTranscript[k]) + '</details>';
+        html += '<details class="full-transcript"' + (k === "orig" ? "" : ' lang="' + k + '"') + '><summary>' + ftLabels[k] + '</summary>' + ftParagraphsHtml(d.fullTranscript[k]) + '</details>';
       } else {
-        html += '<details class="full-transcript" ontoggle="loadFullTranscriptInto(this, \'' + canonical + '\', \'' + k + '\')"><summary>' + ftLabels[k] + '</summary><div class="ft-body"><p>Loading full transcript…</p></div></details>';
+        html += '<details class="full-transcript"' + (k === "orig" ? "" : ' lang="' + k + '"') + ' ontoggle="loadFullTranscriptInto(this, \'' + canonical + '\', \'' + k + '\')"><summary>' + ftLabels[k] + '</summary><div class="ft-body"><p>Loading full transcript…</p></div></details>';
       }
     });
   }
   if (d.summaryTe) {
-    html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-te" target="_self">తెలుగులో సారాంశం (Summary in Telugu)</a></div>';
+    html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-te" target="_self" lang="te">తెలుగులో సారాంశం (Summary in Telugu)</a></div>';
   }
   if (d.summaryHi) {
-    html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-hi" target="_self">हिंदी में सारांश (Summary in Hindi)</a></div>';
+    html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-hi" target="_self" lang="hi">हिंदी में सारांश (Summary in Hindi)</a></div>';
   }
   if (d.summaryBn) {
-    html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-bn" target="_self">বাংলায় সারাংশ (Summary in Bengali)</a></div>';
+    html += '<div class="readalong-top-links"><a href="#' + canonical + '/dsummary-bn" target="_self" lang="bn">বাংলায় সারাংশ (Summary in Bengali)</a></div>';
   }
   if (d.aiTranslation) {
     html += '<div class="full-callout ai-banner"><p><strong>Original: ' + esc(d.aiTranslation.original) + '.</strong> ' +

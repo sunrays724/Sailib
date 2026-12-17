@@ -24,6 +24,12 @@ Checks (working tree):
      (the splice doubled books/index.html; growth like that is a bug
      until proven otherwise). Override with --allow-growth.
   8. Digest search-index parity (tools/check_digest_index.py).
+  9. Any home-search src= source list names ALL SIX sources
+     (videos,digests,books,photos,music,devotees) -- a partial list
+     silently unchecks the missing sources on arrival (2026-10-31
+     Rigopoulos lesson; devotees dropped again until 2026-12-17).
+ 10. whats-new.js ?v= agrees across every page that loads it
+     (the What's New page served stale entries, 2026-12-17).
 
 With --served: also fetch the key live pages, syntax-check their inline
 scripts as served, and assert each page's load-bearing markers exist
@@ -145,6 +151,31 @@ def check_version_params():
             fail(f"{asset} ?v= mismatch across pages: {seen}")
 
 
+HOME_SOURCES = {"videos", "digests", "books", "photos", "music", "devotees"}
+
+
+def check_src_source_lists():
+    for path in html_files():
+        html = open(path, encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r"[?&]src=([a-z]+(?:,[a-z]+)*)", html):
+            named = set(m.group(1).split(","))
+            if named & HOME_SOURCES and named != HOME_SOURCES:
+                fail(f"{os.path.relpath(path, BASE)}: src= source list "
+                     f"{m.group(1)!r} must name all six home-search "
+                     f"sources {sorted(HOME_SOURCES)} -- a partial list "
+                     "silently unchecks the missing sources")
+
+
+def check_whats_new_version():
+    seen = {}
+    for path in html_files():
+        html = open(path, encoding="utf-8", errors="replace").read()
+        for v in re.findall(r"whats-new\.js\?v=?([\w]+)", html):
+            seen.setdefault(v, []).append(os.path.relpath(path, BASE))
+    if len(seen) > 1:
+        fail(f"whats-new.js ?v= mismatch across pages: {seen}")
+
+
 def check_growth():
     if "--allow-growth" in sys.argv:
         return
@@ -235,6 +266,8 @@ def main():
         check_html(p)
     check_assets()
     check_version_params()
+    check_src_source_lists()
+    check_whats_new_version()
     check_growth()
     check_digest_parity()
     check_digest_topic_jumps()

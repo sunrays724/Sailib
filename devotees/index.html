@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-feet-32.png">
+<link rel="icon" type="image/x-icon" href="/assets/favicon-feet.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-feet-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Devotees of Sai Baba of Shirdi — search by name, place, who brought them, or what drew them to Baba.">
@@ -9,6 +12,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <title>Devotees of Sai Baba</title>
+<link rel="canonical" href="https://pathofsai.com/devotees/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SaiLib">
+<meta property="og:title" content="Devotees of Sai Baba">
+<meta property="og:description" content="Devotees of Sai Baba of Shirdi — search by name, place, who brought them, or what drew them to Baba.">
+<meta property="og:url" content="https://pathofsai.com/devotees/">
+<meta property="og:image" content="https://pathofsai.com/assets/guruji-baba-oval.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Devotees of Sai Baba">
+<meta name="twitter:description" content="Devotees of Sai Baba of Shirdi — search by name, place, who brought them, or what drew them to Baba.">
+<meta name="twitter:image" content="https://pathofsai.com/assets/guruji-baba-oval.jpg">
 <style>
 :root{color-scheme:light dark;--bg:#fbfaf7;--surface:#fff;--surface-soft:#f4f2ec;--text:#272622;--muted:#625f56;--line:#dedbd2;--accent:#a6532f;--accent-strong:#7c371d;--accent-soft:#f4e5dc;--mark:#fee6a8;--shadow:0 12px 34px rgba(57,46,31,.08)}
 @media(prefers-color-scheme:dark){:root{--bg:#151512;--surface:#20201c;--surface-soft:#292822;--text:#f2efe7;--muted:#c5c0b3;--line:#3c3a32;--accent:#e19a70;--accent-strong:#f0b38e;--accent-soft:#3c2a21;--mark:#614a21;--shadow:0 14px 38px rgba(0,0,0,.26)}}
@@ -49,7 +63,8 @@ footer{width:min(100% - 24px,980px);margin:0 auto;padding:18px 0 28px;border-top
 <div class="search-wrap"><input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search a devotee — name, place, who brought them, what drew them…" aria-label="Search devotees"></div>
 <div id="tag-filters" role="group" aria-label="Filter by what drew them to Baba"><button class="chip" type="button" data-tag="child" aria-pressed="false">Seeking a child</button><button class="chip" type="button" data-tag="curiosity" aria-pressed="false">Curiosity</button><button class="chip" type="button" data-tag="danger-protection" aria-pressed="false">Danger / protection</button><button class="chip" type="button" data-tag="dream-vision" aria-pressed="false">Dream / vision</button><button class="chip" type="button" data-tag="family" aria-pressed="false">Through family</button><button class="chip" type="button" data-tag="guru-seeking" aria-pressed="false">Seeking a guru</button><button class="chip" type="button" data-tag="health-family" aria-pressed="false">Health — family</button><button class="chip" type="button" data-tag="health-self" aria-pressed="false">Health — self</button><button class="chip" type="button" data-tag="job-career" aria-pressed="false">Work / career</button><button class="chip" type="button" data-tag="kirtan-hearing" aria-pressed="false">Heard in kirtan</button><button class="chip" type="button" data-tag="livelihood" aria-pressed="false">Livelihood</button><button class="chip" type="button" data-tag="service-devotion" aria-pressed="false">Service / devotion</button>
 <button class="chip" type="button" data-tag="__photo" aria-pressed="false">Has photo</button></div>
-<p class="src" id="count"></p>
+<p class="src" id="count" aria-live="polite"></p>
+<div class="note" id="empty" hidden><p id="empty-msg"></p><p><button class="chip" type="button" id="reset-search">Clear search and filters</button></p></div>
 <div class="grid" id="grid"><article class="card" data-id="shama"><a href="/devotees/shama/"><img src="https://drive.google.com/thumbnail?id=1JygOLIx_mRj-SwoX5F9o87t77OQTlfLu&amp;sz=w400" alt="Portrait of Madhavrao Deshpande (Shama)" loading="lazy"></a>
 <div class="card-body"><h3><a href="/devotees/shama/">Madhavrao Deshpande (Shama)</a></h3>
 <p class="card-meta">Shirdi</p><p><span class="tag">Curiosity</span></p></div></article>
@@ -182,6 +197,15 @@ function render(){
     if(ok) shown++;
   });
   document.getElementById("count").textContent = shown + " of " + DATA.length + " devotees";
+  var empty = document.getElementById("empty");
+  if(shown === 0){
+    document.getElementById("empty-msg").textContent = q
+      ? "No matches found for \u201c" + document.getElementById("search").value.trim() + "\u201d. Try a different name, place, or word."
+      : "No devotees match the selected filters. Try clearing a filter.";
+    empty.hidden = false;
+  } else {
+    empty.hidden = true;
+  }
 }
 document.getElementById("search").addEventListener("input", render);
 document.querySelectorAll("#tag-filters .chip").forEach(function(chip){
@@ -191,6 +215,13 @@ document.querySelectorAll("#tag-filters .chip").forEach(function(chip){
     else { activeTags[tag]=!activeTags[tag]; chip.setAttribute("aria-pressed", String(!!activeTags[tag])); }
     render();
   });
+});
+document.getElementById("reset-search").addEventListener("click", function(){
+  document.getElementById("search").value = "";
+  activeTags = {}; onlyPhoto = false;
+  document.querySelectorAll("#tag-filters .chip").forEach(function(chip){ chip.setAttribute("aria-pressed", "false"); });
+  render();
+  document.getElementById("search").focus();
 });
 render();
 </script>
