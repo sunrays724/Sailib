@@ -121848,13 +121848,15 @@ function quizLangPane(d, canonical, lang){
   var kp = lang === "te" ? d.keyPointGroupsTe : lang === "hi" ? d.keyPointGroupsHi : lang === "bn" ? d.keyPointGroupsBn : null;
   var html = '<div class="lang-pane' + ((lang === "orig" || (lang === "te" && !d.originalSections && d.originalLanguage === "Telugu")) ? " on" : "") + '" data-lang-pane="' + lang + '">';
   if (sections) {
-    if (!d.topicsNav) html += '<nav class="toc" aria-label="Contents"><span class="toc-h">' + L.toc + '</span><ol class="readalong-toc">';
-    var prevClip = '', clipN = 0;
-    sections.forEach(function(section){
-      if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipTocLi(section, 'clip-' + lang + '-' + clipN); prevClip = clipKey(section); }
-      html += '<li' + (clipKey(section) ? ' class="topic-under-clip"' : '') + ' data-go="pt-' + lang + '-' + section.n + '"><time>' + esc(section.time) + '</time><a data-go="pt-' + lang + '-' + section.n + '" tabindex="0">' + esc(section.tocTitle || section.title) + '</a></li>';
-    });
-    if (!d.topicsNav) html += '</ol></nav>';
+    if (!d.topicsNav) {
+      html += '<nav class="toc" aria-label="Contents"><span class="toc-h">' + L.toc + '</span><ol class="readalong-toc">';
+      var prevClip = '', clipN = 0;
+      sections.forEach(function(section){
+        if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipTocLi(section, 'clip-' + lang + '-' + clipN); prevClip = clipKey(section); }
+        html += '<li' + (clipKey(section) ? ' class="topic-under-clip"' : '') + ' data-go="pt-' + lang + '-' + section.n + '"><time>' + esc(section.time) + '</time><a data-go="pt-' + lang + '-' + section.n + '" tabindex="0">' + esc(section.tocTitle || section.title) + '</a></li>';
+      });
+      html += '</ol></nav>';
+    }
     html += '<div class="deep-head" id="dtranscript-' + lang + '"><h2>' + L.transcriptTitle + '</h2>' + (L.transcriptSub ? '<p>' + L.transcriptSub + '</p>' : '') + '</div>';
     var prevClip = '', clipN = 0;
     sections.forEach(function(section){
