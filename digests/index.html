@@ -121725,7 +121725,7 @@ function resolveJumpAnchor(target){
   var pane = document.querySelector("#digest .lang-pane.on");
   var lang = pane ? pane.getAttribute("data-lang-pane") : "en";
   var el = null;
-  if (lang && lang !== "en") el = document.getElementById(target + "-" + lang);
+  if (lang && lang !== "en") { el = document.getElementById(target + "-" + lang); if (!el && /^clip-\d+$/.test(target)) el = document.getElementById("clip-" + lang + "-" + target.slice(5)); }
   if (!el) el = document.getElementById(target);
   if (!el) return null;
   var owner = el.closest ? el.closest(".lang-pane") : null;
@@ -122050,7 +122050,7 @@ function renderReadalong(d, canonical){
     var prevClip = '', clipN = 0;
     d.sections.forEach(function(section, i){
       if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipTocLi(section, 'clip-' + clipN); prevClip = clipKey(section); }
-      html += '<li' + (clipKey(section) ? ' class="topic-under-clip"' : '') + '><time>' + esc(section.time) + '</time><a href="#' + canonical + '/pt-' + (i + 1) + '" target="_self">' + esc(section.title) + '</a></li>';
+      html += '<li' + (clipKey(section) ? ' class="topic-under-clip"' : '') + ' data-go="pt-' + (i + 1) + '"><time>' + esc(section.time) + '</time><a data-go="pt-' + (i + 1) + '" tabindex="0">' + esc(section.title) + '</a></li>';
     });
     html += '</ol></nav>';
   }
