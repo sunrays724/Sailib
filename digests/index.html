@@ -121655,6 +121655,17 @@ function downloadTranscript(canonical, lang){
   setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
 }
 
+function readableParasHtml(text){
+  if (!text) return '';
+  return String(text).split(/\n\s*\n/).flatMap(function(par){
+    par = par.trim(); if (!par) return [];
+    if (par.length <= 550) return [par];
+    var sents = par.match(/[^.!?।]+[.!?।]+["”']?\s*/g) || [par]; var out = [], cur = '';
+    sents.forEach(function(s){ if ((cur + s).length > 500 && cur) { out.push(cur.trim()); cur = s; } else cur += s; });
+    if (cur.trim()) out.push(cur.trim());
+    return out;
+  }).map(function(par){ return '<p>' + esc(par) + '</p>'; }).join('');
+}
 function renderQuiz(quiz, atBottom){
   var typeLabel = {mcq:"Multiple choice", tf:"True or false", fill:"Fill in the blank", reflect:"Reflection"};
   /* the quick-jump nav now lives at the top of renderReadalong, not here.
@@ -121790,7 +121801,7 @@ function renderStories(d, canonical){
 function renderTeluguPane(d, canonical){
   var t = d.telugu;
   var html = '<div class="lang-pane" data-lang-pane="te">';
-  html += '<article class="point in-brief" id="dsummary-te"><h3>సారాంశం</h3><p>' + esc(t.inBrief) + '</p></article>';
+  html += '<article class="point in-brief" id="dsummary-te"><h3>సారాంశం</h3>' + readableParasHtml(t.inBrief) + '</article>';
   html += '<article class="point in-brief" id="dkeypoints-te"><h3>ముఖ్యాంశాలు</h3>';
   t.keyPointGroups.forEach(function(group){
     html += '<section class="key-point-group"><h4>' + esc(group.title) + '</h4><ul class="key-points">';
@@ -121886,7 +121897,7 @@ function quizLangPane(d, canonical, lang){
 function renderHindiPane(d, canonical){
   var t = d.hindi;
   var html = '<div class="lang-pane" data-lang-pane="hi">';
-  html += '<article class="point in-brief" id="dsummary-hi"><h3>सारांश (हिंदी में)</h3><p>' + esc(t.inBrief) + '</p></article>';
+  html += '<article class="point in-brief" id="dsummary-hi"><h3>सारांश (हिंदी में)</h3>' + readableParasHtml(t.inBrief) + '</article>';
   html += '<article class="point in-brief" id="dkeypoints-hi"><h3>मुख्य बिंदु</h3>';
   t.keyPointGroups.forEach(function(group){
     html += '<section class="key-point-group"><h4>' + esc(group.title) + '</h4><ul class="key-points">';
@@ -121913,7 +121924,7 @@ function renderHindiPane(d, canonical){
 function renderBengaliPane(d, canonical){
   var t = d.bengali;
   var html = '<div class="lang-pane" data-lang-pane="bn">';
-  html += '<article class="point in-brief" id="dsummary-bn"><h3>সারাংশ (বাংলায়)</h3><p>' + esc(t.inBrief) + '</p></article>';
+  html += '<article class="point in-brief" id="dsummary-bn"><h3>সারাংশ (বাংলায়)</h3>' + readableParasHtml(t.inBrief) + '</article>';
   html += '<article class="point in-brief" id="dkeypoints-bn"><h3>মূল বিষয়গুলি</h3>';
   t.keyPointGroups.forEach(function(group){
     html += '<section class="key-point-group"><h4>' + esc(group.title) + '</h4><ul class="key-points">';
