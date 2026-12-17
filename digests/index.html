@@ -120990,7 +120990,7 @@ function collectionDigests(col){
       var s = digestHash(kind, d.name);
       var summary = d.summary || "";
       if (kind === "analogy" && d.items) summary = d.items.map(function(i){return i.name}).slice(0,4).join(" \u00b7 ");
-      out.push({hash:s, name:d.name, summary:summary, kind:kind});
+      out.push({hash:s, name:d.name, summary:summary, kind:kind, meta:[d.date, d.duration, d.originalLanguage ? 'Original: '+d.originalLanguage : ''].filter(Boolean).join(' \u00b7 ')});
       /* register search text (same as the old tableRow did) */
       SEARCH_TEXT_BY_HASH[s] = digestSearchText(d);
     });
@@ -121231,7 +121231,7 @@ function renderCollection(col){
   if (col.newestFirst) items.reverse();
   items.forEach(function(it){
     html += '<article class="point archive-card"><h3><a href="#' + it.hash + '" target="_self">' + esc(it.name) + '</a></h3>' +
-      '<p>' + esc(it.summary || "") + '</p></article>';
+      (it.meta ? '<p class="archive-meta">' + esc(it.meta) + '</p>' : '') + '</article>';
   });
   return html;
 }
