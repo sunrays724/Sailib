@@ -120569,12 +120569,11 @@ function teluguShare(text){
 }
 function transcriptText(d, lang){
   var lines = [d.name, 'Video: ' + d.video, ''];
+  if (d.fullTranscript && d.fullTranscript[lang]) { lines.push(d.fullTranscript[lang]); return lines.join('\n'); }
   var sections = lang === 'orig' ? (d.originalSections || d.sections) : lang === 'te' ? (d.teluguSections || (d.telugu && d.telugu.sections) || d.sections) : d.sections;
-  var prevClip = '';
   sections.forEach(function(section){
-    if (section.clipTitle && section.clipTitle !== prevClip) { lines.push(section.clipTitle + ' (original ' + section.clipOriginal + ')'); prevClip = section.clipTitle; }
-    lines.push(section.time + ' — ' + section.title);
-    section.html.split(/<\/p>/i).forEach(function(chunk){
+    section.html.split(/<\/p>/i).forEach(function(chunk, pi){
+      if (lang === 'orig' && !d.originalSections && pi % 2 === 1) return;
       var txt = stripTagsToText(chunk);
       if (!txt) return;
       if (lang === 'en') {
