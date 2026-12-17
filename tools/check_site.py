@@ -171,6 +171,24 @@ def check_growth():
                  "(--allow-growth if intentional)")
 
 
+def check_digest_topic_jumps():
+    """2026-12-17: topic links dead in Original/Telugu panes (id pt-orig-1
+    vs resolved pt-1-orig) and duplicate Contents items leaked unstyled.
+    Assert the jump contract + collapsible topics + no stray Contents."""
+    path = os.path.join(BASE, "digests", "index.html")
+    html = open(path, encoding="utf-8", errors="replace").read()
+    for needle, why in [
+        ('"pt-" + lang + "-" + target.slice(3)', "pt-N must resolve to pt-<lang>-N"),
+        ('"clip-" + lang + "-" + target.slice(5)', "clip-N must resolve to clip-<lang>-N"),
+        ('<details class="toc" id="dtopics">', "Clips & topics must be collapsible"),
+        ("if (!d.topicsNav) {\n      html += '<nav class=\"toc\"", "Contents items must be inside the topicsNav guard"),
+    ]:
+        if needle not in html:
+            fail(f"digests topic-jump contract: missing {needle!r} ({why})")
+    if '/pt-' in html and 'canonical +' in html and 'href="#' in html.split("topicsNav")[1][:2000]:
+        fail("digests topic-jump contract: topic links must use data-go, not hash href")
+
+
 def check_digest_parity():
     script = os.path.join(BASE, "tools", "check_digest_index.py")
     if not os.path.exists(script):
@@ -219,6 +237,7 @@ def main():
     check_version_params()
     check_growth()
     check_digest_parity()
+    check_digest_topic_jumps()
     if "--served" in sys.argv:
         check_served()
     print(f"\n{len(FAILURES)} failure(s), {len(WARNINGS)} warning(s)")
