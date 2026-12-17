@@ -121725,7 +121725,7 @@ function resolveJumpAnchor(target){
   var pane = document.querySelector("#digest .lang-pane.on");
   var lang = pane ? pane.getAttribute("data-lang-pane") : "en";
   var el = null;
-  if (lang && lang !== "en") { el = document.getElementById(target + "-" + lang); if (!el && /^clip-\d+$/.test(target)) el = document.getElementById("clip-" + lang + "-" + target.slice(5)); }
+  if (lang && lang !== "en") { el = document.getElementById(target + "-" + lang); if (!el && /^clip-\d+$/.test(target)) el = document.getElementById("clip-" + lang + "-" + target.slice(5)); if (!el && /^pt-\d+$/.test(target)) el = document.getElementById("pt-" + lang + "-" + target.slice(3)); if (!el && /^(dtranscript|dsummary|dkeypoints)$/.test(target)) el = document.getElementById(target + "-" + lang); }
   if (!el) el = document.getElementById(target);
   if (!el) return null;
   var owner = el.closest ? el.closest(".lang-pane") : null;
@@ -122046,7 +122046,7 @@ function renderReadalong(d, canonical){
   }
   if (d.topicsNav) {
     var nClips = clipCount(d.sections);
-    html += '<nav class="toc" id="dtopics" aria-label="Main topics"><span class="toc-h">' + (nClips ? 'Clips &amp; main topics' : 'Main topics') + '</span>' +
+    html += '<details class="toc" id="dtopics"><summary class="toc-h">' + (nClips ? 'Clips &amp; main topics' : 'Main topics') + ' (' + d.sections.length + ')</summary>' +
       (nClips ? '<p class="group-sub">' + nClips + (nClips === 1 ? ' clip' : ' clips') + ' &middot; ' + d.sections.length + ' topics — tap a clip title or a topic to jump to it.</p>' : '') +
       '<ol class="readalong-toc">';
     var prevClip = '', clipN = 0;
@@ -122054,7 +122054,7 @@ function renderReadalong(d, canonical){
       if (clipKey(section) && clipKey(section) !== prevClip) { clipN++; html += clipTocLi(section, 'clip-' + clipN); prevClip = clipKey(section); }
       html += '<li' + (clipKey(section) ? ' class="topic-under-clip"' : '') + ' data-go="pt-' + (i + 1) + '"><time>' + esc(section.time) + '</time><a data-go="pt-' + (i + 1) + '" tabindex="0">' + esc(section.title) + '</a></li>';
     });
-    html += '</ol></nav>';
+    html += '</ol></details>';
   }
   if (d.quiz) {
     /* The quiz always sits at the bottom, after the transcript, summary and
