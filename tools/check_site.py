@@ -50,6 +50,8 @@ but not as served is not done.
 Exit 0 = clean, 1 = failures (printed). Warnings do not fail.
 Requires node.
 """
+import datetime
+import json
 import os
 import re
 import subprocess
@@ -354,6 +356,168 @@ def check_img_dimensions():
                          f"add height:auto (or explicit height) to .{cls}")
 
 
+DIGEST_EXTRACTOR = r"""
+const fs = require('fs');
+const src = fs.readFileSync(process.argv[2], 'utf8');
+function extract(src, marker, open, close) {
+  let i = src.indexOf(marker);
+  if (i < 0) throw new Error('marker not found: ' + marker);
+  let j = src.indexOf(open, i);
+  let depth = 0, inS = null, esc = false;
+  for (let k = j; k < src.length; k++) {
+    const c = src[k];
+    if (inS) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === inS) inS = null; }
+    else {
+      if (c === '"' || c === "'" || c === '`') inS = c;
+      else if (c === open) depth++;
+      else if (c === close) { depth--; if (depth === 0) return src.slice(j, k + 1); }
+    }
+  }
+  throw new Error('unbalanced literal for ' + marker);
+}
+const readalongs = eval('(' + extract(src, 'DIGESTS.readalongs =', '[', ']') + ')');
+console.log(JSON.stringify(readalongs.map(d => ({
+  name: d.name, date: d.date || '',
+  orig: !!(d.originalSections && d.originalSections.length),
+  ft: !!d.fullTranscriptFile, fl: !!d.fullLength
+}))));
+"""
+
+# Readalongs lacking Original pane + full-transcript file, as of the
+# 2026-12-18 Dec 17 conversion. Ratchet: this may only go DOWN as older
+# digests are retrofitted (list: your_files/digests-missing-language-panes.md).
+NONCONFORMING_READALONGS_BASELINE = 80
+
+
+def check_digest_language_format():
+    """2026-12-18: Dec 17 weekly digest shipped with no Original/English/
+    Telugu tabs (pipeline used the old single-sections format). Every
+    digest dated on/after 2026-12-17 must carry originalSections +
+    fullTranscriptFile, and the count of older nonconforming readalongs
+    must never grow."""
+    path = os.path.join(BASE, "digests", "index.html")
+    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
+        f.write(DIGEST_EXTRACTOR)
+        js_path = f.name
+    try:
+        r = subprocess.run(["node", js_path, path],
+                           capture_output=True, text=True, timeout=120)
+    finally:
+        os.unlink(js_path)
+    if r.returncode != 0:
+        fail(f"digest language-format check: extractor failed "
+             f"({r.stderr.strip()[:160]})")
+        return
+    digests = json.loads(r.stdout)
+    cutoff = datetime.date(2026, 12, 17)
+    nonconforming = 0
+    for d in digests:
+        if d["orig"] and d["ft"]:
+            continue
+        nonconforming += 1
+        raw = re.sub(r"\(.*?\)", "", d["date"]).strip()
+        parsed = None
+        for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %B %Y", "%d %b %Y"):
+            try:
+                parsed = datetime.datetime.strptime(raw, fmt).date()
+                break
+            except ValueError:
+                pass
+        if parsed and parsed >= cutoff:
+            fail(f"digest {d['name']!r} dated {d['date']} lacks "
+                 f"Original/English/Telugu format "
+                 f"(originalSections={d['orig']}, "
+                 f"fullTranscriptFile={d['ft']}) -- every digest from "
+                 f"2026-12-17 on must carry all three panes + full "
+                 f"transcript (2026-12-16/17 standing rule)")
+    if nonconforming > NONCONFORMING_READALONGS_BASELINE:
+        fail(f"nonconforming readalongs (no Original pane / full "
+             f"transcript) grew to {nonconforming}, baseline "
+             f"{NONCONFORMING_READALONGS_BASELINE} -- new digests must "
+             f"be born compliant; retrofit list in "
+             f"your_files/digests-missing-language-panes.md")
+
+
+def check_collection_cards():
+    """2026-12-18: Satsang Reviews landing cards dumped each digest's
+    full summary (lump of text). Collection/landing cards show link +
+    date/duration/original language only, never summary/description.
+    Mechanical check on the card renderers."""
+    path = os.path.join(BASE, "digests", "index.html")
+    html = open(path, encoding="utf-8", errors="replace").read()
+
+    def fn_body(name):
+        i = html.find("function " + name + "(")
+        if i < 0:
+            return ""
+        j = html.find("\nfunction ", i + 1)
+        return html[i:j if j > 0 else len(html)]
+
+    for fn in ("archiveCardHtml", "paginatedArchiveHtml", "filterIndex"):
+        body = fn_body(fn)
+        if re.search(r"\bsummary\b", body):
+            fail(f"digests collection cards: {fn} references summary -- "
+                 f"landing/search cards must show link + date/duration/"
+                 f"original language only, no summary text "
+                 f"(2026-12-17 standing rule)")
+
+
+def _parse_digest_date(raw):
+    raw = re.sub(r"\(.*?\)", "", raw or "").strip()
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %B %Y", "%d %b %Y"):
+        try:
+            return datetime.datetime.strptime(raw, fmt).date()
+        except ValueError:
+            pass
+    return None
+
+
+def check_collection_ordering():
+    """2026-12-18: Satsang Reviews used array reverse() for newest-first
+    (array is insertion-grouped, so Nov 17, 2020 sat on top). It must
+    sort by actual digest date descending; event collections read
+    chronologically. Also guards the Saipatham-event grouping and the
+    removal of the featured Aradhana row (Sai, 2026-12-18)."""
+    path = os.path.join(BASE, "digests", "index.html")
+    html = open(path, encoding="utf-8", errors="replace").read()
+    if 'sortDigestsByDate((DIGESTS.readalongs || []).filter' not in html:
+        fail("Satsang Reviews ordering: renderer does not sort readalongs "
+             "by date (sortDigestsByDate) -- reverse() of the "
+             "insertion-grouped array puts the wrong digest on top")
+    if 'if (col.event) items = sortDigestsByDate(items, false);' not in html:
+        fail("event collection ordering: renderer does not sort event "
+             "digests chronologically by date")
+    if "Browse by Saipatham event" not in html or "eventCollectionGroups" not in html:
+        fail("digests landing: 'Browse by Saipatham event' grouping missing")
+    if "Festival of Grace</h2>" in html:
+        fail("digests landing: featured Aradhana row is back -- Sai asked "
+             "for it removed (2026-12-18); Aradhana 2026 lives under "
+             "collections only")
+    # data assertion: the three latest-dated Satsang Reviews digests,
+    # which the functional test checks against the rendered list
+    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
+        f.write(DIGEST_EXTRACTOR)
+        js_path = f.name
+    try:
+        r = subprocess.run(["node", js_path, path],
+                           capture_output=True, text=True, timeout=120)
+    finally:
+        os.unlink(js_path)
+    if r.returncode != 0:
+        return
+    digests = [d for d in json.loads(r.stdout) if not d["fl"]]
+    dated = [( _parse_digest_date(d["date"]), d) for d in digests]
+    dated = [(dt, d) for dt, d in dated if dt]
+    def rank(d):
+        n = d["name"].lower()
+        return 1 if "evening" in n else (0 if "morning" in n else 0.5)
+    dated.sort(key=lambda x: (x[0], rank(x[1])), reverse=True)
+    top = [d["name"] for _, d in dated[:3]]
+    if not top or "December 17, 2026" not in top[0]:
+        fail(f"Satsang Reviews ordering: latest digest should be "
+             f"December 17, 2026, computed top three are {top}")
+
+
 def main():
     pages = html_files()
     print(f"checking {len(pages)} html pages + assets ...")
@@ -368,6 +532,9 @@ def main():
     check_digest_topic_jumps()
     check_performance_guards()
     check_img_dimensions()
+    check_digest_language_format()
+    check_collection_cards()
+    check_collection_ordering()
     if "--served" in sys.argv:
         check_served()
     print(f"\n{len(FAILURES)} failure(s), {len(WARNINGS)} warning(s)")
