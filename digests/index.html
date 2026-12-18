@@ -302,7 +302,7 @@
   /* ---- screen-read prototype: slide screenshots beside the text ---- */
   .lang-tabs{flex-wrap:wrap}
   .para-links{white-space:nowrap; margin-left:6px}
-  .para-icon{display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; margin-left:4px; padding:0; border:1px solid var(--line); border-radius:999px; background:var(--accent-soft); color:var(--accent-ink); font-size:.82rem; line-height:1; text-decoration:none; cursor:pointer; vertical-align:middle}
+  .para-icon{display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; margin-left:4px; padding:0; border:1px solid var(--line); border-radius:999px; background:var(--accent-soft); color:var(--accent-ink); font-size:.82rem; line-height:1; text-decoration:none; cursor:pointer; vertical-align:middle}
   .para-icon:hover{border-color:var(--accent)}
   .sr-topic{margin:26px 0 12px}
   .sr-fig{margin:0 0 18px; scroll-margin-top:14px}
@@ -122492,16 +122492,18 @@ function srSlides(d, secN){
   return d.screenRead.slides.filter(function(sl){ return sl.sec === Number(secN); })
     .sort(function(a, b){ return a.p - b.p; });
 }
-/* Small icons at the end of every paragraph: 🖼 jumps to that paragraph's
-   slide screenshot, ▶ opens YouTube at that slide. Paragraphs map 1:1 to
-   slides (p = paragraph number in the section; p 0 is the clip title). */
+/* Small icons in the text flow, kept sparse (Sai, 2026-12-18): only at a
+   topic switch (first paragraph of a section) and then at most once every
+   60 seconds. 🖼 jumps to that slide screenshot, ▶ opens YouTube there.
+   Paragraphs map 1:1 to slides (p = paragraph in section; p 0 = title). */
 function withScreenIcons(html, d, secN){
   var slides = srSlides(d, secN).filter(function(sl){ return sl.p > 0; });
   if (!slides.length) return html;
-  var i = 0;
+  var i = 0, lastShown = -Infinity;
   return html.replace(/<\/p>/g, function(){
     var sl = slides[i++];
-    if (!sl) return "</p>";
+    if (!sl || sl.s - lastShown < 60) return "</p>";
+    lastShown = sl.s;
     var t = srTime(sl.s);
     return ' <span class="para-links">' +
       '<button type="button" class="para-icon" data-screen-go="sr-' + sl.s + '" title="See this slide — Screen Read at ' + t + '" aria-label="See the slide screenshot at ' + t + '">🖼</button>' +
