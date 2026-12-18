@@ -1042,7 +1042,7 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
      on idle for the Today card. Only the tiny What's New list is
      eager. Keep the ?v= values in the lazy URLs in sync across
      index.html, home/index.html (sync_home.py) and home_split. -->
-<script src="/assets/whats-new.js?v202612161259"></script>
+<script src="/assets/whats-new.js?v202612172216"></script>
 <script>
 var SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || null;
 /* Placeholders until the lazy data files land; known-words.js and
@@ -1461,7 +1461,7 @@ function prepareSearchIndex(){
 function ensureSearchIndex(){
   if(searchIndexPrepared) return Promise.resolve(SEARCH_INDEX);
   return Promise.all([
-    loadAssetScript("/assets/sailib-search-index.js?v202612150812"),
+    loadAssetScript("/assets/sailib-search-index.js?v202612172100"),
     loadAssetScript("/assets/known-words.js?v202610110620")
   ]).then(function(){
     SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || SEARCH_INDEX;
@@ -1474,7 +1474,7 @@ function ensureSearchIndex(){
 }
 function ensureDigestItems(){
   if(window.SAILIB_DIGEST_ITEMS) return Promise.resolve();
-  return loadAssetScript("/assets/sailib-digest-items.js?v202612161259");
+  return loadAssetScript("/assets/sailib-digest-items.js?v202612172100");
 }
 function ensureDevoteeItems(){
   if(window.SAILIB_DEVOTEE_ITEMS) return Promise.resolve();

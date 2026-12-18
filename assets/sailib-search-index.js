@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-12-15 05:51 UTC",
-  "video_count": 830,
+  "generated_at": "2026-12-18 05:25 UTC",
+  "video_count": 831,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -23267,7 +23267,7 @@ window.SAILIB_SEARCH_INDEX = {
   },
   {
    "id": "MMkJeNKPFFQ",
-   "title": "Live Seminar by Dr Antonio Rigopoulos — Oct 31, 2026",
+   "title": "Conversation with Dr Antonio Rigopoulos — Oct 31, 2026",
    "lang": "english",
    "channel": "Sri Saibaba Mandir - MN",
    "date": "2026-10-31",
@@ -79933,6 +79933,559 @@ window.SAILIB_SEARCH_INDEX = {
     "వేరు": "FR",
     "మార్గాలు": "MRKL",
     "ప్లానింగ్": "PLNMJ"
+   }
+  },
+  {
+   "id": "Gl1Jp-hXqHI",
+   "title": "Sri Sai Baba Satsang  - Dec 17 -2026 Satsang",
+   "lang": "telugu",
+   "channel": "SaiSEEkers",
+   "date": "2026-12-17",
+   "duration": "1:59:18",
+   "summary": "Thursday satsang of 17 December 2026 on the SaiSEEkers channel. Shirdi Samadhi Mandir darshan stills in silence open the stream (~00:00–00:18), followed by the Jai slide and the nitya prarthana in Telugu on slides (~00:18–00:29), then darshan stills with namam and no on-screen text (~00:29–01:20). Two discourse clips are then presented on slides. The English clip, \"In love, likes & dislikes dissolve\" (~01:20–01:22), answers a devotee who asks whether calling Baba is the way to get what we want: \"Obviously I don't want it completely\" — in love, likes and dislikes wither away, gradually; and Sri Babuji speaks of his own guru: \"Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage… Simply because I love him… I loved him so much and he loved me so much… Simply he asked and I did, there is no question.\" The Telugu discourse (~01:22–01:34) asks how our conduct should be, spiritually and worldly: never kill a desire, fulfil it, but fair and legitimate; Baba never said give up business or family; prarabdha is no excuse; what we call desire is often addiction, and past a level perversion; homeopathy early or surgery later, both are Baba's love; right and wrong are judged by the result and the harmony around us; internal experience is the way; increasing intensity means coming to the sannidhi again and again; what can be achieved must be achieved now, while strength remains; and the experience stands by itself while business stands by itself. Archival footage of Sri Babuji among devotees and seated before Baba's portrait follows (~01:34–01:48), the English \"Lord Sai, kindly cast thy gracious glances on me…\" slide (~01:49), and darshan stills to the close; the audio ends at ~01:55:03.",
+   "topics": [
+    {
+     "ts": "00:00:00",
+     "sec": 0,
+     "text": "Shirdi Samadhi Mandir darshan stills, silent (no on-screen text)"
+    },
+    {
+     "ts": "00:18:00",
+     "sec": 1080,
+     "text": "Jai slide; nitya prarthana in Telugu on slides"
+    },
+    {
+     "ts": "00:29:18",
+     "sec": 1758,
+     "text": "Darshan stills with namam (no on-screen text)"
+    },
+    {
+     "ts": "01:20:20",
+     "sec": 4820,
+     "text": "In love, likes & dislikes dissolve — the question"
+    },
+    {
+     "ts": "01:20:40",
+     "sec": 4840,
+     "text": "“Obviously I don't want it completely”"
+    },
+    {
+     "ts": "01:21:00",
+     "sec": 4860,
+     "text": "Instantly it won't — gradually do it; that is love"
+    },
+    {
+     "ts": "01:21:20",
+     "sec": 4880,
+     "text": "“Sometimes he asked me… I did it — including my marriage”"
+    },
+    {
+     "ts": "01:21:40",
+     "sec": 4900,
+     "text": "“Simply because I love him”"
+    },
+    {
+     "ts": "01:22:00",
+     "sec": 4920,
+     "text": "“I loved him so much and he loved me so much”"
+    },
+    {
+     "ts": "01:22:30",
+     "sec": 4950,
+     "text": "How should our conduct be — spiritually and worldly?"
+    },
+    {
+     "ts": "01:22:50",
+     "sec": 4970,
+     "text": "What if it is illegal — a bribe?"
+    },
+    {
+     "ts": "01:23:10",
+     "sec": 4990,
+     "text": "Fair and legitimate"
+    },
+    {
+     "ts": "01:23:30",
+     "sec": 5010,
+     "text": "Will we experiment with it all our life?"
+    },
+    {
+     "ts": "01:24:10",
+     "sec": 5050,
+     "text": "Baba never said: give up business, give up family"
+    },
+    {
+     "ts": "01:24:20",
+     "sec": 5060,
+     "text": "The excuse of prarabdha"
+    },
+    {
+     "ts": "01:24:50",
+     "sec": 5090,
+     "text": "First: what do we want? Life needs a goal"
+    },
+    {
+     "ts": "01:25:20",
+     "sec": 5120,
+     "text": "The intensity towards Baba is being lost"
+    },
+    {
+     "ts": "01:26:00",
+     "sec": 5160,
+     "text": "It is not desire — it is addiction, then perversion"
+    },
+    {
+     "ts": "01:27:00",
+     "sec": 5220,
+     "text": "Homeopathy first — or surgery later; both are love"
+    },
+    {
+     "ts": "01:28:10",
+     "sec": 5290,
+     "text": "Needs differ — each according to capacity"
+    },
+    {
+     "ts": "01:28:40",
+     "sec": 5320,
+     "text": "Right or wrong is judged by the result — and harmony"
+    },
+    {
+     "ts": "01:29:00",
+     "sec": 5340,
+     "text": "“He enjoys something happily” — internal experience is the way"
+    },
+    {
+     "ts": "01:29:50",
+     "sec": 5390,
+     "text": "All kinds of addictions — business, image, laziness"
+    },
+    {
+     "ts": "01:30:40",
+     "sec": 5440,
+     "text": "Increasing intensity means coming to the sannidhi"
+    },
+    {
+     "ts": "01:30:50",
+     "sec": 5450,
+     "text": "By the time we understand, we retire — “that is a big hell”"
+    },
+    {
+     "ts": "01:32:00",
+     "sec": 5520,
+     "text": "What have we achieved? What is still to be achieved?"
+    },
+    {
+     "ts": "01:32:50",
+     "sec": 5570,
+     "text": "How pure is the mind, from morning to evening?"
+    },
+    {
+     "ts": "01:33:20",
+     "sec": 5600,
+     "text": "Is there bliss welling up from within?"
+    },
+    {
+     "ts": "01:33:50",
+     "sec": 5630,
+     "text": "“Can we blend that experience into business too?”"
+    },
+    {
+     "ts": "01:34:20",
+     "sec": 5660,
+     "text": "Archival footage: Sri Babuji among devotees, seated before Baba's portrait (no on-screen text sampled)"
+    },
+    {
+     "ts": "01:49:00",
+     "sec": 6540,
+     "text": "English slide: \"Lord Sai, kindly cast thy gracious glances on me…\""
+    },
+    {
+     "ts": "01:50:00",
+     "sec": 6600,
+     "text": "Darshan stills to the close (no on-screen text); audio ends ~01:55:03"
+    }
+   ],
+   "keywords": [
+    "December 17 2026",
+    "Thursday satsang",
+    "SaiSEEkers",
+    "nitya prarthana",
+    "in love likes and dislikes dissolve",
+    "calling Baba",
+    "want it completely",
+    "wither away",
+    "gradually do it",
+    "my guru",
+    "including my marriage",
+    "simply because I love him",
+    "fair and legitimate",
+    "illegal",
+    "bribe",
+    "desire",
+    "addiction",
+    "perversion",
+    "prarabdha",
+    "homeopathy",
+    "surgery",
+    "intensity",
+    "sannidhi",
+    "internal experience",
+    "external experience",
+    "business",
+    "blend",
+    "big hell",
+    "retire",
+    "harmony",
+    "result",
+    "Sri Babuji",
+    "Saipatham"
+   ],
+   "anchors": {
+    "nitya": [
+     1140,
+     "[Nitya prarthana slides in Telugu, ~00:19–00:29 — the Arunachala Padikam in its Sai form, as in the Dec 10 and Dec 13 satsangs; slide text s"
+    ],
+    "prarthana": [
+     1140,
+     "[Nitya prarthana slides in Telugu, ~00:19–00:29 — the Arunachala Padikam in its Sai form, as in the Dec 10 and Dec 13 satsangs; slide text s"
+    ],
+    "baba": [
+     4820,
+     "Devotee: “Guruji, if we want something, what to do to get it is to call Baba?”"
+    ],
+    "want": [
+     4820,
+     "Devotee: “Guruji, if we want something, what to do to get it is to call Baba?”"
+    ],
+    "completely": [
+     4840,
+     "“Obviously I don't want it completely.”"
+    ],
+    "love": [
+     4840,
+     "“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”"
+    ],
+    "likes": [
+     4840,
+     "“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”"
+    ],
+    "dislikes": [
+     4840,
+     "“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”"
+    ],
+    "wither": [
+     4840,
+     "“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”"
+    ],
+    "away": [
+     4840,
+     "“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”"
+    ],
+    "gradually": [
+     4860,
+     "“Instantly it won't, it need not. Gradually do it. That is love. Where our individuality, our individual decisions, our likes and dislikes, "
+    ],
+    "guru": [
+     4860,
+     "“these things shouldn't be there. Many things, when I was with my guru,”"
+    ],
+    "including": [
+     4880,
+     "“Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage.”"
+    ],
+    "marriage": [
+     4880,
+     "“Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage.”"
+    ],
+    "simply": [
+     4900,
+     "“That's all. When it comes, there is no question of our likes and dislikes. Simply because I love him.”"
+    ],
+    "because": [
+     4900,
+     "“That's all. When it comes, there is no question of our likes and dislikes. Simply because I love him.”"
+    ],
+    "desire": [
+     4950,
+     "[English rendering] I never, for anyone at all, if there is a desire, tell them to kill the desire; I tell them to fulfil it. What is fulfil"
+    ],
+    "illegal": [
+     4970,
+     "[English rendering] What if it is illegal? There is a wish to take a bribe — what if that is illegal?"
+    ],
+    "bribe": [
+     4970,
+     "[English rendering] What if it is illegal? There is a wish to take a bribe — what if that is illegal?"
+    ],
+    "fair": [
+     4990,
+     "అందుకనే అప్పుడు ఒక సత్సంగంలో చెప్పింది. ఏదైనా సరే, fair and legitimate అని చెప్పింది నేనా రోజు. అది తీరిపోవాలి. అయిపోయింది, చూశాం. దీంట్లో ఏ"
+    ],
+    "legitimate": [
+     4990,
+     "అందుకనే అప్పుడు ఒక సత్సంగంలో చెప్పింది. ఏదైనా సరే, fair and legitimate అని చెప్పింది నేనా రోజు. అది తీరిపోవాలి. అయిపోయింది, చూశాం. దీంట్లో ఏ"
+    ],
+    "satsang": [
+     4990,
+     "[English rendering] That is why it was said then, in a satsang. Whatever it may be, fair and legitimate — that is what I said that day. It m"
+    ],
+    "business": [
+     5050,
+     "[English rendering] That is why Baba never, on any day, said all that — give up everything, give up your business, give up your family. That"
+    ],
+    "prarabdha": [
+     5060,
+     "[English rendering] For that itself we can make an excuse — perhaps there is something in prarabdha, perhaps that is why it happens? Then, w"
+    ],
+    "experience": [
+     5060,
+     "[English rendering] Tomorrow, when hardship comes, experience it in the same way. Why don't you stay like that? Experience it saying, it is "
+    ],
+    "intensity": [
+     5120,
+     "[English rendering] He is achieving his goal nicely; there is no clash, nothing. For that department I have nothing to say. What am I saying"
+    ],
+    "addiction": [
+     5160,
+     "మనం ఏం సాధిస్తున్నాం పోనీ? అది వ్యసనం అయిపోతోంది. నేను అదే చెప్పేది. కోరిక కాదది. చాలామంది అనుకుంటారు నాకు కోరికలున్నాయి, నేను కోరికలు తీర్చ"
+    ],
+    "perversion": [
+     5160,
+     "ఇంకా నన్నడిగితే ఆ addiction ఒక లెవెల్ దాటిందంటే perversion అవుతుంది. ఎక్కువమందిలో నాకు కనిపించేది అదే. తెలుసు, తప్పని తెలుసు, చెయ్యలేకున్నామ"
+    ],
+    "homeopathy": [
+     5220,
+     "[English rendering] In this process that goes on, what happens is: they make it hard, they themselves make it complicated. As the disease be"
+    ],
+    "surgery": [
+     5220,
+     "[English rendering] In this process that goes on, what happens is: they make it hard, they themselves make it complicated. As the disease be"
+    ],
+    "result": [
+     5320,
+     "[English rendering] I say only one thing… for saying whether what we are doing is right or wrong, whether we are going on the right path or "
+    ],
+    "harmony": [
+     5320,
+     "[English rendering] How should we judge right or wrong? By what should we call it right? By the bliss we obtain. By the harmony around us."
+    ],
+    "internal": [
+     5340,
+     "So internal experience is the way. External experience కూడా వస్తుంది. నేను చెప్పేది ఇంటర్నల్లే కాదు ఎక్స్‌టర్నల్ కూడా వస్తుంది. ఇంటర్నల్‌తో "
+    ],
+    "external": [
+     5340,
+     "So internal experience is the way. External experience కూడా వస్తుంది. నేను చెప్పేది ఇంటర్నల్లే కాదు ఎక్స్‌టర్నల్ కూడా వస్తుంది. ఇంటర్నల్‌తో "
+    ],
+    "big": [
+     5390,
+     "[English rendering] All kinds of addictions… business is an addiction, the needless big image we have of ourselves is an addiction… we have "
+    ],
+    "sannidhi": [
+     5440,
+     "[English rendering] Increasing intensity means simply coming to that sannidhi again and again. Beyond that, there is nothing to be done indi"
+    ],
+    "hell": [
+     5450,
+     "[English rendering] Going there, what are we doing; here, what are we doing? According to what is done there, it will be here too. By the ti"
+    ],
+    "retire": [
+     5450,
+     "[English rendering] Going there, what are we doing; here, what are we doing? According to what is done there, it will be here too. By the ti"
+    ],
+    "blend": [
+     5630,
+     "గురువుగారూ! బిజినెస్‌లో కూడా ఆ ఎక్స్‌పీరియన్స్ blend చేసుకోవచ్చంటారా? ఎందుకు blend చేసుకోవడం? ఆ అనుభవం పాటికి అనుభవముంటుంది, బిజినెస్ పాటికి"
+    ],
+    "sri": [
+     5660,
+     "[Archival footage: Sri Babuji among devotees, garlanding Baba's portrait, seated before the portrait; crowd — no on-screen text sampled]"
+    ],
+    "babuji": [
+     5660,
+     "[Archival footage: Sri Babuji among devotees, garlanding Baba's portrait, seated before the portrait; crowd — no on-screen text sampled]"
+    ]
+   },
+   "spoken": {
+    "done": [
+     4970,
+     "[English rendering] He did not stop; that is a different matter. I do not give permission "
+    ],
+    "ఎక్స్": [
+     5010,
+     "అయిపోయింది, దాంట్లో ఏదో ఉందని కదా మనం ఇల్లీగల్ అయినా కూడా చేశాం, ఏముంది ఇక్కడ అని చూడటానిక"
+    ],
+    "ఇల్లీగల్": [
+     4970,
+     "అది ఇల్లీగల్ అయితే? లంచం తీసుకోవాలని ఉంది, అది ఇల్లీగల్ అయితే?"
+    ],
+    "nothing": [
+     4900,
+     "“Not that because he is my guru or he asked me to follow the instructions whether I like i"
+    ],
+    "hardships": [
+     5120,
+     "[English rendering] The loss called the intensity towards Baba going away is happening, is"
+    ],
+    "చెయ్యాలి": [
+     5010,
+     "అయిపోయింది, దాంట్లో ఏదో ఉందని కదా మనం ఇల్లీగల్ అయినా కూడా చేశాం, ఏముంది ఇక్కడ అని చూడటానిక"
+    ],
+    "బిజినెస్": [
+     5390,
+     "రకరకాల అడిక్షన్స్... బిజినెస్ ఒక అడిక్షన్, లేనిపోని... మనమీద మనకుండేటువంటి పెద్ద ఇమేజ్ అనే"
+    ],
+    "హోమియోపతి": [
+     5220,
+     "ఈ జరిగే ప్రాసెస్‌లో ఏమవుతుందంటే, కష్టం చేసుకుంటారు, వాళ్ళే దాన్ని క్లిష్టం చేసుకుంటారు. Di"
+    ],
+    "వదులుకోండి": [
+     5050,
+     "అందుకనే బాబా ఏ రోజునా అన్నింటినీ వదులుకోండి, మీరు వ్యాపారం వదులుకోండి, సంసారం వదులుకోండి అ"
+    ],
+    "మనస్సులో": [
+     5450,
+     "నేను మీకెందుకు ఇంత caution చేస్తూ... ఇంకా ఉంది, ఒంట్లో మనస్సులో జవసత్వాలున్నాయి ఇంకా. చెయ్"
+    ],
+    "alone": [
+     4950,
+     "[English rendering] I never, for anyone at all, if there is a desire, tell them to kill th"
+    ],
+    "ప్రారబ్ధంలో": [
+     5060,
+     "దానికే మనం ఒక సాకు పెట్టుకోవచ్చుగా, ప్రారబ్ధంలో ఏదో ఉందేమో, అందుకే జరుగుతుందేమో అని? ఇక ప్"
+    ],
+    "trouble": [
+     5050,
+     "[English rendering] That is why Baba never, on any day, said all that — give up everything"
+    ],
+    "loss": [
+     5010,
+     "[English rendering] Should we experiment like that in every matter in the world? We may. T"
+    ],
+    "stop": [
+     4970,
+     "[English rendering] He did not stop; that is a different matter. I do not give permission "
+    ],
+    "goes": [
+     5160,
+     "[English rendering] Even if it is at the addiction level, curing it is very easy for us. I"
+    ],
+    "అడిక్షన్": [
+     5390,
+     "రకరకాల అడిక్షన్స్... బిజినెస్ ఒక అడిక్షన్, లేనిపోని... మనమీద మనకుండేటువంటి పెద్ద ఇమేజ్ అనే"
+    ],
+    "పోనివ్వకుండా": [
+     5290,
+     "ఆ స్థితికి పోనివ్వకుండా ఆపడం వీలుకాదంటారా? పోనివ్వకుండా ఉండటానికి మనకు చిక్కదనలు. నేను చెప"
+    ],
+    "పెరిమెంట్": [
+     5010,
+     "అయిపోయింది, దాంట్లో ఏదో ఉందని కదా మనం ఇల్లీగల్ అయినా కూడా చేశాం, ఏముంది ఇక్కడ అని చూడటానిక"
+    ],
+    "పీరియన్స్": [
+     5600,
+     "అనుభవంలో అంటే, you mean some experience? ఎక్స్‌పీరియన్స్, ఎక్స్‌పీరియన్సే."
+    ],
+    "అన్నింట్లో": [
+     5010,
+     "అట్లా ప్రపంచంలో ప్రతి విషయంలోనూ ఎక్స్‌పెరిమెంట్ చెయ్యాలనా? చేసుకోవచ్చు. అన్నింట్లో నష్టపోవ"
+    ],
+    "tattvam": [
+     5570,
+     "[English rendering] These chandralu — do not keep any of these in the mind. Baba, to what "
+    ],
+    "recognising": [
+     5090,
+     "[English rendering] Does that mean we must ordinarily be aware? Keep in mind that some los"
+    ],
+    "nicely": [
+     5120,
+     "[English rendering] He is achieving his goal nicely; there is no clash, nothing. For that "
+    ],
+    "neither": [
+     5050,
+     "[English rendering] That is why Baba never, on any day, said all that — give up everything"
+    ],
+    "losses": [
+     5120,
+     "[English rendering] The loss called the intensity towards Baba going away is happening, is"
+    ],
+    "hardship": [
+     5060,
+     "[English rendering] Tomorrow, when hardship comes, experience it in the same way. Why don'"
+    ],
+    "escapes": [
+     5290,
+     "[English rendering] By what will he go without getting caught, sir? Or do you call it prar"
+    ],
+    "chronic": [
+     5220,
+     "ఈ జరిగే ప్రాసెస్‌లో ఏమవుతుందంటే, కష్టం చేసుకుంటారు, వాళ్ళే దాన్ని క్లిష్టం చేసుకుంటారు. Di"
+    ],
+    "caution": [
+     5450,
+     "నేను మీకెందుకు ఇంత caution చేస్తూ... ఇంకా ఉంది, ఒంట్లో మనస్సులో జవసత్వాలున్నాయి ఇంకా. చెయ్"
+    ],
+    "comes": [
+     4900,
+     "“That's all. When it comes, there is no question of our likes and dislikes. Simply because"
+    ],
+    "enjoying": [
+     5340,
+     "[English rendering] Then he enjoys something happily. Let him do it. That is what I say. I"
+    ],
+    "ఏమీ": [
+     5010,
+     "అట్లా ప్రపంచంలో ప్రతి విషయంలోనూ ఎక్స్‌పెరిమెంట్ చెయ్యాలనా? చేసుకోవచ్చు. అన్నింట్లో నష్టపోవ"
+    ],
+    "ఇంకేమీ": [
+     5090,
+     "ముందు మనకు ఏమి కావాలి? ఏం సాధించదలుచుకున్నాం? అని ఆలోచించు. జీవితానికి ఒక గమ్యం ఉండాలి కదా"
+    ],
+    "ఎంజాయ్": [
+     5340,
+     "అప్పుడు he enjoys something happily. చెయ్యమను. నేను అదే చెప్తున్నాను. హ్యాపీగా ఎంజాయ్ చేస్"
+    ],
+    "saying": [
+     5060,
+     "[English rendering] Tomorrow, when hardship comes, experience it in the same way. Why don'"
+    ],
+    "ఇంటెన్సిటీ": [
+     5120,
+     "వాడి గమ్యాన్ని వాడు సాధిస్తున్నాడు చక్కగా, ఏ క్లాషూ లేదు, ఏం లేదు. ఆ డిపార్ట్‌మెంట్‌కి నేన"
+    ],
+    "over": [
+     4950,
+     "[English rendering] I never, for anyone at all, if there is a desire, tell them to kill th"
+    ],
+    "achieve": [
+     5010,
+     "[English rendering] It is done. Thinking there is something in it, we did it even though i"
+    ],
+    "continue": [
+     5520,
+     "[English rendering] If we go in this same line, can we achieve? Or will it just continue l"
+    ]
+   },
+   "phon": {
+    "ఎక్స్": "AKS",
+    "ఇల్లీగల్": "ALLKL",
+    "చెయ్యాలి": "SL",
+    "బిజినెస్": "PJNS",
+    "హోమియోపతి": "HMPX",
+    "వదులుకోండి": "FTLKMT",
+    "మనస్సులో": "MNSSL",
+    "ప్రారబ్ధంలో": "PRRPTML",
+    "అడిక్షన్": "ATKSSN",
+    "పోనివ్వకుండా": "PNFFKMT",
+    "పెరిమెంట్": "PRMMT",
+    "పీరియన్స్": "PRNS",
+    "అన్నింట్లో": "ANNMTL",
+    "ఏమీ": "AM",
+    "ఇంకేమీ": "AMKM",
+    "ఎంజాయ్": "AMJ",
+    "ఇంటెన్సిటీ": "AMTNST"
    }
   }
  ]

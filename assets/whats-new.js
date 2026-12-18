@@ -1,6 +1,12 @@
 /* What's New — running list of major feature updates, newest first */
 window.SAILIB_WHATS_NEW = [
   {
+    date: "2026-12-17",
+    title: "Faster SaiLib, richer share previews",
+    desc: "Home and Books now open in a fraction of the data, photos load lighter, and shared links show a proper preview card on WhatsApp.",
+    link: "/"
+  },
+  {
     date: "2026-12-16",
     title: "Event digest collections 2020–2026",
     desc: "New Year, Marriage Anniversary, Gurupoornima, Vijayadasami and Aradhana digests for every year — clips marked with original language, Original/English/Telugu tabs, and full satsang narrations linked both ways.",
