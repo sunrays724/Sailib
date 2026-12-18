@@ -38814,7 +38814,7 @@ window.SAILIB_SEARCH_INDEX = {
     ],
     "నిర్గుణోపాసన": [
      205,
-     "పరాకాష్ట బయటికి కనిపించేటప్పుడు నిర్గుణోపాసన కనిపించొచ్చు జనానికి"
+     "పరాకాష్ఠ బయటికి కనిపించేటప్పుడు నిర్గుణోపాసన కనిపించొచ్చు జనానికి"
     ]
    },
    "spoken": {
@@ -53091,12 +53091,12 @@ window.SAILIB_SEARCH_INDEX = {
    "channel": "Sri Babuji",
    "date": "2026-04-16",
    "duration": "1:01:50",
-   "summary": "A Telugu satsang from Tiruvannamalai (29 May 2003) on living as an example: since our spirituality touches the public, public opinion matters — not through lectures but through visible transformation, per యత్యాచరతి శ్రేష్ఠః (as the great act, so others follow). Sri Babuji teaches that removing one's weaknesses IS the entire sadhana; that Baba's sampradaya uplifts by glance and thought rather than mantra-upadesha; and gives the iron-and-magnet analogy for samskara — our scattered vasanas are unaligned iron molecules, and contact with Baba the magnet, through smarana, dhyana and nama, aligns them and awakens our own latent power. He speaks of Baba's \"moving samadhi\" that stays with the devotee and answers when called, of recognizing grace through gratitude rather than techniques, of the laddu analogy (you know the taste only by eating, not by looking), and closes by dissolving the worldly-vs-spiritual division — \"judge the tree by the fruit\": whatever brings you closer to Baba is spiritual.",
+   "summary": "A Telugu satsang from Tiruvannamalai (29 May 2003) on living as an example: since our spirituality touches the public, public opinion matters — not through lectures but through visible transformation, per యద్యదాచరతి శ్రేష్ఠః (as the great act, so others follow). Sri Babuji teaches that removing one's weaknesses IS the entire sadhana; that Baba's sampradaya uplifts by glance and thought rather than mantra-upadesha; and gives the iron-and-magnet analogy for samskara — our scattered vasanas are unaligned iron molecules, and contact with Baba the magnet, through smarana, dhyana and nama, aligns them and awakens our own latent power. He speaks of Baba's \"moving samadhi\" that stays with the devotee and answers when called, of recognizing grace through gratitude rather than techniques, of the laddu analogy (you know the taste only by eating, not by looking), and closes by dissolving the worldly-vs-spiritual division — \"judge the tree by the fruit\": whatever brings you closer to Baba is spiritual.",
    "topics": [
     {
      "ts": "00:00",
      "sec": 0,
-     "text": "Public opinion and spirituality: be an example — యత్యాచరతి శ్రేష్ఠః; satsang as the company of the good"
+     "text": "Public opinion and spirituality: be an example — యద్యదాచరతి శ్రేష్ఠః; satsang as the company of the good"
     },
     {
      "ts": "00:03",
@@ -53169,7 +53169,7 @@ window.SAILIB_SEARCH_INDEX = {
     "2003",
     "public opinion",
     "example",
-    "యత్యాచరతి శ్రేష్ఠః",
+    "యద్యదాచరతి శ్రేష్ఠః",
     "satsang",
     "company of the good",
     "critics",
@@ -53368,7 +53368,7 @@ window.SAILIB_SEARCH_INDEX = {
     ]
    },
    "phon": {
-    "యత్యాచరతి": "ATKRX",
+    "యద్యదాచరతి": "ATKRX",
     "శ్రేష్ఠః": "XRSS0",
     "పతనం": "PTNM",
     "అయస్కాంత": "ASKMT",
@@ -79869,7 +79869,7 @@ window.SAILIB_SEARCH_INDEX = {
     ],
     "అటువంటిదేమీ": [
      4280,
-     "అంత బ్యాడ్‌గా ఎందుకు చూస్తారు మందుని మీరు? అదేదో బ్యాస్ట్‌లాగా. బంగారంగా తీసుకోండి. తీసుకో"
+     "అంత బ్యాడ్‌గా ఎందుకు చూస్తారు మందుని మీరు? అదేదో బ్యాన్డ్‌లాగా. బంగారంగా తీసుకోండి. తీసుకో"
     ],
     "రోడ్డు": [
      2870,
