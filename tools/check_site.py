@@ -30,6 +30,15 @@ Checks (working tree):
      Rigopoulos lesson; devotees dropped again until 2026-12-17).
  10. whats-new.js ?v= agrees across every page that loads it
      (the What's New page served stale entries, 2026-12-17).
+ 11. Batch B performance guards (2026-12-17): /books/ must not eagerly
+     <script src> the 12 MB passage index or book-pages (shelf renders
+     from sailib-book-meta.js; index lazy-loads on search); home pages
+     must not eagerly load search/digest/known-words/today/devotee/
+     related data (lazy on focus/query/idle, only whats-new eager);
+     photo thumbs must stay <=200 KB (embedded-ICC regression) and the
+     timeline grid atlas <=1.5 MB; every JS reference (script src or
+     loadAssetScript) must carry a ?v= so Cloudflare long-cache rules
+     stay safe.
 
 With --served: also fetch the key live pages, syntax-check their inline
 scripts as served, and assert each page's load-bearing markers exist
@@ -232,7 +241,7 @@ def check_digest_parity():
 
 SERVED_PAGES = {
     "/": ["sailib-digest-items.js"],
-    "/books/": ["sailib-book-index.js", 'id="shelfGrid"'],
+    "/books/": ["sailib-book-meta.js", "sailib-book-index.js", 'id="shelfGrid"'],
     "/books/read/": ["readable-books.js"],
     "/digests/": [],
     "/music/": [],
@@ -259,6 +268,54 @@ def check_served():
                 node_check(script, f"served {path} inline script #{i}")
 
 
+def check_performance_guards():
+    books = open(os.path.join(BASE, "books", "index.html"),
+                 encoding="utf-8", errors="replace").read()
+    for asset in ("sailib-book-index.js", "book-pages.js"):
+        if re.search(r'<script[^>]+src="[^"]*' + re.escape(asset), books):
+            fail(f"books/index.html eagerly loads {asset} -- it must "
+                 "lazy-load on search focus/query (Batch B)")
+    if "sailib-book-meta.js" not in books:
+        fail("books/index.html must load sailib-book-meta.js for the shelf")
+    lazy_home = ("sailib-search-index.js", "known-words.js",
+                 "sailib-digest-items.js", "today-history-data.js",
+                 "sailib-devotee-items.js", "related-map.js")
+    for page in ("index.html", "home/index.html"):
+        html = open(os.path.join(BASE, page), encoding="utf-8",
+                    errors="replace").read()
+        for asset in lazy_home:
+            if re.search(r'<script[^>]+src="[^"]*' + re.escape(asset), html):
+                fail(f"{page} eagerly loads {asset} -- home search data "
+                     "must lazy-load (Batch B)")
+            if asset not in html:
+                fail(f"{page} lost its lazy reference to {asset}")
+    for rel in ("assets/photos", "photos/assets/photos"):
+        d = os.path.join(BASE, rel)
+        if not os.path.isdir(d):
+            continue
+        for fn in sorted(os.listdir(d)):
+            full = os.path.join(d, fn)
+            if fn.endswith(".jpg") and os.path.getsize(full) > 200_000:
+                fail(f"{rel}/{fn} is {os.path.getsize(full)//1024} KB "
+                     "(>200 KB thumb -- embedded ICC profile? Batch B)")
+    atlas = os.path.join(BASE, "photos", "assets", "timeline-atlas.webp")
+    if os.path.exists(atlas) and os.path.getsize(atlas) > 1_500_000:
+        fail(f"photos timeline grid atlas is "
+             f"{os.path.getsize(atlas)//1024} KB (>1.5 MB; full-res "
+             "belongs in timeline-atlas-full.webp for the lightbox)")
+    for path in html_files():
+        html = open(path, encoding="utf-8", errors="replace").read()
+        rel = os.path.relpath(path, BASE)
+        for ref in re.findall(r'<script[^>]+src="([^"]+\.js[^"]*)"', html):
+            if "?v" not in ref and not ref.startswith(("http://", "https://", "//")):
+                fail(f"{rel}: unversioned script {ref!r} -- add ?v= so "
+                     "Cloudflare long-cache rules stay safe (Batch B)")
+        for ref in re.findall(r'loadAssetScript\("([^"]+\.js[^"]*)"\)', html):
+            if "?v" not in ref:
+                fail(f"{rel}: unversioned lazy script {ref!r} -- add ?v= "
+                     "(Batch B)")
+
+
 def main():
     pages = html_files()
     print(f"checking {len(pages)} html pages + assets ...")
@@ -271,6 +328,7 @@ def main():
     check_growth()
     check_digest_parity()
     check_digest_topic_jumps()
+    check_performance_guards()
     if "--served" in sys.argv:
         check_served()
     print(f"\n{len(FAILURES)} failure(s), {len(WARNINGS)} warning(s)")

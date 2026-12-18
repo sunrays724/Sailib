@@ -843,7 +843,7 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
 
   <header class="masthead">
     <a class="medallion-home" href="/biography/" target="_blank" rel="noopener" title="Sri Babuji — In His Own Words" aria-label="Sri Babuji — In His Own Words">
-      <img class="oval" src="assets/guruji-baba-oval.jpg?v202610110620" alt="Sri Babuji seated with a white murti of Sai Baba, a framed portrait of Baba behind him">
+      <picture><source srcset="assets/guruji-baba-oval.webp" type="image/webp"><img class="oval" src="assets/guruji-baba-oval.jpg?v202610110620" width="300" height="349" alt="Sri Babuji seated with a white murti of Sai Baba, a framed portrait of Baba behind him"></picture>
     </a>
     <div class="headtext">
       <h1><a class="home-title" id="homeTitle" href="#" title="Back to search">SaiLib</a> – Drench in Sri Babuji's Uchhishta</h1>
@@ -900,7 +900,7 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
   <section class="aradhana-banner" id="aradhanaBanner" aria-label="Sri Babuji's Aradhana — Festival of Grace">
     <div class="aradhana-link">
       <a href="https://www.youtube.com/@SriSainathuniSarathBabuji" target="_blank" rel="noopener">
-        <img src="assets/aradhana-2026.jpg?v20261109" alt="Sri Babuji's Aradhana, Festival of Grace, 10–17 November 2026 — join the celebrations at Saipatham, Shirdi or on the Sri Babuji channel on YouTube">
+        <picture><source srcset="assets/aradhana-2026.webp" type="image/webp"><img src="assets/aradhana-2026.jpg?v20261109" width="680" height="490" alt="Sri Babuji's Aradhana, Festival of Grace, 10–17 November 2026 — join the celebrations at Saipatham, Shirdi or on the Sri Babuji channel on YouTube"></picture>
       </a>
       <span class="aradhana-copy">
         <span class="aradhana-eyebrow">10 – 17 November 2026</span>
@@ -929,14 +929,14 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
       </div>
       <article class="history-bubble baba" id="historyBabaCard">
         <button class="history-card-main" type="button" data-history-kind="baba" aria-expanded="false" aria-controls="historyDetail">
-          <img class="history-icon" src="assets/baba-face-card.jpg?v202610110620" alt="Sai Baba">
+          <picture><source srcset="assets/baba-face-card.webp" type="image/webp"><img class="history-icon" src="assets/baba-face-card.jpg?v202610110620" width="102" height="128" alt="Sai Baba"></picture>
           <span class="history-copy"><span class="history-name">Baba</span><span class="history-teaser" id="historyBabaTeaser"></span></span>
           <span class="history-more" aria-hidden="true">›</span>
         </button>
       </article>
       <article class="history-bubble guruji" id="historyGurujiCard">
         <button class="history-card-main" type="button" data-history-kind="guruji" aria-expanded="false" aria-controls="historyDetail">
-          <img class="history-icon" src="assets/guruji-portrait.jpg?v202610110620" alt="Sri Babuji">
+          <picture><source srcset="assets/guruji-portrait.webp" type="image/webp"><img class="history-icon" src="assets/guruji-portrait.jpg?v202610110620" width="102" height="110" alt="Sri Babuji"></picture>
           <span class="history-copy"><span class="history-name">Sri Babuji</span><span class="history-teaser" id="historyGurujiTeaser"></span></span>
           <span class="history-more" aria-hidden="true">›</span>
         </button>
@@ -1036,15 +1036,20 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
      longer available" callout and presents the summary, topics
      and timestamps as plain text instead of watch links.
      ============================================================ -->
-<script src="assets/related-map.js?v202610110620"></script>
-<script src="assets/known-words.js?v202610110620"></script>
-<script src="assets/sailib-search-index.js?v202612150812"></script>
-<script src="assets/sailib-digest-items.js?v202612161259"></script>
-<script src="assets/sailib-devotee-items.js?v202611262258"></script>
-<script src="assets/today-history-data.js?v202611020719"></script>
+<!-- Batch B (2026-12-17): search data lazy-loads on search focus /
+     first query via loadAssetScript (search index, known-words,
+     digest-items, devotee-items, related-map); today-history loads
+     on idle for the Today card. Only the tiny What's New list is
+     eager. Keep the ?v= values in the lazy URLs in sync across
+     index.html, home/index.html (sync_home.py) and home_split. -->
 <script src="assets/whats-new.js?v202612161259"></script>
 <script>
 var SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || null;
+/* Placeholders until the lazy data files land; known-words.js and
+   related-map.js declare these same globals, so loading them later
+   simply replaces the empty objects. */
+var KNOWN_WORDS = {};
+var RELATED_MAP = {};
 
 var DATA = SEARCH_INDEX || { meta: { video_count: 0, generated_at: "", channel: "Sri Babuji", channel_url: "" }, videos: [] };
 /* the index covers two channels: "Sri Babuji" (meta.channel_url above)
@@ -1288,10 +1293,10 @@ function preparePhotoIndex(){
 function ensurePhotoIndex(){
   if(photoIndexPrepared) return Promise.resolve(PHOTO_INDEX);
   return Promise.all([
-    loadAssetScript("assets/sailib-photo-index.js"),
-    loadAssetScript("photos/assets/rose-petals-data.js"),
-    loadAssetScript("assets/sailib-devotee-photos.js"),
-    loadAssetScript("photos/assets/photo-scene-tags.js")
+    loadAssetScript("assets/sailib-photo-index.js?v202610110620"),
+    loadAssetScript("photos/assets/rose-petals-data.js?v202610110620"),
+    loadAssetScript("assets/sailib-devotee-photos.js?v202610121430"),
+    loadAssetScript("photos/assets/photo-scene-tags.js?v202610122030")
   ]).then(function(){
     preparePhotoIndex();
     return PHOTO_INDEX;
@@ -1454,11 +1459,38 @@ function prepareSearchIndex(){
   searchIndexPrepared = true;
 }
 function ensureSearchIndex(){
-  SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || SEARCH_INDEX;
-  if(!SEARCH_INDEX || !SEARCH_INDEX.meta || !Array.isArray(SEARCH_INDEX.videos))
-    return Promise.reject(new Error('search index is incomplete'));
-  prepareSearchIndex();
-  return Promise.resolve(SEARCH_INDEX);
+  if(searchIndexPrepared) return Promise.resolve(SEARCH_INDEX);
+  return Promise.all([
+    loadAssetScript("assets/sailib-search-index.js?v202612150812"),
+    loadAssetScript("assets/known-words.js?v202610110620")
+  ]).then(function(){
+    SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || SEARCH_INDEX;
+    if(!SEARCH_INDEX || !SEARCH_INDEX.meta || !Array.isArray(SEARCH_INDEX.videos))
+      throw new Error('search index is incomplete');
+    window.KNOWN_WORDS_LOADED = true;
+    prepareSearchIndex();
+    return SEARCH_INDEX;
+  });
+}
+function ensureDigestItems(){
+  if(window.SAILIB_DIGEST_ITEMS) return Promise.resolve();
+  return loadAssetScript("assets/sailib-digest-items.js?v202612161259");
+}
+function ensureDevoteeItems(){
+  if(window.SAILIB_DEVOTEE_ITEMS) return Promise.resolve();
+  return loadAssetScript("assets/sailib-devotee-items.js?v202611262258");
+}
+function ensureRelatedMap(){
+  if(window.RELATED_MAP_LOADED) return Promise.resolve();
+  return loadAssetScript("assets/related-map.js?v202610110620").then(function(){
+    window.RELATED_MAP_LOADED = true;
+  });
+}
+function ensureKnownWords(){
+  if(window.KNOWN_WORDS_LOADED) return Promise.resolve();
+  return loadAssetScript("assets/known-words.js?v202610110620").then(function(){
+    window.KNOWN_WORDS_LOADED = true;
+  });
 }
 
 /* ---------- helpers ---------- */
@@ -3175,16 +3207,21 @@ function runSearch(){
   if(hasQuery){
     var loads = [], labels = [];
     var wantVideos = sourceVideos.checked, wantMusic = sourceMusic.checked,
-        wantBooks = sourceBooks.checked, wantPhotos = sourcePhotos.checked;
+        wantBooks = sourceBooks.checked, wantPhotos = sourcePhotos.checked,
+        wantDigests = sourceDigests.checked, wantDevotees = sourceDevotees.checked;
     if((wantVideos || wantMusic) && !searchIndexPrepared){ loads.push(ensureSearchIndex()); labels.push(wantMusic && !wantVideos ? "music" : "videos"); }
+    if(wantDigests && !window.SAILIB_DIGEST_ITEMS){ loads.push(ensureDigestItems()); labels.push("digests"); }
+    if(wantDevotees && !window.SAILIB_DEVOTEE_ITEMS){ loads.push(ensureDevoteeItems()); labels.push("devotees"); }
     if(wantBooks && !bookIndexPrepared){ loads.push(ensureBookIndex()); labels.push("books"); }
+    if(wantBooks && !window.KNOWN_WORDS_LOADED && !searchIndexPrepared) loads.push(ensureKnownWords());
     if(wantPhotos && !photoIndexPrepared){ loads.push(ensurePhotoIndex()); labels.push("photos"); }
+    if(!window.RELATED_MAP_LOADED) loads.push(ensureRelatedMap());
     if(loads.length){
       setSourceLoadStatus(labels, false);
       showIndexLoadState("Loading " + labels.join(" and ") + "…", false);
       Promise.all(loads).then(function(){
         setSourceLoadStatus([], false);
-        if(q.value === raw && sourceVideos.checked === wantVideos && sourceMusic.checked === wantMusic && sourceBooks.checked === wantBooks && sourcePhotos.checked === wantPhotos) runSearch();
+        if(q.value === raw && sourceVideos.checked === wantVideos && sourceMusic.checked === wantMusic && sourceBooks.checked === wantBooks && sourcePhotos.checked === wantPhotos && sourceDigests.checked === wantDigests && sourceDevotees.checked === wantDevotees) runSearch();
       }).catch(function(){
         setSourceLoadStatus(labels, true);
         if(q.value === raw) showIndexLoadState("Couldn't load the selected sources — check your connection and try again.", true);
@@ -3444,6 +3481,15 @@ function finishSearch(){
   q.blur();
   scrollToResults();
 }
+/* Warm the search data when the reader reaches for the search box,
+   so the first query rarely waits. Books/photos keep loading only
+   on an actual query (the book index is 12 MB). */
+q.addEventListener("focus", function(){
+  if(sourceVideos.checked || sourceMusic.checked) ensureSearchIndex().catch(function(){});
+  if(sourceDigests.checked) ensureDigestItems().catch(function(){});
+  if(sourceDevotees.checked) ensureDevoteeItems().catch(function(){});
+  ensureRelatedMap().catch(function(){});
+});
 q.addEventListener("input", function(){
   updateClearSearch();
   clearTimeout(deb);
@@ -3813,7 +3859,7 @@ function renderQuizCard(item, index){
 }
 function loadQuizBank(){
   if(Array.isArray(QUIZ_BANK) && QUIZ_BANK.length >= 100) return Promise.resolve(QUIZ_BANK);
-  return loadAssetScript("assets/sailib-quiz-bank.js").then(function(){
+  return loadAssetScript("assets/sailib-quiz-bank.js?v202612140000").then(function(){
     QUIZ_BANK = window.SAILIB_QUIZ_BANK || null;
     if(!Array.isArray(QUIZ_BANK) || QUIZ_BANK.length < 100)
       throw new Error("quiz bank is incomplete");
@@ -3961,7 +4007,18 @@ quizList.addEventListener('click', function(e){
 
 /* ---------- Today in history ---------- */
 (function(){
+  /* Batch B: the year of history data lazy-loads on idle (or on first
+     tap of a bubble); teasers fill in when it lands. */
   var data = window.SAILIB_TODAY_HISTORY || {baba:{},guruji:{}};
+  var todayLoaded = !!window.SAILIB_TODAY_HISTORY;
+  function ensureTodayHistory(){
+    if(todayLoaded) return Promise.resolve();
+    return loadAssetScript("assets/today-history-data.js?v202611020719").then(function(){
+      data = window.SAILIB_TODAY_HISTORY || data;
+      todayLoaded = true;
+      renderTeasers();
+    });
+  }
   var now = new Date();
   var key = String(now.getMonth()+1).padStart(2,"0") + "-" + String(now.getDate()).padStart(2,"0");
   var dateLabel = now.toLocaleDateString("en-US", {month:"short",day:"numeric"});
@@ -3983,14 +4040,21 @@ quizList.addEventListener('click', function(e){
     if(!items.length) return "No events recorded for today";
     return (items.length > 1 ? items.length + " events · " : "") + items[0].title;
   }
-  document.getElementById("historyBabaTeaser").textContent = teaser("baba");
-  document.getElementById("historyGurujiTeaser").textContent = teaser("guruji");
-  /* Highlight bubbles with events */
-  ["baba", "guruji"].forEach(function(kind){
-    var items = itemsFor(kind);
-    var card = document.getElementById(kind === "baba" ? "historyBabaCard" : "historyGurujiCard");
-    if(card && items.length) card.classList.add("has-event");
-  });
+  function renderTeasers(){
+    document.getElementById("historyBabaTeaser").textContent = teaser("baba");
+    document.getElementById("historyGurujiTeaser").textContent = teaser("guruji");
+    /* Highlight bubbles with events */
+    ["baba", "guruji"].forEach(function(kind){
+      var items = itemsFor(kind);
+      var card = document.getElementById(kind === "baba" ? "historyBabaCard" : "historyGurujiCard");
+      if(card && items.length) card.classList.add("has-event");
+    });
+  }
+  if(todayLoaded) renderTeasers();
+  else if("requestIdleCallback" in window)
+    requestIdleCallback(function(){ ensureTodayHistory().catch(function(){}); }, {timeout: 3000});
+  else
+    setTimeout(function(){ ensureTodayHistory().catch(function(){}); }, 1200);
 
   /* What's New callout — most recent updates, always visible */
   (function(){
@@ -4054,7 +4118,12 @@ quizList.addEventListener('click', function(e){
     detail.classList.remove("hidden");
   }
   document.querySelectorAll("[data-history-kind]").forEach(function(button){
-    button.addEventListener("click", function(){ renderDetail(button.getAttribute("data-history-kind")); });
+    button.addEventListener("click", function(){
+      var kind = button.getAttribute("data-history-kind");
+      if(todayLoaded){ renderDetail(kind); return; }
+      ensureTodayHistory().then(function(){ renderDetail(kind); })
+        .catch(function(){ renderDetail(kind); });
+    });
   });
   detail.addEventListener("click", function(e){
     if(e.target.closest("[data-history-close]")) closeDetail(true);
@@ -4107,9 +4176,10 @@ window.addEventListener("popstate", function(){
   if(parseSearchParams()) applySearchParams();
 });
 var restoredSearch = applySearchParams();
-ensureSearchIndex().catch(function(){
-  if(!restoredSearch) metaLine.innerHTML = 'Couldn\'t load the video index. <button type="button" class="chip" data-meta-index-retry>Retry</button>';
-});
+/* The video index lazy-loads on search focus/query; until then the
+   footer carries a plain line instead of index counts. */
+if(!restoredSearch && !searchIndexPrepared)
+  metaLine.textContent = "Sri Babuji's satsangs, digests, books, photos, music and devotees — searchable in one place.";
 metaLine.addEventListener("click", function(e){
   if(!e.target.closest("[data-meta-index-retry]")) return;
   metaLine.textContent = "Loading video index…";

@@ -233,7 +233,7 @@ mark{padding:.02em .12em;border-radius:3px;background:var(--mark);color:inherit}
 
   <header class="masthead">
     <div class="hero-head">
-      <img class="hero-art" src="assets/oval-portrait.jpg" alt="Sri Babuji in white seated in a boat under the moonlit sky with Sai Baba" width="156" height="180">
+      <picture><source srcset="assets/oval-portrait.webp" type="image/webp"><img class="hero-art" src="assets/oval-portrait.jpg" alt="Sri Babuji in white seated in a boat under the moonlit sky with Sai Baba" width="156" height="180"></picture>
       <div class="hero-text">
         <h1>Sri Babuji Photos</h1>
         <p class="subtitle">Search 334 photos from Sri Babuji's Flickr photostream, 47 devotee portraits, 96 timeline entries, and 25 Rose Petals photos. Type a word, or an exact phrase in quotes.</p>
@@ -733,6 +733,9 @@ mark{padding:.02em .12em;border-radius:3px;background:var(--mark);color:inherit}
     timelineLightboxImage.style.setProperty('--atlas-x',trigger.getAttribute('data-atlas-x')||'0%');
     timelineLightboxImage.style.setProperty('--atlas-y',trigger.getAttribute('data-atlas-y')||'0%');
     timelineLightboxImage.setAttribute('aria-label',trigger.getAttribute('data-alt')||'');
+    /* Grid uses the half-size atlas; the enlarged view swaps in the
+       full-resolution atlas, downloaded only on first open. */
+    timelineLightboxImage.style.backgroundImage='url("assets/timeline-atlas-full.webp")';
     timelineLightbox.hidden=false;
     document.body.classList.add('lightbox-open');
     timelineLightboxClose.focus();

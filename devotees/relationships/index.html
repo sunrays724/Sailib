@@ -51,7 +51,7 @@ footer{width:min(100% - 24px,980px);margin:0 auto;padding:18px 0 28px;border-top
 <svg id="graph" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="Devotee relationship graph" style="width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:14px"></svg>
 <div id="panel" class="note" style="margin-top:14px">Click a devotee in the graph to see their connections.</div>
 <p class="src">All 18 relationships are stated in a source — none are inferred. Sources are cited on each devotee's page.</p></main>
-<script src="../assets/sailib-devotees.js"></script>
+<script src="../assets/sailib-devotees.js?v202611250741"></script>
 <script>
 var nodes = window.SAILIB_DEVOTEES.map(function(d){ return {id:d.id, name:d.name, photo:d.photo, grey:false, x:Math.random()*860+50, y:Math.random()*540+50, vx:0, vy:0}; });
 window.SAILIB_DEVOTEE_GREY_NODES.forEach(function(g){ nodes.push({id:g.id, name:g.name, note:g.note, grey:true, x:Math.random()*860+50, y:Math.random()*540+50, vx:0, vy:0}); });
