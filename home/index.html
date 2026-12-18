@@ -1461,7 +1461,7 @@ function prepareSearchIndex(){
 function ensureSearchIndex(){
   if(searchIndexPrepared) return Promise.resolve(SEARCH_INDEX);
   return Promise.all([
-    loadAssetScript("/assets/sailib-search-index.js?v202612172100"),
+    loadAssetScript("/assets/sailib-search-index.js?v202612180800"),
     loadAssetScript("/assets/known-words.js?v202610110620")
   ]).then(function(){
     SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || SEARCH_INDEX;
