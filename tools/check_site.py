@@ -316,6 +316,44 @@ def check_performance_guards():
                      "(Batch B)")
 
 
+def check_img_dimensions():
+    # width/height attributes map to CSS width/height hints: if a class
+    # sets width in CSS but never height, the height attribute sticks as
+    # a fixed pixel height and the image renders elongated (home oval,
+    # 2026-12-18, Batch B dimensions). Require height in CSS (auto or
+    # explicit) whenever a class-sized img carries dimension attributes.
+    for path in html_files():
+        html = open(path, encoding="utf-8", errors="replace").read()
+        rel = os.path.relpath(path, BASE)
+        css = "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", html, re.S))
+        class_decls = {}
+        for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+            for cls in re.findall(r"\.([A-Za-z0-9_-]+)", selector):
+                class_decls.setdefault(cls, []).append(body)
+        for tag in re.findall(r"<img[^>]*>", html):
+            if not re.search(r'\bwidth="\d+"', tag):
+                continue
+            if not re.search(r'\bheight="\d+"', tag):
+                continue
+            style = re.search(r'style="([^"]*)"', tag)
+            if style and re.search(r"(?<![-\w])height\s*:", style.group(1)):
+                continue
+            cls_attr = re.search(r'class="([^"]+)"', tag)
+            if not cls_attr:
+                continue
+            for cls in cls_attr.group(1).split():
+                bodies = class_decls.get(cls, [])
+                sets_width = any(
+                    re.search(r"(?<![-\w])width\s*:", b) for b in bodies)
+                sets_height = any(
+                    re.search(r"(?<![-\w])height\s*:", b) for b in bodies)
+                if sets_width and not sets_height:
+                    fail(f"{rel}: img.{cls} has width/height attributes "
+                         f"and CSS width but no CSS height -- height "
+                         f"attribute will stick and elongate the image; "
+                         f"add height:auto (or explicit height) to .{cls}")
+
+
 def main():
     pages = html_files()
     print(f"checking {len(pages)} html pages + assets ...")
@@ -329,6 +367,7 @@ def main():
     check_digest_parity()
     check_digest_topic_jumps()
     check_performance_guards()
+    check_img_dimensions()
     if "--served" in sys.argv:
         check_served()
     print(f"\n{len(FAILURES)} failure(s), {len(WARNINGS)} warning(s)")
