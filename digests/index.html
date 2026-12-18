@@ -299,6 +299,18 @@
   .lang-tab.on{background:var(--accent); color:#fff}
   .lang-pane{display:none}
   .lang-pane.on{display:block}
+  /* ---- screen-read prototype: slide screenshots beside the text ---- */
+  .lang-tabs{flex-wrap:wrap}
+  .para-links{white-space:nowrap; margin-left:6px}
+  .para-icon{display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; margin-left:4px; padding:0; border:1px solid var(--line); border-radius:999px; background:var(--accent-soft); color:var(--accent-ink); font-size:.82rem; line-height:1; text-decoration:none; cursor:pointer; vertical-align:middle}
+  .para-icon:hover{border-color:var(--accent)}
+  .sr-topic{margin:26px 0 12px}
+  .sr-fig{margin:0 0 18px; scroll-margin-top:14px}
+  .sr-fig > a{display:block}
+  .sr-fig img{display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow)}
+  .sr-fig figcaption{display:flex; justify-content:space-between; gap:10px; margin-top:6px; color:var(--muted); font-size:.88rem; font-variant-numeric:tabular-nums}
+  .sr-fig figcaption a{color:var(--accent-ink); font-weight:700; text-decoration:none}
+  .sr-fig.flash img{outline:3px solid var(--accent); outline-offset:2px}
   /* ---- quick-jump pill nav + interactive quiz (weekly satsang template) ---- */
   .jump-nav{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 4px}
   .jump-nav a{display:inline-block; padding:7px 16px; border-radius:999px; background:var(--card);
@@ -27510,7 +27522,7 @@ DIGESTS.readalongs = [
    "time": "1:20:20",
    "seconds": 4820,
    "title": "“If we want something, what to do to get it is to call Baba?”",
-   "html": "<p><strong>Devotee:</strong> “Guruji, if we want something, what to do to get it is to call Baba?”</p><p>“If at all you want that thing completely, why you are not going to do it?”</p><p>“Obviously I don't want it completely.”</p><p>“If you want to do it, you should be able to do anything. Nothing of our likes and dislkes.”</p><p>“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”</p><p>“They should, but it doesn't happen instantly.”</p><p>“Instantly it won't, it need not. Gradually do it. That is love. Where our individuality, our individual decisions, our likes and dislikes, shouldn't be there.”</p><p>“these things shouldn't be there. Many things, when I was with my guru,”</p><p>“which actually I didn't like it – he also knew it – that I wasn't at anytime, in anyway connected to these things.”</p><p>“Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage.”</p><p>“That's all. When it comes, there is no question of our likes and dislikes. Simply because I love him.”</p><p>“Not that because he is my guru or he asked me to follow the instructions whether I like it or not. Nothing.”</p><p>“As I told you, our relationship was not like that. I loved him so much and he loved me so much.”</p><p>“Simply he asked and I did, there is no question.”</p>",
+   "html": "<p><strong>Devotee:</strong> “Guruji, if we want something, what to do to get it is to call Baba?”</p><p>“If at all you want that thing completely, why you are not going to do it?”</p><p>“Obviously I don't want it completely.”</p><p>“If you want to do it, you should be able to do anything. Nothing of our likes and dislikes.”</p><p>“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”</p><p>“They should, but it doesn't happen instantly.”</p><p>“Instantly it won't, it need not. Gradually do it. That is love. Where our individuality, our individual decisions, our likes and dislikes, shouldn't be there.”</p><p>“these things shouldn't be there. Many things, when I was with my guru,”</p><p>“which actually I didn't like it – he also knew it – that I wasn't at anytime, in anyway connected to these things.”</p><p>“Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage.”</p><p>“That's all. When it comes, there is no question of our likes and dislikes. Simply because I love him.”</p><p>“Not that because he is my guru or he asked me to follow the instructions whether I like it or not. Nothing.”</p><p>“As I told you, our relationship was not like that. I loved him so much and he loved me so much.”</p><p>“Simply he asked and I did, there is no question.”</p>",
    "clipTitle": "In love, likes & dislikes dissolve",
    "clipOriginal": "English"
   },
@@ -27687,7 +27699,7 @@ DIGESTS.readalongs = [
    "time": "1:20:20",
    "seconds": 4820,
    "title": "“If we want something, what to do to get it is to call Baba?”",
-   "html": "<p><strong>Devotee:</strong> “Guruji, if we want something, what to do to get it is to call Baba?”</p><p>“If at all you want that thing completely, why you are not going to do it?”</p><p>“Obviously I don't want it completely.”</p><p>“If you want to do it, you should be able to do anything. Nothing of our likes and dislkes.”</p><p>“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”</p><p>“They should, but it doesn't happen instantly.”</p><p>“Instantly it won't, it need not. Gradually do it. That is love. Where our individuality, our individual decisions, our likes and dislikes, shouldn't be there.”</p><p>“these things shouldn't be there. Many things, when I was with my guru,”</p><p>“which actually I didn't like it – he also knew it – that I wasn't at anytime, in anyway connected to these things.”</p><p>“Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage.”</p><p>“That's all. When it comes, there is no question of our likes and dislikes. Simply because I love him.”</p><p>“Not that because he is my guru or he asked me to follow the instructions whether I like it or not. Nothing.”</p><p>“As I told you, our relationship was not like that. I loved him so much and he loved me so much.”</p><p>“Simply he asked and I did, there is no question.”</p>",
+   "html": "<p><strong>Devotee:</strong> “Guruji, if we want something, what to do to get it is to call Baba?”</p><p>“If at all you want that thing completely, why you are not going to do it?”</p><p>“Obviously I don't want it completely.”</p><p>“If you want to do it, you should be able to do anything. Nothing of our likes and dislikes.”</p><p>“If you love it so much, in the face of it, everything, all our likes and dislikes, they should wither away.”</p><p>“They should, but it doesn't happen instantly.”</p><p>“Instantly it won't, it need not. Gradually do it. That is love. Where our individuality, our individual decisions, our likes and dislikes, shouldn't be there.”</p><p>“these things shouldn't be there. Many things, when I was with my guru,”</p><p>“which actually I didn't like it – he also knew it – that I wasn't at anytime, in anyway connected to these things.”</p><p>“Sometimes he asked me, to go there, do this and do that, and do this. I did it – Including my marriage.”</p><p>“That's all. When it comes, there is no question of our likes and dislikes. Simply because I love him.”</p><p>“Not that because he is my guru or he asked me to follow the instructions whether I like it or not. Nothing.”</p><p>“As I told you, our relationship was not like that. I loved him so much and he loved me so much.”</p><p>“Simply he asked and I did, there is no question.”</p>",
    "clipTitle": "In love, likes & dislikes dissolve",
    "clipOriginal": "English"
   },
@@ -27729,7 +27741,8 @@ DIGESTS.readalongs = [
   "orig",
   "en",
   "te"
- ]
+ ],
+ "screenRead": {"dir": "assets/screen-read/dec-17-2026/", "slides": [{"sec": 1, "p": 0, "s": 4820, "img": "s4820.webp"}, {"sec": 1, "p": 1, "s": 4830, "img": "s4830.webp"}, {"sec": 1, "p": 2, "s": 4836, "img": "s4836.webp"}, {"sec": 1, "p": 3, "s": 4840, "img": "s4840.webp"}, {"sec": 1, "p": 4, "s": 4844, "img": "s4844.webp"}, {"sec": 1, "p": 5, "s": 4850, "img": "s4850.webp"}, {"sec": 1, "p": 6, "s": 4857, "img": "s4857.webp"}, {"sec": 1, "p": 7, "s": 4860, "img": "s4860.webp"}, {"sec": 1, "p": 8, "s": 4870, "img": "s4870.webp"}, {"sec": 1, "p": 9, "s": 4880, "img": "s4880.webp"}, {"sec": 1, "p": 10, "s": 4890, "img": "s4890.webp"}, {"sec": 1, "p": 11, "s": 4900, "img": "s4900.webp"}, {"sec": 1, "p": 12, "s": 4910, "img": "s4910.webp"}, {"sec": 1, "p": 13, "s": 4920, "img": "s4920.webp"}, {"sec": 1, "p": 14, "s": 4930, "img": "s4930.webp"}, {"sec": 2, "p": 1, "s": 4950, "img": "s4950.webp"}, {"sec": 2, "p": 2, "s": 4960, "img": "s4960.webp"}, {"sec": 2, "p": 3, "s": 4970, "img": "s4970.webp"}, {"sec": 2, "p": 4, "s": 4980, "img": "s4980.webp"}, {"sec": 2, "p": 5, "s": 4990, "img": "s4990.webp"}, {"sec": 2, "p": 6, "s": 5000, "img": "s5000.webp"}, {"sec": 2, "p": 7, "s": 5010, "img": "s5010.webp"}, {"sec": 2, "p": 8, "s": 5040, "img": "s5040.webp"}, {"sec": 2, "p": 9, "s": 5050, "img": "s5050.webp"}, {"sec": 2, "p": 10, "s": 5060, "img": "s5060.webp"}, {"sec": 2, "p": 11, "s": 5070, "img": "s5070.webp"}, {"sec": 3, "p": 1, "s": 5090, "img": "s5090.webp"}, {"sec": 3, "p": 2, "s": 5100, "img": "s5100.webp"}, {"sec": 3, "p": 3, "s": 5120, "img": "s5120.webp"}, {"sec": 3, "p": 4, "s": 5130, "img": "s5130.webp"}, {"sec": 3, "p": 5, "s": 5160, "img": "s5160.webp"}, {"sec": 3, "p": 6, "s": 5170, "img": "s5170.webp"}, {"sec": 3, "p": 7, "s": 5210, "img": "s5210.webp"}, {"sec": 3, "p": 8, "s": 5220, "img": "s5220.webp"}, {"sec": 3, "p": 9, "s": 5230, "img": "s5230.webp"}, {"sec": 3, "p": 10, "s": 5250, "img": "s5250.webp"}, {"sec": 3, "p": 11, "s": 5270, "img": "s5270.webp"}, {"sec": 3, "p": 12, "s": 5290, "img": "s5290.webp"}, {"sec": 3, "p": 13, "s": 5300, "img": "s5300.webp"}, {"sec": 3, "p": 14, "s": 5310, "img": "s5310.webp"}, {"sec": 3, "p": 15, "s": 5320, "img": "s5320.webp"}, {"sec": 3, "p": 16, "s": 5330, "img": "s5330.webp"}, {"sec": 3, "p": 17, "s": 5340, "img": "s5340.webp"}, {"sec": 3, "p": 18, "s": 5345, "img": "s5345.webp"}, {"sec": 3, "p": 19, "s": 5350, "img": "s5350.webp"}, {"sec": 3, "p": 20, "s": 5370, "img": "s5370.webp"}, {"sec": 3, "p": 21, "s": 5380, "img": "s5380.webp"}, {"sec": 3, "p": 22, "s": 5390, "img": "s5390.webp"}, {"sec": 3, "p": 23, "s": 5420, "img": "s5420.webp"}, {"sec": 3, "p": 24, "s": 5440, "img": "s5440.webp"}, {"sec": 3, "p": 25, "s": 5450, "img": "s5450.webp"}, {"sec": 3, "p": 26, "s": 5490, "img": "s5490.webp"}, {"sec": 3, "p": 27, "s": 5520, "img": "s5520.webp"}, {"sec": 3, "p": 28, "s": 5530, "img": "s5530.webp"}, {"sec": 4, "p": 1, "s": 5570, "img": "s5570.webp"}, {"sec": 4, "p": 2, "s": 5590, "img": "s5590.webp"}, {"sec": 4, "p": 3, "s": 5600, "img": "s5600.webp"}, {"sec": 4, "p": 4, "s": 5620, "img": "s5620.webp"}, {"sec": 5, "p": 1, "s": 5630, "img": "s5630.webp"}, {"sec": 5, "p": 2, "s": 5650, "img": "s5650.webp"}]}
 },
         {
          "name": "November 15, 2025 — Sri Babuji's Aradhana Day 6, Evening Satsang (Telugu extract)",
@@ -122198,7 +122211,8 @@ function fallbackDigestCopy(text){
    a shared section link must open that pane before scrolling. */
 function langOfAnchor(sectionAnchor){
   if (!sectionAnchor) return "";
-  var m = /^(?:pt|clip|dsummary|dkeypoints|dtranscript)-(orig|te|hi|bn)(?:-\d+)?$/.exec(sectionAnchor);
+  if (/^sr-\d+$/.test(sectionAnchor)) return "screen";
+  var m = /^(?:pt|clip|dsummary|dkeypoints|dtranscript)-(orig|te|hi|bn|screen)(?:-\d+)?$/.exec(sectionAnchor);
   return m ? m[1] : "";
 }
 function activateLangTab(lang){
@@ -122307,7 +122321,8 @@ var READALONG_LANGS = {
   orig: {label:"Original", toc:"Contents", summaryTitle:"", transcriptTitle:"Original — as spoken, no translation", transcriptSub:"Mixed language exactly as in the original audio, clip by clip.", keyTitle:""},
   te: {label:"తెలుగులో", toc:"విషయసూచిక", summaryTitle:"సారాంశం (తెలుగులో)", transcriptTitle:"తెలుగులో సత్సంగం", keyTitle:"ముఖ్యాంశాలు"},
   hi: {label:"हिंदी में", toc:"विषयसूची", summaryTitle:"सारांश (हिंदी में)", transcriptTitle:"हिंदी में सत्संग", transcriptSub:"हिंदी अनुवाद — वही विभाग, वही समय।", keyTitle:"मुख्य बिंदु"},
-  bn: {label:"বাংলায়", toc:"সূচিপত্র", summaryTitle:"সারাংশ (বাংলায়)", transcriptTitle:"বাংলায় সৎসঙ্গ", transcriptSub:"বাংলা অনুবাদ — একই বিভাগ, একই সময়।", keyTitle:"মূল বিষয়গুলি"}
+  bn: {label:"বাংলায়", toc:"সূচিপত্র", summaryTitle:"সারাংশ (বাংলায়)", transcriptTitle:"বাংলায় সৎসঙ্গ", transcriptSub:"বাংলা অনুবাদ — একই বিভাগ, একই সময়।", keyTitle:"মূল বিষয়গুলি"},
+  screen: {label:"🖼 Screen Read", toc:"Contents", summaryTitle:"", transcriptTitle:"Screen Read — the slides as shown", transcriptSub:"Every discourse slide, in order. Tap a screenshot to open the video at that moment.", keyTitle:""}
 };
 function digestLangs(d){
   var langs = d.originalSections ? ["orig", "en"] : ["en"];
@@ -122316,6 +122331,7 @@ function digestLangs(d){
   if (!d.originalSections && d.originalLanguage === "Telugu" && langs.indexOf("te") !== -1) langs = ["te", "en"].concat(langs.filter(function(c){ return c !== "te" && c !== "en"; }));
   if (d.hindi || d.hindiSections || d.summaryHi) langs.push("hi");
   if (d.bengali || d.bengaliSections || d.summaryBn) langs.push("bn");
+  if (d.screenRead) langs.push("screen");
   return langs;
 }
 function langTabsHtml(d){
@@ -122323,7 +122339,7 @@ function langTabsHtml(d){
   if (langs.length < 2) return "";
   return '<nav class="lang-tabs" role="tablist" aria-label="Language">' + langs.map(function(code, i){
     var label = code === "en" ? "English" : READALONG_LANGS[code].label;
-    return '<button type="button" class="lang-tab' + (i === 0 ? ' on' : '') + '" data-lang-tab="' + code + '"' + (code === "orig" ? "" : ' lang="' + code + '"') + ' aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + label + '</button>';
+    return '<button type="button" class="lang-tab' + (i === 0 ? ' on' : '') + '" data-lang-tab="' + code + '"' + ((code === "orig" || code === "screen") ? "" : ' lang="' + code + '"') + ' aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + label + '</button>';
   }).join("") + '</nav>';
 }
 /* One translated pane for a quiz digest: contents, transcript, summary, key points.
@@ -122351,7 +122367,7 @@ function quizLangPane(d, canonical, lang){
       var href = (section.video || d.video) + '&t=' + section.seconds + 's';
       html += '<article class="point transcript-entry" id="pt-' + lang + '-' + section.n + '"><div class="transcript-head"><h3>' + esc(section.title) + relatedAsterisks(d, section.n, lang) + '</h3><span class="section-links">' +
         '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + lang + '-' + section.n) + '</span></div>' +
-        '<div class="body">' + section.html + '</div></article>';
+        '<div class="body">' + withScreenIcons(section.html, d, section.n) + '</div></article>';
     });
   }
   html += relatedLinksHtml(d, lang);
@@ -122467,6 +122483,50 @@ function clipCount(sections){
   sections.forEach(function(s){ var k = clipKey(s); if (k && !seen[k]) { seen[k] = 1; n++; } });
   return n;
 }
+
+/* ---- screen-read prototype: slide screenshots beside the text ---- */
+function srTime(s){ var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
+  return h + ":" + (m < 10 ? "0" : "") + m + ":" + (x < 10 ? "0" : "") + x; }
+function srSlides(d, secN){
+  if (!d.screenRead) return [];
+  return d.screenRead.slides.filter(function(sl){ return sl.sec === Number(secN); })
+    .sort(function(a, b){ return a.p - b.p; });
+}
+/* Small icons at the end of every paragraph: 🖼 jumps to that paragraph's
+   slide screenshot, ▶ opens YouTube at that slide. Paragraphs map 1:1 to
+   slides (p = paragraph number in the section; p 0 is the clip title). */
+function withScreenIcons(html, d, secN){
+  var slides = srSlides(d, secN).filter(function(sl){ return sl.p > 0; });
+  if (!slides.length) return html;
+  var i = 0;
+  return html.replace(/<\/p>/g, function(){
+    var sl = slides[i++];
+    if (!sl) return "</p>";
+    var t = srTime(sl.s);
+    return ' <span class="para-links">' +
+      '<button type="button" class="para-icon" data-screen-go="sr-' + sl.s + '" title="See this slide — Screen Read at ' + t + '" aria-label="See the slide screenshot at ' + t + '">🖼</button>' +
+      '<a class="para-icon" href="' + esc(d.video) + '&t=' + sl.s + 's" target="_blank" rel="noopener" title="Watch on YouTube at ' + t + '" aria-label="Watch on YouTube at ' + t + '">▶</a>' +
+      '</span></p>';
+  });
+}
+function renderScreenReadPane(d, canonical){
+  var L = READALONG_LANGS.screen;
+  var html = '<div class="lang-pane" data-lang-pane="screen">';
+  html += '<div class="deep-head" id="dtranscript-screen"><h2>' + L.transcriptTitle + '</h2><p>' + L.transcriptSub + '</p></div>';
+  d.sections.forEach(function(section, i){
+    var slides = srSlides(d, i + 1);
+    if (!slides.length) return;
+    html += '<div class="deep-head sr-topic" id="sr-topic-' + (i + 1) + '"><h2>' + esc(section.title) + '</h2></div>';
+    slides.forEach(function(sl){
+      var t = srTime(sl.s), href = d.video + '&t=' + sl.s + 's';
+      html += '<figure class="sr-fig" id="sr-' + sl.s + '">' +
+        '<a href="' + esc(href) + '" target="_blank" rel="noopener" title="Watch on YouTube at ' + t + '">' +
+        '<img src="' + esc(d.screenRead.dir + sl.img) + '" alt="Slide at ' + t + '" loading="lazy" width="640" height="360"></a>' +
+        '<figcaption><span>' + t + '</span><a href="' + esc(href) + '" target="_blank" rel="noopener">▶ Watch on YouTube</a></figcaption></figure>';
+    });
+  });
+  return html + '</div>';
+}
 function renderReadalong(d, canonical){
   (window.__digestDownloads = window.__digestDownloads || {})[canonical] = d;
   var html = '<h1 class="dig-title">' + esc(d.name) + "</h1>";
@@ -122564,7 +122624,7 @@ function renderReadalong(d, canonical){
       var href = (section.video || d.video) + '&t=' + section.seconds + 's';
       html += '<article class="point transcript-entry" id="pt-' + (i + 1) + '"><div class="transcript-head"><h3>' + esc(section.title) + relatedAsterisks(d, i + 1, 'en') + '</h3><span class="section-links">' +
         '<a class="section-time" href="' + esc(href) + '" target="_blank" rel="noopener">Watch at ' + esc(section.time) + '</a>' + shareLinkHtml(canonical, 'pt-' + (i + 1)) + '</span></div>' +
-        '<div class="body">' + section.html + '</div></article>';
+        '<div class="body">' + withScreenIcons(section.html, d, i + 1) + '</div></article>';
     });
     /* per-digest end note (e.g. the Nov 28 morning stream runs silent after
        ~2:30:00; the 28 May 2003 recording simply ends) — default keeps the
@@ -122586,6 +122646,7 @@ function renderReadalong(d, canonical){
       if (d.summaryTe || d.teluguSections) html += quizLangPane(d, canonical, "te");
       if (d.summaryHi || d.hindiSections) html += quizLangPane(d, canonical, "hi");
       if (d.summaryBn || d.bengaliSections) html += quizLangPane(d, canonical, "bn");
+      if (d.screenRead) html += renderScreenReadPane(d, canonical);
     }
     html += renderQuiz(d.quiz, true);
     if (d.bingoHtml) html += '<article class="point" id="dbingo"><h3>Picture round and Bingo</h3>' + d.bingoHtml + '</article>';
@@ -122933,6 +122994,17 @@ document.getElementById("digest").addEventListener("click", function(e){
   document.querySelectorAll("#digest .lang-tab").forEach(function(t){ var on = t === b; t.classList.toggle("on", on); t.setAttribute("aria-selected", on ? "true" : "false"); });
   document.querySelectorAll("#digest .lang-pane").forEach(function(p){ p.classList.toggle("on", p.getAttribute("data-lang-pane") === lang); });
   updateJumpPills();
+});
+/* 🖼 beside a paragraph: switch to Screen Read and land on that slide. */
+document.getElementById("digest").addEventListener("click", function(e){
+  var b = e.target && e.target.closest ? e.target.closest("[data-screen-go]") : null;
+  if (!b) return;
+  activateLangTab("screen");
+  var el = document.getElementById(b.getAttribute("data-screen-go"));
+  if (!el) return;
+  el.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block: "start"});
+  el.classList.add("flash");
+  setTimeout(function(){ el.classList.remove("flash"); }, 2400);
 });
 document.getElementById("digest").addEventListener("keydown", function(e){
   if (e.key === "Enter" || e.key === " ") { tocJump(e); if (e.key === " ") e.preventDefault(); }
