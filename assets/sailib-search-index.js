@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
   "generated_at": "2026-12-18 05:25 UTC",
-  "video_count": 831,
+  "video_count": 834,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -80487,6 +80487,212 @@ window.SAILIB_SEARCH_INDEX = {
     "ఎంజాయ్": "AMJ",
     "ఇంటెన్సిటీ": "AMTNST"
    }
+  },
+{
+ "id": "HhprlcVBVw0",
+ "title": "Sri Sai Baba Satsang - Dec 19 -2026 Morning Satsang",
+ "lang": "telugu",
+ "channel": "SaiSEEkers",
+ "date": "2026-12-19",
+ "duration": "3:52:44",
+ "summary": "A post-satsang review of the December 19 morning satsang on the SaiSEEkers channel. After Shirdi darshan stills with namam, a short clip teaches sitting before Baba's photo: Baba said, “నాకు నా ఫోటోకి తేడా లేదు” — there is no difference between Me and My photo; sit before the photo as before Him, capacity grows with practice, and Baba Himself arranges longer time. A silent sitting follows. The main discourse is a replay of the beginning of Sri Babuji's Telugu satsang of 29 May 2003, Tiruvannamalai (Part 1, about the first 41 minutes), shown with Telugu hand-transcription slides: public opinion and spirituality — be an example, for people change by seeing the change in us; two kinds of critics; weaknesses, and removing them as the entire sadhana; “పతనం” relative to the goal; Baba's sampradaya — uplift by glance and thought, not mantra-upadesha, with gradual change and concessions; samskara as ordering, the iron and the magnet; the moving samadhi; ananda swarupa; grace, which the heart knows; judging any teaching by whether it brings us closer to Baba; asking vs not asking; and the laddu — Baba's tattva is tasted only by eating, not by hearing.",
+ "topics": [
+  {
+   "ts": "00:00:00",
+   "sec": 0,
+   "text": "Shirdi darshan stills with namam and songs (no discourse text)"
+  },
+  {
+   "ts": "01:16:16",
+   "sec": 4576,
+   "text": "No difference between Me and My photo — sit before Baba's photo; ten minutes"
+  },
+  {
+   "ts": "01:16:48",
+   "sec": 4608,
+   "text": "Silent sitting — no speech captions"
+  },
+  {
+   "ts": "01:32:24",
+   "sec": 5544,
+   "text": "29 May 2003 Tiruvannamalai Part 1 — public opinion and spirituality, be an example"
+  },
+  {
+   "ts": "01:38:17",
+   "sec": 5897,
+   "text": "Weaknesses, patanam, Baba's sampradaya — gradual change"
+  },
+  {
+   "ts": "01:46:17",
+   "sec": 6377,
+   "text": "Samskara, iron and magnet, the moving samadhi, grace"
+  },
+  {
+   "ts": "02:00:17",
+   "sec": 7217,
+   "text": "Judging any teaching — asking vs not asking"
+  },
+  {
+   "ts": "02:08:17",
+   "sec": 7697,
+   "text": "The laddu — taste by eating; Baba was Kabir; dreams"
   }
+ ],
+ "keywords": [
+  "December 19 2026",
+  "morning satsang",
+  "SaiSEEkers",
+  "Baba photo",
+  "no difference between me and my photo",
+  "ten minutes",
+  "silent sitting",
+  "29 May 2003",
+  "Tiruvannamalai",
+  "public opinion",
+  "be an example",
+  "weaknesses",
+  "patanam",
+  "samskara",
+  "iron and magnet",
+  "moving samadhi",
+  "grace",
+  "asking",
+  "runanubandham",
+  "laddu",
+  "Baba was Kabir",
+  "dreams"
+ ],
+ "anchors": {},
+ "spoken": {},
+ "phon": {}
+},
+{
+ "id": "KVL5weyh3pk",
+ "title": "Sri Sai Baba Satsang - Dec 19 -2026 Evening Satsang",
+ "lang": "english",
+ "channel": "SaiSEEkers",
+ "date": "2026-12-19",
+ "duration": "3:09:11",
+ "summary": "A post-satsang review of the December 19 evening satsang on the SaiSEEkers channel. After darshan stills and the Nitya Prarthana slides, four discourse clips with on-screen text are played: “The Mind” — peace of mind is keeping the mind in one piece, not pieces; stray thoughts are like stray dogs barking outside, and taking care of them makes us Baba's pet; concentration is on the object of love, and the experience is expansion. Rose Petals “Meditation” — meditation is an expression and experience of our love; no technique is needed, simply sit and feel the bliss, and what decides our meditation is what we do outside the hours of meditation. “What does it mean to experience and enjoy life fully?” — not deciding to be happy, but making life meaningful; Baba's grace is unconditional and the capacity to receive is ours; not control, but proper appetite and digestion before the 50 dishes, with parayana, Shirdi and satsang as appetisers. Then, in Telugu, why various thoughts come when we sit for meditation — distraction is going off the main track, thoughts come by alavatu, vasana and samskaram, and Baba is the big boulder in the pond whose wave fulfils our desires and leads us to Himself. Two short Telugu clips follow on the నిశ్శబ్ద నిశీథి, the silent midnight of the Nitya Prarthana, experienced sitting before Baba's photo, and why the bliss felt in Shirdi is not continuous. The last clip, in Telugu with English passages, warns: never allow yourself to sleep in a sitting posture; who created the habit?",
+ "topics": [
+  {
+   "ts": "00:00:00",
+   "sec": 0,
+   "text": "Shirdi darshan stills; Nitya Prarthana slides in Telugu (omitted from digest)"
+  },
+  {
+   "ts": "00:36:56",
+   "sec": 2216,
+   "text": "Peace of mind, stray thoughts and pet dogs"
+  },
+  {
+   "ts": "00:46:55",
+   "sec": 2815,
+   "text": "Concentration, the object of love and expansion"
+  },
+  {
+   "ts": "01:02:24",
+   "sec": 3744,
+   "text": "Meditation as an expression of love — no technique, only bliss"
+  },
+  {
+   "ts": "01:05:53",
+   "sec": 3953,
+   "text": "Having no thoughts, the express-way and effortless meditation"
+  },
+  {
+   "ts": "01:22:31",
+   "sec": 4951,
+   "text": "“How can we just decide to be happy?” — make life meaningful; grace is unconditional, capacity to receive is ours; waiting years for satsang, then dozing"
+  },
+  {
+   "ts": "01:27:01",
+   "sec": 5221,
+   "text": "“I'm not for techniques — invent your own technique”; “We are full of mysteries”; not control — capacity, appetite, digestion: 50 dishes on the table, appetisers"
+  },
+  {
+   "ts": "01:33:40",
+   "sec": 5620,
+   "text": "Why thoughts come in meditation — distraction is going off the main track; alavatu, vasana, samskaram; the pond, the stones, and Baba the big boulder of prema"
+  },
+  {
+   "ts": "01:43:00",
+   "sec": 6180,
+   "text": "The silence of meditation — ‘నిశ్శబ్ద నిశీథి’, sitting before Baba’s photo; why bliss in Shirdi is not continuous — nothing external, what is inside comes to the surface"
+  },
+  {
+   "ts": "01:46:59",
+   "sec": 6419,
+   "text": "Sleep in meditation is not meditation — never doze in a sitting posture; call Baba, that anandam is dhyana; who created the habit?"
+  },
+  {
+   "ts": "01:56:18",
+   "sec": 6978,
+   "text": "Stage footage, darshan and arati to the close (no discourse text)"
+  }
+ ],
+ "keywords": [
+  "December 19 2026",
+  "evening satsang",
+  "SaiSEEkers",
+  "The Mind",
+  "peace of mind",
+  "stray dogs",
+  "pet dogs",
+  "Baba's pet",
+  "Meditation",
+  "Rose Petals",
+  "express-way",
+  "enjoy life fully",
+  "50 dishes",
+  "appetite",
+  "digestion",
+  "appetisers",
+  "thoughts in meditation",
+  "alavatu",
+  "vasana",
+  "samskaram",
+  "big boulder",
+  "prema",
+  "నిశ్శబ్ద నిశీథి",
+  "sleep sitting posture",
+  "nidra yogam",
+  "Sri Babuji",
+  "Saipatham"
+ ],
+ "anchors": {},
+ "spoken": {},
+ "phon": {}
+},
+{
+ "id": "4lyKE1_xW3I",
+ "title": "His Presence | Sri Babuji Darshan | Guruji Darshan | Devotional Instrumental Music",
+ "lang": "music",
+ "channel": "Sri Babuji",
+ "date": "2026-12-17",
+ "duration": "5:02",
+ "summary": "\"His Presence | Sri Babuji Darshan | Guruji Darshan | Devotional Instrumental Music\" — a five-minute devotional instrumental music piece over a darshan photo slideshow of Sri Babuji with devotees, published 17 December 2026.",
+ "topics": [
+  {
+   "ts": "00:00",
+   "sec": 0,
+   "text": "Devotional instrumental music over a darshan photo slideshow of Sri Babuji (no spoken words, no on-screen text in sampled frames) — no topic timestamps could be extracted."
+  }
+ ],
+ "keywords": [
+  "His Presence",
+  "Sri Babuji Darshan",
+  "Guruji Darshan",
+  "devotional instrumental music",
+  "darshan",
+  "devotional music",
+  "instrumental",
+  "darshan photos",
+  "devotees"
+ ],
+ "anchors": {},
+ "spoken": {},
+ "phon": {}
+}
  ]
 };

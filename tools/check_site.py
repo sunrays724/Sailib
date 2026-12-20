@@ -513,9 +513,9 @@ def check_collection_ordering():
         return 1 if "evening" in n else (0 if "morning" in n else 0.5)
     dated.sort(key=lambda x: (x[0], rank(x[1])), reverse=True)
     top = [d["name"] for _, d in dated[:3]]
-    if not top or "December 17, 2026" not in top[0]:
+    if not top or "December 19, 2026" not in top[0]:
         fail(f"Satsang Reviews ordering: latest digest should be "
-             f"December 17, 2026, computed top three are {top}")
+             f"December 19, 2026, computed top three are {top}")
 
 
 def main():
