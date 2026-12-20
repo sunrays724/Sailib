@@ -1,0 +1,13 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/assets/*
+  Cache-Control: public, max-age=604800
+/photos/assets/*
+  Cache-Control: public, max-age=2592000, immutable
+/digests/assets/*
+  Cache-Control: public, max-age=2592000, immutable
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

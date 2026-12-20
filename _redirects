@@ -1,0 +1,8 @@
+# www -> apex: Cloudflare Pages _redirects does NOT support domain-level
+# redirects (source is matched on path only; a hostname source is silently
+# ignored). Do not add a www rule here expecting it to work.
+# At cutover, www.pathofsai.com -> https://pathofsai.com must be done with a
+# zone-level Bulk Redirect / Redirect Rule (or keep the existing zone rule
+# that does it today -- check which mechanism that is before attaching
+# domains). See cloudflare-pages-migration-plan.md.
+# No path redirects are defined yet.
