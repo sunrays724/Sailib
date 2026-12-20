@@ -536,9 +536,11 @@
   .deep-head,.clip-head,.sr-topic{scroll-margin-top:14px}
   .sr-media{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
   .sr-media .sr-shot{display:block;width:100%;height:100%;object-fit:cover;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
-  .sr-play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border:0;border-radius:50%;background:rgba(20,12,6,.62);color:#fff;font-size:1.9rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-  .sr-play:hover,.sr-play:focus-visible{background:rgba(20,12,6,.82);outline:3px solid var(--accent);outline-offset:2px}
-  .sr-media iframe.sr-player{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* small corner button only (Sai, 2026-12-20): readability of the
+     slide text is primary; listening is for clarification when needed */
+  .sr-play{position:absolute;top:8px;right:8px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(20,12,6,.55);color:#fff;font-size:.95rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-left:3px}
+  .sr-play:hover,.sr-play:focus-visible{background:rgba(20,12,6,.85);outline:3px solid var(--accent);outline-offset:2px}
+  .sr-media iframe.sr-player,.sr-media .sr-player-mount{position:absolute;inset:0;width:100%;height:100%;border:0}
   .sr-close{position:absolute;top:8px;right:8px;z-index:2;border:0;border-radius:999px;background:rgba(20,12,6,.72);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
   .sr-fig figcaption{flex-wrap:wrap;align-items:center}
   .sr-fig figcaption .section-share{margin-left:auto}
@@ -2000,37 +2002,105 @@ function restoreSrPlayer(){
   var active = window.__srActivePlayer;
   if (!active) return;
   window.__srActivePlayer = null;
-  var frame = active.querySelector("iframe.sr-player");
-  if (frame) frame.remove();
-  var close = active.querySelector(".sr-close");
-  if (close) close.remove();
+  if (window.__srPoll) { clearInterval(window.__srPoll); window.__srPoll = null; }
+  if (window.__srYtPlayer) {
+    try { window.__srYtPlayer.destroy(); } catch(e){}
+    window.__srYtPlayer = null;
+  }
+  active.querySelectorAll("iframe.sr-player, .sr-player-mount, .sr-close").forEach(function(el){ el.remove(); });
   active.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = ""; });
+}
+/* Load the YouTube IFrame API once, on first intent (hover/focus/tap
+   of a corner play button), never on page load. */
+function loadYtApi(){
+  if (window.__ytApiPromise) return window.__ytApiPromise;
+  window.__ytApiPromise = new Promise(function(resolve, reject){
+    if (window.YT && window.YT.Player) { resolve(window.YT); return; }
+    var prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = function(){
+      if (prev) prev();
+      resolve(window.YT);
+    };
+    var tag = document.createElement("script");
+    tag.src = "https://www.youtube.com/iframe_api";
+    tag.onerror = reject;
+    document.head.appendChild(tag);
+    setTimeout(function(){ reject(new Error("yt api timeout")); }, 8000);
+  });
+  return window.__ytApiPromise;
 }
 function playSrPortion(btn){
   var box = btn.closest ? btn.closest(".sr-media") : null;
   if (!box) return;
   if (window.__srActivePlayer && window.__srActivePlayer !== box) restoreSrPlayer();
+  if (window.__srActivePlayer === box) return;
   var vid = btn.getAttribute("data-video-id");
-  var start = btn.getAttribute("data-start");
-  var end = btn.getAttribute("data-end");
-  var src = "https://www.youtube-nocookie.com/embed/" + vid +
-    "?autoplay=1&start=" + start + (end ? "&end=" + end : "") +
-    "&rel=0&playsinline=1&controls=1";
-  var frame = document.createElement("iframe");
-  frame.className = "sr-player";
-  frame.src = src;
-  frame.title = btn.getAttribute("aria-label") || "Play this portion";
-  frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture");
-  frame.setAttribute("allowfullscreen", "");
+  var start = parseInt(btn.getAttribute("data-start"), 10) || 0;
+  var end = parseInt(btn.getAttribute("data-end"), 10) || 0;
   box.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = "none"; });
-  box.appendChild(frame);
+  var mount = document.createElement("div");
+  mount.className = "sr-player-mount";
+  box.appendChild(mount);
   var close = document.createElement("button");
   close.type = "button";
   close.className = "sr-close";
-  close.textContent = "✕ Stop";
+  close.textContent = "\u2715 Stop";
   close.setAttribute("aria-label", "Stop playing and show the screenshot again");
   box.appendChild(close);
   window.__srActivePlayer = box;
+  function plainIframe(){
+    if (window.__srActivePlayer !== box) return;
+    mount.remove();
+    var frame = document.createElement("iframe");
+    frame.className = "sr-player";
+    frame.src = "https://www.youtube-nocookie.com/embed/" + vid +
+      "?autoplay=1&start=" + start + (end ? "&end=" + end : "") +
+      "&rel=0&playsinline=1&controls=1";
+    frame.title = btn.getAttribute("aria-label") || "Play this portion";
+    frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture");
+    frame.setAttribute("allowfullscreen", "");
+    box.insertBefore(frame, close);
+  }
+  /* The plain embed's start= is not honoured for every video: on the
+     Dec 19 evening live-stream VOD it landed at 2:40:11 instead of
+     0:37:06 (Sai's screenshot, 2026-12-20) -- a signed-in resume
+     position / live-edge jump overrides it. So drive the player via
+     the IFrame API: explicit seekTo(start) on ready (and re-seek if
+     the position is still far from start once playing), pause at end. */
+  loadYtApi().then(function(YT){
+    if (window.__srActivePlayer !== box) return;
+    var seeks = 0;
+    window.__srYtPlayer = new YT.Player(mount, {
+      host: "https://www.youtube-nocookie.com",
+      videoId: vid,
+      playerVars: { autoplay: 1, start: start, end: end || undefined,
+        rel: 0, playsinline: 1, controls: 1, origin: location.origin },
+      events: {
+        onReady: function(ev){
+          var f = ev.target.getIframe();
+          f.className = "sr-player";
+          f.title = btn.getAttribute("aria-label") || "Play this portion";
+          ev.target.seekTo(start, true);
+          ev.target.playVideo();
+          if (window.__srPoll) clearInterval(window.__srPoll);
+          window.__srPoll = setInterval(function(){
+            if (window.__srActivePlayer !== box) return;
+            var t = 0;
+            try { t = ev.target.getCurrentTime() || 0; } catch(e){ return; }
+            if (end && t >= end) { ev.target.pauseVideo(); clearInterval(window.__srPoll); window.__srPoll = null; return; }
+            /* position nowhere near the portion (resume/live-edge
+               override): seek again, at most 3 times */
+            if (seeks < 3 && t > 0 && (t < start - 3 || (end && t > end + 3))) {
+              seeks++;
+              ev.target.seekTo(start, true);
+              ev.target.playVideo();
+            }
+          }, 500);
+        },
+        onError: function(){ plainIframe(); }
+      }
+    });
+  }).catch(function(){ plainIframe(); });
 }
 function renderScreenReadPane(d, canonical){
   var L = READALONG_LANGS.screen;
@@ -2639,6 +2709,13 @@ document.getElementById("digest").addEventListener("click", function(e){
 });
 /* Inline Screen Read play: tap ▶ to play that slide's portion in place;
    ✕ Stop (or tapping another slide's ▶) restores the screenshot. */
+/* warm the IFrame API when a corner button is hovered/focused so the
+   tap itself can start playback without a long wait */
+["pointerover", "focusin"].forEach(function(evName){
+  document.getElementById("digest").addEventListener(evName, function(e){
+    if (e.target && e.target.closest && e.target.closest("[data-sr-play]")) loadYtApi();
+  });
+});
 document.getElementById("digest").addEventListener("click", function(e){
   var play = e.target && e.target.closest ? e.target.closest("[data-sr-play]") : null;
   if (play) { playSrPortion(play); return; }
