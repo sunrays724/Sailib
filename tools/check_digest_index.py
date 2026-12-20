@@ -24,7 +24,11 @@ entries is invisible to home search, and an index entry with a stale
 hash links to a digest page that never opens. Run this before any push
 that adds or changes a digest (see AGENTS.md).
 
-Requires node (the digests page stores its data as JS literals).
+Split layout (Phase 2, 2026-12-20): digests are read from
+digests/assets/digest-meta.js + digests/assets/digests/<hash>.json;
+the canonical hash is recomputed from CANONICAL_HASH_BY_NAME in the
+shell and must match the meta hash / JSON filename. Pre-split
+inline layout still works via the node extractor.
 Reads the working tree, not HEAD, so run it after your edits.
 """
 
@@ -83,7 +87,73 @@ console.log(JSON.stringify(out));
 """
 
 
+KINDMAP = [("readalong", "readalongs"), ("story", "stories"),
+           ("primer", "primers"), ("wordplay", "wordplay"),
+           ("laughter", "laughter"), ("saint", "saints"),
+           ("leela", "leelas"), ("baba", "baba"),
+           ("analogy", "clusters")]
+
+
+def _slug(s):
+    import re
+    return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", s.lower()))
+
+
+def _canon_from_shell():
+    import re
+    shell = open(DIGESTS_PAGE, encoding="utf-8").read()
+    m = re.search(r"var CANONICAL_HASH_BY_NAME = \{(.*?)\n\};", shell, re.S)
+    canon = {}
+    if m:
+        for name, h in re.findall(r'"((?:[^"\\]|\\.)*)":\s*"([^"]+)"',
+                                  m.group(1)):
+            canon[json.loads('"' + name + '"')] = h
+    return canon
+
+
+def load_split_digests():
+    """Return digest list from meta + per-digest JSONs, or None if the
+    split layout is not present."""
+    meta_path = os.path.join(REPO, "digests", "assets", "digest-meta.js")
+    json_dir = os.path.join(REPO, "digests", "assets", "digests")
+    if not (os.path.isfile(meta_path) and os.path.isdir(json_dir)):
+        return None
+    meta = json.loads(open(meta_path, encoding="utf-8").read()
+                      .split("var DIGEST_META = ", 1)[1].strip().rstrip(";"))
+    canon = _canon_from_shell()
+    out = []
+    for kind, key in KINDMAP:
+        for m in meta.get(key) or []:
+            h = canon.get(m["name"]) or _slug(kind + "-" + m["name"])
+            if m.get("hash") != h:
+                print(f"ERROR: meta hash {m.get('hash')} != computed {h} "
+                      f"for {m['name']!r}", file=sys.stderr)
+                sys.exit(2)
+            path = os.path.join(json_dir, h + ".json")
+            if not os.path.isfile(path):
+                print(f"ERROR: per-digest JSON missing: {path}",
+                      file=sys.stderr)
+                sys.exit(2)
+            d = json.load(open(path, encoding="utf-8"))
+            if d.get("points"):
+                sections = [p.get("title") for p in d["points"]]
+            elif d.get("sections"):
+                sections = [x.get("title") for x in d["sections"]]
+            elif d.get("items"):
+                sections = [it.get("name") for it in d["items"]]
+            elif d.get("categories"):
+                sections = [c.get("title") for c in d["categories"]]
+            else:
+                sections = []
+            out.append({"kind": kind, "name": d["name"], "hash": h,
+                        "sections": sections})
+    return out
+
+
 def load_page_digests():
+    split = load_split_digests()
+    if split is not None:
+        return split
     if not os.path.exists(DIGESTS_PAGE):
         print(f"ERROR: digests page not found: {DIGESTS_PAGE}", file=sys.stderr)
         sys.exit(2)

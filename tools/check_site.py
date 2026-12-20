@@ -30,7 +30,13 @@ Checks (working tree):
      Rigopoulos lesson; devotees dropped again until 2026-12-17).
  10. whats-new.js ?v= agrees across every page that loads it
      (the What's New page served stale entries, 2026-12-17).
- 11. Batch B performance guards (2026-12-17): /books/ must not eagerly
+ 12. Digests split (Phase 2, 2026-12-20): shell < 2 MiB and loads
+    digest-meta.js with ?v= matching DIGEST_DATA_VERSION; every meta
+    digest has a per-digest JSON (< 25 MiB each) and the search chunks
+    exist (< 25 MiB); router regex accepts sr-*/sr-topic-*/
+    dtranscript-screen/pt-orig-*/clip-* copy-link suffixes; Screen
+    Read copy links + lazy inline-play facade (no eager iframe).
+11. Batch B performance guards (2026-12-17): /books/ must not eagerly
      <script src> the 12 MB passage index or book-pages (shelf renders
      from sailib-book-meta.js; index lazy-loads on search); home pages
      must not eagerly load search/digest/known-words/today/devotee/
@@ -227,7 +233,11 @@ def check_digest_topic_jumps():
     ]:
         if needle not in html:
             fail(f"digests topic-jump contract: missing {needle!r} ({why})")
-    if '/pt-' in html and 'canonical +' in html and 'href="#' in html.split("topicsNav")[1][:2000]:
+    # The Clips & topics block in renderReadalong (not the first
+    # topicsNav mention in the file -- the split shell has no inline
+    # data, so that now lands in quizLangPane).
+    topics_block = html.split('<details class="toc" id="dtopics">', 1)
+    if len(topics_block) > 1 and 'href="#' in topics_block[1][:2000]:
         fail("digests topic-jump contract: topic links must use data-go, not hash href")
 
 
@@ -389,12 +399,28 @@ console.log(JSON.stringify(readalongs.map(d => ({
 NONCONFORMING_READALONGS_BASELINE = 80
 
 
-def check_digest_language_format():
-    """2026-12-18: Dec 17 weekly digest shipped with no Original/English/
-    Telugu tabs (pipeline used the old single-sections format). Every
-    digest dated on/after 2026-12-17 must carry originalSections +
-    fullTranscriptFile, and the count of older nonconforming readalongs
-    must never grow."""
+def load_readalong_summaries():
+    """[{name, date, orig, ft, fl}] for readalongs, from the split
+    layout (meta + per-digest JSONs) or the pre-split inline page."""
+    meta_path = os.path.join(BASE, "digests", "assets", "digest-meta.js")
+    json_dir = os.path.join(BASE, "digests", "assets", "digests")
+    if os.path.isfile(meta_path) and os.path.isdir(json_dir):
+        meta = json.loads(open(meta_path, encoding="utf-8").read()
+                          .split("var DIGEST_META = ", 1)[1]
+                          .strip().rstrip(";"))
+        out = []
+        for m in meta.get("readalongs") or []:
+            path = os.path.join(json_dir, m["hash"] + ".json")
+            if not os.path.isfile(path):
+                fail(f"digest meta entry {m.get('name')!r} has no "
+                     f"per-digest JSON {path}")
+                continue
+            d = json.load(open(path, encoding="utf-8"))
+            out.append({"name": d["name"], "date": d.get("date") or "",
+                        "orig": bool(d.get("originalSections")),
+                        "ft": bool(d.get("fullTranscriptFile")),
+                        "fl": bool(d.get("fullLength"))})
+        return out
     path = os.path.join(BASE, "digests", "index.html")
     with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
         f.write(DIGEST_EXTRACTOR)
@@ -405,10 +431,18 @@ def check_digest_language_format():
     finally:
         os.unlink(js_path)
     if r.returncode != 0:
-        fail(f"digest language-format check: extractor failed "
-             f"({r.stderr.strip()[:160]})")
-        return
-    digests = json.loads(r.stdout)
+        fail(f"digest extractor failed ({r.stderr.strip()[:160]})")
+        return []
+    return json.loads(r.stdout)
+
+
+def check_digest_language_format():
+    """2026-12-18: Dec 17 weekly digest shipped with no Original/English/
+    Telugu tabs (pipeline used the old single-sections format). Every
+    digest dated on/after 2026-12-17 must carry originalSections +
+    fullTranscriptFile, and the count of older nonconforming readalongs
+    must never grow."""
+    digests = load_readalong_summaries()
     cutoff = datetime.date(2026, 12, 17)
     nonconforming = 0
     for d in digests:
@@ -495,17 +529,7 @@ def check_collection_ordering():
              "collections only")
     # data assertion: the three latest-dated Satsang Reviews digests,
     # which the functional test checks against the rendered list
-    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
-        f.write(DIGEST_EXTRACTOR)
-        js_path = f.name
-    try:
-        r = subprocess.run(["node", js_path, path],
-                           capture_output=True, text=True, timeout=120)
-    finally:
-        os.unlink(js_path)
-    if r.returncode != 0:
-        return
-    digests = [d for d in json.loads(r.stdout) if not d["fl"]]
+    digests = [d for d in load_readalong_summaries() if not d["fl"]]
     dated = [( _parse_digest_date(d["date"]), d) for d in digests]
     dated = [(dt, d) for dt, d in dated if dt]
     def rank(d):
@@ -516,6 +540,94 @@ def check_collection_ordering():
     if not top or "December 19, 2026" not in top[0]:
         fail(f"Satsang Reviews ordering: latest digest should be "
              f"December 19, 2026, computed top three are {top}")
+
+
+def check_digest_split():
+    """Phase 2 split contracts: slim shell, versioned meta, per-digest
+    JSONs, search chunks, router suffixes, Screen Read copy links and
+    the lazy inline-play facade. A break here strands every digest
+    deep link, so these are failures, not warnings."""
+    path = os.path.join(BASE, "digests", "index.html")
+    html = open(path, encoding="utf-8", errors="replace").read()
+    size = os.path.getsize(path)
+    if size > 2 * 1024 * 1024:
+        fail(f"digests shell is {size} bytes (>2 MiB) -- digest bodies "
+             "belong in digests/assets/digests/<hash>.json, not inline")
+    if "var DIGESTS = {" in html and "DIGESTS.readalongs = [" in html:
+        fail("digests shell carries inline DIGESTS data again -- "
+             "the split layout is shell + meta + per-digest JSON")
+    m = re.search(r'var DIGEST_DATA_VERSION = "([^"]+)"', html)
+    meta_ref = re.search(r'digest-meta\.js\?v=([\w]+)', html)
+    if not m or not meta_ref:
+        fail("digests shell missing DIGEST_DATA_VERSION or versioned "
+             "digest-meta.js reference")
+    elif m.group(1) != meta_ref.group(1):
+        fail(f"DIGEST_DATA_VERSION {m.group(1)} != digest-meta.js "
+             f"?v={meta_ref.group(1)} -- stale meta/JSON after a data "
+             "change (bump both together)")
+    for needle, why in [
+            ("sr-\\d+", "router must accept sr-<seconds> deep links"),
+            ("sr-topic-\\d+", "router must accept sr-topic-<n>"),
+            ("dtranscript-screen", "router must accept the Screen Read pane"),
+            ("dtranscript-orig", "router must accept the Original pane"),
+            ("pt-orig-\\d+", "router must accept pt-orig-<n> copy links"),
+            ("clip-orig-\\d+", "router must accept clip-orig-<n>"),
+            ("shareLinkHtml(canonical, 'sr-' + sl.s)",
+             "every screenshot figcaption needs its Copy link"),
+            ("shareLinkHtml(canonical, 'sr-topic-' + (i + 1))",
+             "every Screen Read topic head needs its Copy link"),
+            ("shareLinkHtml(canonical, 'dtranscript-screen')",
+             "Screen Read pane head needs its Copy link"),
+            ("data-sr-play", "inline-play facade button per screenshot"),
+            ("youtube-nocookie.com/embed/", "nocookie inline player"),
+            ("restoreSrPlayer", "only one inline player at a time"),
+            ("fetchDigestJson", "per-digest JSON fetch on open"),
+            ("ensureDigestSearchText", "lazy search-chunk loading")]:
+        if needle not in html:
+            fail(f"digests split contract: missing {needle!r} ({why})")
+    sr_start = html.find("function renderScreenReadPane")
+    sr_end = html.find("function renderReadalong", sr_start)
+    if sr_start >= 0 and "<iframe" in html[sr_start:sr_end]:
+        fail("renderScreenReadPane emits an eager <iframe> -- inline "
+             "play must stay a lazy facade until the play button is tapped")
+    meta_path = os.path.join(BASE, "digests", "assets", "digest-meta.js")
+    json_dir = os.path.join(BASE, "digests", "assets", "digests")
+    if not os.path.isfile(meta_path):
+        fail("digests/assets/digest-meta.js missing")
+        return
+    node_check(open(meta_path, encoding="utf-8").read(),
+               "digests/assets/digest-meta.js")
+    meta = json.loads(open(meta_path, encoding="utf-8").read()
+                      .split("var DIGEST_META = ", 1)[1].strip().rstrip(";"))
+    hashes = []
+    for key in ("saints", "clusters", "leelas", "baba", "primers",
+                "laughter", "wordplay", "readalongs", "stories"):
+        for entry in meta.get(key) or []:
+            hashes.append(entry["hash"])
+    if len(hashes) != len(set(hashes)):
+        fail("digest meta has duplicate hashes")
+    for h in hashes:
+        p = os.path.join(json_dir, h + ".json")
+        if not os.path.isfile(p):
+            fail(f"per-digest JSON missing: digests/assets/digests/{h}.json")
+        elif os.path.getsize(p) > 25 * 1024 * 1024:
+            fail(f"per-digest JSON over 25 MiB: {h}.json")
+    if os.path.isdir(json_dir):
+        on_disk = {f[:-5] for f in os.listdir(json_dir)
+                   if f.endswith(".json")}
+        extra = sorted(on_disk - set(hashes))
+        if extra:
+            fail(f"per-digest JSONs with no meta entry: {extra[:5]}")
+    chunks = re.search(r"DIGEST_SEARCH_CHUNKS = \[([^\]]+)\]", html)
+    chunk_urls = re.findall(r'"([^"]+)"', chunks.group(1)) if chunks else []
+    if not chunk_urls:
+        fail("DIGEST_SEARCH_CHUNKS not found in digests shell")
+    for rel in chunk_urls:
+        p = os.path.join(BASE, "digests", rel)
+        if not os.path.isfile(p):
+            fail(f"search chunk missing: digests/{rel}")
+        elif os.path.getsize(p) > 25 * 1024 * 1024:
+            fail(f"search chunk over 25 MiB: digests/{rel}")
 
 
 def main():
@@ -535,6 +647,7 @@ def main():
     check_digest_language_format()
     check_collection_cards()
     check_collection_ordering()
+    check_digest_split()
     if "--served" in sys.argv:
         check_served()
     print(f"\n{len(FAILURES)} failure(s), {len(WARNINGS)} warning(s)")
