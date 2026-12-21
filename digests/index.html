@@ -2284,13 +2284,21 @@ function srTranslationIsAi(d, sl, toTe){
   }
   return /English/.test(t);
 }
-function srReadLinkHtml(d, canonical, sl, slideLang){
+function srReadLinkHtml(d, canonical, sl, slideLang, clipTitle){
   var toTe = slideLang !== "te";
   if (toTe && !(d.teluguSections || d.telugu)) return "";
   var para = toTe ? (sl.pTe != null ? sl.pTe : sl.p) : (sl.pEn != null ? sl.pEn : sl.p);
   var anchor = (toTe ? "pt-te-" : "pt-") + sl.sec + (para > 0 ? "-p" + para : "");
-  var label = "Read " + (toTe ? "Telugu" : "English") +
-    (srTranslationIsAi(d, sl, toTe) ? " AI translation" : " translation");
+  /* Rose Petals primary language is English -- Guruji spoke in English;
+     Sarathchandrikalu is devotees' manual Telugu translation, never AI
+     (Sai, 2026-12-20). Meditation Telugu here is still our AI rendering
+     (official text not yet screen-read in), so it keeps the AI label. */
+  var rosePetals = /Rose Petals|The Mind/.test(clipTitle || "");
+  var label;
+  if (srTranslationIsAi(d, sl, toTe)) label = "Read " + (toTe ? "Telugu" : "English") + " AI translation";
+  else if (toTe && rosePetals) label = "Read Telugu translation (Sarathchandrikalu)";
+  else if (!toTe && rosePetals) label = "Read English (original)";
+  else label = "Read " + (toTe ? "Telugu" : "English") + " translation";
   return '<a class="sr-icon-btn" href="#' + esc(canonical) + '/' + anchor + '" data-sr-read="' + anchor +
     '" title="' + label + '" aria-label="' + label + '"' + (toTe ? ' lang="te"' : '') + '>' +
     (toTe ? "తె" : "EN") + '</a>';
@@ -2307,10 +2315,11 @@ function renderScreenReadPane(d, canonical){
   var nextStart = {};
   allSlides.forEach(function(sl, i){ nextStart[sl.s] = (i + 1 < allSlides.length) ? allSlides[i + 1].s : null; });
   var vid = d.videoPrivate ? null : youtubeVideoId(d.video);
-  var secLang = [], curLang = "en";
+  var secLang = [], secClip = [], curLang = "en", curClip = "";
   d.sections.forEach(function(section){
     if (section.clipOriginal) curLang = /^Telugu/.test(section.clipOriginal) ? "te" : "en";
-    secLang.push(curLang);
+    if (section.clipTitle) curClip = section.clipTitle;
+    secLang.push(curLang); secClip.push(curClip);
   });
   d.sections.forEach(function(section, i){
     var slides = srSlides(d, i + 1);
@@ -2336,7 +2345,7 @@ function renderScreenReadPane(d, canonical){
       html += '</div><figcaption><span>' + range + '</span>' +
         '<span class="sr-cap-icons">' +
         '<a class="sr-icon-btn" href="' + esc(href) + '" target="_blank" rel="noopener" title="Watch on YouTube" aria-label="Watch on YouTube at ' + t + '">' + SR_YT_ICON + '</a>' +
-        srReadLinkHtml(d, canonical, sl, secLang[i]) +
+        srReadLinkHtml(d, canonical, sl, secLang[i], secClip[i]) +
         '</span>' +
         shareLinkHtml(canonical, 'sr-' + sl.s, 'Copy link to this screenshot') +
         (vid ? '' : '<span>Inline play unavailable for this video</span>') +
