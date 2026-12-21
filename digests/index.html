@@ -538,18 +538,25 @@
   .sr-media .sr-shot{display:block;width:100%;height:100%;object-fit:cover;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
   /* small corner button only (Sai, 2026-12-20): readability of the
      slide text is primary; listening is for clarification when needed */
-  .sr-play{position:absolute;top:8px;right:8px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(20,12,6,.55);color:#fff;font-size:.95rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-left:3px}
+  .sr-play{position:absolute;top:8px;right:8px;z-index:4;width:38px;height:38px;border:0;border-radius:50%;background:rgba(20,12,6,.55);color:#fff;font-size:.95rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-left:3px}
   .sr-play:hover,.sr-play:focus-visible{background:rgba(20,12,6,.85);outline:3px solid var(--accent);outline-offset:2px}
-  .sr-media iframe.sr-player,.sr-media .sr-player-mount{position:absolute;inset:0;width:100%;height:100%;border:0}
-  /* no black screen (Sai, 2026-12-20): the slide stays visible while
-     the player loads/seeks; the mount is hidden until playback is
-     actually running at the slide's portion, then it swaps in */
+  .sr-media iframe,.sr-media .sr-player-mount{position:absolute;inset:0;z-index:0;width:100%;height:100%;border:0}
+  /* no black screen / no YouTube chrome (Sai, 2026-12-20): a copy of
+     the slide screenshot sits as an opaque overlay ON TOP of the
+     player from the tap until playback is confirmed inside the
+     portion and YouTube's initial title/controls chrome has faded
+     (~3s of playing), then it fades out revealing the clean slide.
+     Audio may start under the overlay; text stays readable. */
+  .sr-media .sr-overlay{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:opacity .45s ease}
+  .sr-media .sr-overlay.sr-fade{opacity:0}
   .sr-media .sr-player-mount.sr-hidden{visibility:hidden;pointer-events:none}
-  .sr-play.sr-loading{padding-left:0;pointer-events:none}
+  .sr-play.sr-loading{padding-left:0;pointer-events:none;background:rgba(20,12,6,.85)}
   .sr-play.sr-loading::after{content:"";width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:sr-spin .8s linear infinite}
   @keyframes sr-spin{to{transform:rotate(360deg)}}
   .sr-tap{position:absolute;inset:0;z-index:1;background:transparent;border:0;cursor:pointer;padding:0}
-  .sr-close{position:absolute;top:8px;right:8px;z-index:2;border:0;border-radius:999px;background:rgba(20,12,6,.72);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
+  .sr-close{position:absolute;top:8px;right:8px;z-index:5;border:0;border-radius:999px;background:rgba(20,12,6,.72);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
+  /* during loading the spinner holds the corner; Stop sits beside it */
+  .sr-close.sr-close-loading{right:54px}
   .sr-fig figcaption{flex-wrap:wrap;align-items:center}
   .sr-fig figcaption .section-share{margin-left:auto}
 </style>
@@ -2012,11 +2019,13 @@ function restoreSrPlayer(){
   window.__srActivePlayer = null;
   if (window.__srPoll) { clearInterval(window.__srPoll); window.__srPoll = null; }
   if (window.__srLoadTimeout) { clearTimeout(window.__srLoadTimeout); window.__srLoadTimeout = null; }
+  if (window.__srRevealTimeout) { clearTimeout(window.__srRevealTimeout); window.__srRevealTimeout = null; }
+  if (window.__srFadeTimeout) { clearTimeout(window.__srFadeTimeout); window.__srFadeTimeout = null; }
   if (window.__srYtPlayer) {
     try { window.__srYtPlayer.destroy(); } catch(e){}
     window.__srYtPlayer = null;
   }
-  active.querySelectorAll("iframe.sr-player, .sr-player-mount, .sr-close, .sr-tap").forEach(function(el){ el.remove(); });
+  active.querySelectorAll("iframe, .sr-player-mount, .sr-close, .sr-tap, .sr-overlay").forEach(function(el){ el.remove(); });
   active.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = ""; });
   var btn = active.querySelector(".sr-play");
   if (btn) { btn.classList.remove("sr-loading"); btn.textContent = "▶"; btn.removeAttribute("aria-busy"); }
@@ -2049,10 +2058,14 @@ function playSrPortion(btn){
   var vid = btn.getAttribute("data-video-id");
   var start = parseInt(btn.getAttribute("data-start"), 10) || 0;
   var end = parseInt(btn.getAttribute("data-end"), 10) || 0;
-  /* No black screen (Sai, 2026-12-20): the slide screenshot stays
-     visible with a small loading spinner in the corner button until
-     the player is actually playing at this slide's portion; only
-     then does the player swap in. When the portion ends (or Stop is
+  /* No black screen / no YouTube chrome (Sai, 2026-12-20): a copy
+     of the slide screenshot overlays the player (z-index above the
+     iframe, below Stop; spinner in the corner above the overlay)
+     from the tap until playback is confirmed inside the portion
+     AND ~3s of playing has let YouTube's initial title/controls
+     chrome fade; then the overlay fades out revealing the clean
+     playing slide. Audio may start under the overlay -- the text
+     stays readable throughout. When the portion ends (or Stop is
      tapped) the original slide + corner button come back
      automatically -- the reader returns to the very slide they
      started from, never stranded on YouTube's end/replay screen. */
@@ -2063,35 +2076,55 @@ function playSrPortion(btn){
   var mount = document.createElement("div");
   mount.className = "sr-player-mount sr-hidden";
   box.appendChild(mount);
+  var shot = box.querySelector(".sr-shot");
+  var overlay = document.createElement("img");
+  overlay.className = "sr-overlay";
+  overlay.alt = "";
+  overlay.setAttribute("aria-hidden", "true");
+  if (shot) overlay.src = shot.currentSrc || shot.src;
+  box.appendChild(overlay);
   var close = document.createElement("button");
   close.type = "button";
-  close.className = "sr-close";
+  close.className = "sr-close sr-close-loading";
   close.textContent = "\u2715 Stop";
   close.setAttribute("aria-label", "Stop playing and show the screenshot again");
-  close.style.display = "none";
   box.appendChild(close);
   window.__srActivePlayer = box;
-  var revealed = false;
+  var revealed = false, revealScheduled = false;
   function reveal(){
-    if (revealed || window.__srActivePlayer !== box) return;
-    revealed = true;
+    /* first confirmed playing inside the portion: wait out the
+       initial YouTube chrome under the overlay, then fade it */
+    if (revealed || revealScheduled || window.__srActivePlayer !== box) return;
+    revealScheduled = true;
     if (window.__srLoadTimeout) { clearTimeout(window.__srLoadTimeout); window.__srLoadTimeout = null; }
-    box.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = "none"; });
-    mount.classList.remove("sr-hidden");
-    close.style.display = "";
-    var tap = document.createElement("button");
-    tap.type = "button";
-    tap.className = "sr-tap";
-    tap.setAttribute("aria-label", "Pause or resume this portion");
-    tap.addEventListener("click", function(){
-      if (!window.__srYtPlayer) return;
-      try {
-        if (window.__srYtPlayer.getPlayerState() === 1) window.__srYtPlayer.pauseVideo();
-        else window.__srYtPlayer.playVideo();
-      } catch(e){}
-    });
-    box.insertBefore(tap, close);
-    box.setAttribute("data-sr-state", "playing");
+    box.setAttribute("data-sr-state", "playing-under-overlay");
+    window.__srRevealTimeout = setTimeout(function(){
+      window.__srRevealTimeout = null;
+      if (window.__srActivePlayer !== box) return;
+      revealed = true;
+      mount.classList.remove("sr-hidden");
+      overlay.classList.add("sr-fade");
+      window.__srFadeTimeout = setTimeout(function(){
+        window.__srFadeTimeout = null;
+        if (window.__srActivePlayer !== box) return;
+        overlay.remove();
+        box.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = "none"; });
+        close.classList.remove("sr-close-loading");
+        var tap = document.createElement("button");
+        tap.type = "button";
+        tap.className = "sr-tap";
+        tap.setAttribute("aria-label", "Pause or resume this portion");
+        tap.addEventListener("click", function(){
+          if (!window.__srYtPlayer) return;
+          try {
+            if (window.__srYtPlayer.getPlayerState() === 1) window.__srYtPlayer.pauseVideo();
+            else window.__srYtPlayer.playVideo();
+          } catch(e){}
+        });
+        box.insertBefore(tap, close);
+        box.setAttribute("data-sr-state", "playing");
+      }, 500);
+    }, 3000);
   }
   function fail(){
     /* API failed/timed out before playing: back to the slide, the
