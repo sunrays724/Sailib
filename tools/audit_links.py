@@ -196,7 +196,10 @@ for (const [kind, key] of Object.entries(KINDMAP)) {
       noCaption: (d.noCaptionVideos || []).length,
       fullTranscriptFile: d.fullTranscriptFile || '',
       screenRead: d.screenRead ? {dir: d.screenRead.dir,
-        slides: (d.screenRead.slides || []).map(s => ({sec: s.sec, s: s.s, img: s.img}))} : null,
+        slides: (d.screenRead.slides || []).map(s => ({sec: s.sec, s: s.s, img: s.img,
+          p: s.p ?? null, pEn: s.pEn ?? null, pTe: s.pTe ?? null}))} : null,
+      clipOriginals: (d.sections || []).map(s => s.clipOriginal || null),
+      hasTe: !!(d.teluguSections || d.telugu),
       relatedReading: (d.relatedReading || []).map(x => ({href: x.href, section: x.section})),
       fullSatsangHash: d.fullSatsang ? (d.fullSatsang.hash || '') : '',
       eventParts: (d.eventParts || []).map(x => x.hash || ''),
@@ -361,6 +364,34 @@ def lang_anchors(prefix, meta):
             for n in meta["ns"]]
 
 
+def sr_read_anchors(d):
+    """Mirror srReadLinkHtml: per screenshot, the paragraph anchor its
+    తె/EN caption icon links to (English slide -> pt-te-<sec>-p<pTe>,
+    Telugu slide -> pt-<sec>-p<pEn>; p=0 title -> section anchor).
+    Slide language per section from clipOriginal, carried forward."""
+    en, te, cur = [], [], "en"
+    sec_lang = []
+    for orig in d.get("clipOriginals") or []:
+        if orig:
+            cur = "te" if orig.startswith("Telugu") else "en"
+        sec_lang.append(cur)
+    for sl in d["screenRead"]["slides"]:
+        lang = sec_lang[sl["sec"] - 1] if 1 <= sl["sec"] <= len(sec_lang) else "en"
+        if lang != "te":
+            if not d.get("hasTe"):
+                continue
+            para = sl["pTe"] if sl.get("pTe") is not None else sl.get("p")
+            a = f"pt-te-{sl['sec']}" + (f"-p{para}" if para else "")
+            if a not in te:
+                te.append(a)
+        else:
+            para = sl["pEn"] if sl.get("pEn") is not None else sl.get("p")
+            a = f"pt-{sl['sec']}" + (f"-p{para}" if para else "")
+            if a not in en:
+                en.append(a)
+    return en, te
+
+
 def rendered(d):
     """Mirror the renderers: (anchors_by_pane, copy_link_suffixes,
     toc_checks) where toc_checks are (target, pane) data-go jumps that
@@ -425,6 +456,11 @@ def rendered(d):
                 copy_links += [f"sr-topic-{n}" for n in secs]
                 copy_links += [f"sr-{s['s']}"
                                for s in d["screenRead"]["slides"]]
+                _en_a, _te_a = sr_read_anchors(d)
+                pane("en").extend(a for a in _en_a if a not in pane("en"))
+                if _te_a:
+                    pane("te").extend(a for a in _te_a
+                                      if a not in pane("te"))
         else:
             # Non-quiz branch (Phase 2 fix): *Sections panes render via
             # quizLangPane exactly like the quiz branch (23 July 2006
@@ -468,6 +504,11 @@ def rendered(d):
                 copy_links += [f"sr-topic-{n}" for n in secs]
                 copy_links += [f"sr-{s['s']}"
                                for s in d["screenRead"]["slides"]]
+                _en_a, _te_a = sr_read_anchors(d)
+                pane("en").extend(a for a in _en_a if a not in pane("en"))
+                if _te_a:
+                    pane("te").extend(a for a in _te_a
+                                      if a not in pane("te"))
         if d["topicsNav"]:
             # Clips & topics sits outside the panes; resolveJumpAnchor
             # rewrites pt-N -> pt-<pane>-N, clip-N -> clip-<pane>-N.
@@ -997,11 +1038,13 @@ def main(argv=None):
     router_accepts = {}
     for probe in ["sr-2216", "sr-topic-1", "dtranscript-screen",
                   "pt-orig-1", "pt-1", "pt-te-1", "clip-1", "clip-orig-1",
-                  "dtranscript-orig", "dsummary-te", "story-pending-1"]:
+                  "dtranscript-orig", "dsummary-te", "story-pending-1",
+                  "pt-1-p1", "pt-te-1-p1"]:
         router_accepts[probe] = bool(route_re and route_re.match(probe))
         audit.count(cat, f"router_accepts:{probe}",
                     1 if router_accepts[probe] else 0)
-    for probe in ["sr-2216", "sr-topic-1", "dtranscript-screen", "pt-orig-1"]:
+    for probe in ["sr-2216", "sr-topic-1", "dtranscript-screen", "pt-orig-1",
+                  "pt-1-p1", "pt-te-1-p1"]:
         if not router_accepts[probe]:
             audit.fail(cat, "digests page route()", f"#<digest>/{probe}",
                        "router regex does not accept this suffix on a "
@@ -1010,8 +1053,10 @@ def main(argv=None):
     # head, lazy inline-play facade, no eager iframe in Screen Read.
     shell = data.get("shell_text", "")
     for needle, why in [
-            ("shareLinkHtml(canonical, 'sr-' + sl.s)",
+            ("shareLinkHtml(canonical, 'sr-' + sl.s, 'Copy link to this screenshot')",
              "per-screenshot Copy link"),
+            ("data-sr-read", "caption read-in-translation icon"),
+            ("SR_YT_ICON", "caption YouTube icon"),
             ("shareLinkHtml(canonical, 'sr-topic-' + (i + 1))",
              "per-topic Copy link"),
             ("shareLinkHtml(canonical, 'dtranscript-screen')",

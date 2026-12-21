@@ -560,6 +560,14 @@
   .sr-close{position:absolute;top:8px;right:54px;z-index:5;border:0;border-radius:999px;background:rgba(20,12,6,.72);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
   .sr-fig figcaption{flex-wrap:wrap;align-items:center}
   .sr-fig figcaption .section-share{margin-left:auto}
+  /* caption icons (Sai, 2026-12-20): YouTube + read-in-translation,
+     compact, >=38px tap targets, caption stays one clean line */
+  .sr-cap-icons{display:inline-flex;align-items:center;gap:8px}
+  .sr-icon-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-size:.82rem;font-weight:800;line-height:1;text-decoration:none}
+  .sr-icon-btn:hover{border-color:var(--accent)}
+  .sr-icon-btn svg{display:block}
+  .transcript-entry .body p{scroll-margin-top:14px;border-radius:6px}
+  .transcript-entry .body p.flash{outline:3px solid var(--accent);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -1661,10 +1669,12 @@ function renderQuizBody(quiz){
 
 /* Per-section share link: absolute URL of the section's router anchor.
    The anchor is a real link (long-press copy works); a tap copies it. */
-function shareLinkHtml(canonical, sectionId){
+function shareLinkHtml(canonical, sectionId, hoverTitle){
   if (!canonical) return '';
   var url = 'https://pathofsai.com/digests/#' + canonical + '/' + sectionId;
-  return '<a class="section-time section-share" href="' + esc(url) + '" target="_self" onclick="return copyDigestShare(this, event);">Copy link</a>';
+  return '<a class="section-time section-share" href="' + esc(url) + '" target="_self"' +
+    (hoverTitle ? ' title="' + esc(hoverTitle) + '" aria-label="' + esc(hoverTitle) + '"' : '') +
+    ' onclick="return copyDigestShare(this, event);">Copy link</a>';
 }
 function copyDigestShare(a, e){
   if (e) e.preventDefault();
@@ -1691,6 +1701,8 @@ function fallbackDigestCopy(text){
 function langOfAnchor(sectionAnchor){
   if (!sectionAnchor) return "";
   if (/^sr-\d+$/.test(sectionAnchor) || /^sr-topic-\d+$/.test(sectionAnchor)) return "screen";
+  if (/^pt-te-\d+(?:-p\d+)?$/.test(sectionAnchor)) return "te";
+  if (/^pt-\d+-p\d+$/.test(sectionAnchor)) return "en";
   var m = /^(?:pt|clip|dsummary|dkeypoints|dtranscript)-(orig|te|hi|bn|screen)(?:-\d+)?$/.exec(sectionAnchor);
   return m ? m[1] : "";
 }
@@ -2247,6 +2259,42 @@ function playSrPortion(btn){
     });
   }).catch(function(){ fail(); });
 }
+/* Caption icons (Sai, 2026-12-20): compact YouTube icon instead of the
+   "Watch on YouTube" text, plus a read-in-translation icon -- English
+   slide -> తె (Telugu pane), Telugu slide -> EN (English pane) -- landing
+   on that slide's paragraph (pTe/pEn mapping; title slides p=0 land on
+   the section top). Slide language is per-section from clipOriginal,
+   carried forward across a clip's sections (mixed clips follow their
+   first-named language; no per-slide language field exists). */
+var SR_YT_ICON = '<svg width="22" height="16" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="#ff0033"/><path d="M11.5 5.5v9l8-4.5z" fill="#fff"/></svg>';
+/* Hover wording must be accurate (Sai, 2026-12-20): "AI translation"
+   only where the digest's aiTranslation marking says that pane/section
+   is AI-based. Official/hand Telugu (Dec 19 evening Mind sections 1-2
+   official Rose Petals; enjoy-life sections 5-6 hand text) reads plain
+   "Read Telugu translation". */
+function srTranslationIsAi(d, sl, toTe){
+  var t = (d.aiTranslation && d.aiTranslation.translation) || "";
+  if (toTe) {
+    var m = /Telugu for[^;]*\(sections? ([\d\u2013-]+)\)/.exec(t);
+    if (m) {
+      var parts = m[1].split(/[\u2013-]/).map(Number);
+      return sl.sec >= parts[0] && sl.sec <= (parts[1] || parts[0]);
+    }
+    return /Telugu/.test(t);
+  }
+  return /English/.test(t);
+}
+function srReadLinkHtml(d, canonical, sl, slideLang){
+  var toTe = slideLang !== "te";
+  if (toTe && !(d.teluguSections || d.telugu)) return "";
+  var para = toTe ? (sl.pTe != null ? sl.pTe : sl.p) : (sl.pEn != null ? sl.pEn : sl.p);
+  var anchor = (toTe ? "pt-te-" : "pt-") + sl.sec + (para > 0 ? "-p" + para : "");
+  var label = "Read " + (toTe ? "Telugu" : "English") +
+    (srTranslationIsAi(d, sl, toTe) ? " AI translation" : " translation");
+  return '<a class="sr-icon-btn" href="#' + esc(canonical) + '/' + anchor + '" data-sr-read="' + anchor +
+    '" title="' + label + '" aria-label="' + label + '"' + (toTe ? ' lang="te"' : '') + '>' +
+    (toTe ? "తె" : "EN") + '</a>';
+}
 function renderScreenReadPane(d, canonical){
   var L = READALONG_LANGS.screen;
   var html = '<div class="lang-pane" data-lang-pane="screen">';
@@ -2259,6 +2307,11 @@ function renderScreenReadPane(d, canonical){
   var nextStart = {};
   allSlides.forEach(function(sl, i){ nextStart[sl.s] = (i + 1 < allSlides.length) ? allSlides[i + 1].s : null; });
   var vid = d.videoPrivate ? null : youtubeVideoId(d.video);
+  var secLang = [], curLang = "en";
+  d.sections.forEach(function(section){
+    if (section.clipOriginal) curLang = /^Telugu/.test(section.clipOriginal) ? "te" : "en";
+    secLang.push(curLang);
+  });
   d.sections.forEach(function(section, i){
     var slides = srSlides(d, i + 1);
     if (!slides.length) return;
@@ -2281,8 +2334,11 @@ function renderScreenReadPane(d, canonical){
           ' aria-label="Play this portion ' + range + '" title="Play this portion ' + range + '">▶</button>';
       }
       html += '</div><figcaption><span>' + range + '</span>' +
-        '<a href="' + esc(href) + '" target="_blank" rel="noopener">▶ Watch on YouTube</a>' +
-        shareLinkHtml(canonical, 'sr-' + sl.s) +
+        '<span class="sr-cap-icons">' +
+        '<a class="sr-icon-btn" href="' + esc(href) + '" target="_blank" rel="noopener" title="Watch on YouTube" aria-label="Watch on YouTube at ' + t + '">' + SR_YT_ICON + '</a>' +
+        srReadLinkHtml(d, canonical, sl, secLang[i]) +
+        '</span>' +
+        shareLinkHtml(canonical, 'sr-' + sl.s, 'Copy link to this screenshot') +
         (vid ? '' : '<span>Inline play unavailable for this video</span>') +
         '</figcaption></figure>';
     });
@@ -2653,26 +2709,36 @@ function prevNextHtml(cur){
 /* Scroll to a deep-link anchor inside the open digest: switch to its
    pane first, then scroll, retrying once layout/lazy images settle so
    a fresh load lands exactly on the slide/section. */
+/* Paragraph anchor pt-<sec>-p<para> / pt-te-<sec>-p<para>: the slide's
+   paragraph inside that section article (pEn/pTe mapping). */
+function resolveParaAnchor(sectionAnchor){
+  var m = /^pt-(te-)?(\d+)-p(\d+)$/.exec(sectionAnchor || "");
+  if (!m) return null;
+  var article = document.getElementById("pt-" + (m[1] || "") + m[2]);
+  if (!article) return null;
+  var paras = article.querySelectorAll(".body p");
+  return paras[Number(m[3]) - 1] || article;
+}
 function scrollToSectionAnchor(sectionAnchor, smooth){
   var anchorLang = langOfAnchor(sectionAnchor);
   if (anchorLang) activateLangTab(anchorLang);
-  var el = document.getElementById(sectionAnchor);
+  var el = resolveParaAnchor(sectionAnchor) || document.getElementById(sectionAnchor);
   if (!el || !el.scrollIntoView) { window.scrollTo(0, 0); return false; }
   var behavior = (smooth && !reducedMotion()) ? "smooth" : "auto";
   el.scrollIntoView({behavior: behavior, block: "start"});
   if (!smooth) {
     window.requestAnimationFrame(function(){
-      var again = document.getElementById(sectionAnchor);
+      var again = resolveParaAnchor(sectionAnchor) || document.getElementById(sectionAnchor);
       if (again) again.scrollIntoView({behavior: "auto", block: "start"});
     });
     setTimeout(function(){
-      var again = document.getElementById(sectionAnchor);
+      var again = resolveParaAnchor(sectionAnchor) || document.getElementById(sectionAnchor);
       if (again) again.scrollIntoView({behavior: "auto", block: "start"});
     }, 400);
     var img = el.querySelector ? el.querySelector("img[loading=lazy]") : null;
     if (img && !img.complete) {
       img.addEventListener("load", function(){
-        var again = document.getElementById(sectionAnchor);
+        var again = resolveParaAnchor(sectionAnchor) || document.getElementById(sectionAnchor);
         if (again) again.scrollIntoView({behavior: "auto", block: "start"});
       }, {once: true});
     }
@@ -2724,7 +2790,7 @@ function route(e, routeKey){
   var slash = h.indexOf("/");
   if (slash > 0) {
     var base = h.slice(0, slash), sec = h.slice(slash + 1);
-    if (registry[base] && /^(pt-\d+|pt-orig-\d+|pt-te-\d+|pt-hi-\d+|pt-bn-\d+|clip-\d+|clip-orig-\d+|clip-te-\d+|clip-hi-\d+|clip-bn-\d+|sr-\d+|sr-topic-\d+|dsummary|dsummary-te|dsummary-hi|dsummary-bn|dkeypoints|dkeypoints-te|dkeypoints-hi|dkeypoints-bn|dtranscript|dtranscript-orig|dtranscript-te|dtranscript-hi|dtranscript-bn|dtranscript-screen|telugu-version|story-[a-z0-9-]+-\d+|story-pending-\d+)$/.test(sec)) {
+    if (registry[base] && /^(pt-\d+|pt-\d+-p\d+|pt-orig-\d+|pt-te-\d+|pt-te-\d+-p\d+|pt-hi-\d+|pt-bn-\d+|clip-\d+|clip-orig-\d+|clip-te-\d+|clip-hi-\d+|clip-bn-\d+|sr-\d+|sr-topic-\d+|dsummary|dsummary-te|dsummary-hi|dsummary-bn|dkeypoints|dkeypoints-te|dkeypoints-hi|dkeypoints-bn|dtranscript|dtranscript-orig|dtranscript-te|dtranscript-hi|dtranscript-bn|dtranscript-screen|telugu-version|story-[a-z0-9-]+-\d+|story-pending-\d+)$/.test(sec)) {
       sectionAnchor = sec;
       h = base;
     }
@@ -2856,6 +2922,25 @@ document.getElementById("digest").addEventListener("click", function(e){
   el.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block: "start"});
   el.classList.add("flash");
   setTimeout(function(){ el.classList.remove("flash"); }, 2400);
+});
+/* తె/EN beside a screenshot: switch to the translation pane and land
+   on that slide's paragraph (href carries the same anchor, so a fresh
+   load / long-press copy lands there too via the router). */
+document.getElementById("digest").addEventListener("click", function(e){
+  var a = e.target && e.target.closest ? e.target.closest("[data-sr-read]") : null;
+  if (!a) return;
+  e.preventDefault();
+  var anchor = a.getAttribute("data-sr-read");
+  var lang = langOfAnchor(anchor);
+  if (lang) activateLangTab(lang);
+  var el = resolveParaAnchor(anchor) || document.getElementById(anchor);
+  if (!el) return;
+  el.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block: "start"});
+  el.classList.add("flash");
+  setTimeout(function(){ el.classList.remove("flash"); }, 2400);
+  if (window.history && window.history.replaceState && window.currentDigestKey) {
+    window.history.replaceState(null, "", "#" + window.currentDigestKey + "/" + anchor);
+  }
 });
 /* Inline Screen Read play: tap ▶ to play that slide's portion in place;
    ✕ Stop (or tapping another slide's ▶) restores the screenshot. */
