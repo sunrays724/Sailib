@@ -541,22 +541,23 @@
   .sr-play{position:absolute;top:8px;right:8px;z-index:4;width:38px;height:38px;border:0;border-radius:50%;background:rgba(20,12,6,.55);color:#fff;font-size:.95rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-left:3px}
   .sr-play:hover,.sr-play:focus-visible{background:rgba(20,12,6,.85);outline:3px solid var(--accent);outline-offset:2px}
   .sr-media iframe,.sr-media .sr-player-mount{position:absolute;inset:0;z-index:0;width:100%;height:100%;border:0}
-  /* no black screen / no YouTube chrome (Sai, 2026-12-20): a copy of
-     the slide screenshot sits as an opaque overlay ON TOP of the
-     player from the tap until playback is confirmed inside the
-     portion and YouTube's initial title/controls chrome has faded
-     (~3s of playing), then it fades out revealing the clean slide.
-     Audio may start under the overlay; text stays readable. */
-  .sr-media .sr-overlay{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:opacity .45s ease}
-  .sr-media .sr-overlay.sr-fade{opacity:0}
+  /* no black screen / no YouTube chrome, ever (Sai, 2026-12-20): a
+     copy of the slide screenshot sits as an opaque overlay ON TOP of
+     the player for the ENTIRE portion -- no reveal. YouTube flashes
+     its title/avatar/pause/share/logo chrome on start and on
+     tap-pause and the API cannot suppress that, so the video is
+     never shown at all: audio plays under the readable slide
+     (readability is primary; listening is for clarification).
+     Tapping the slide toggles pause/resume via the API. */
+  .sr-media .sr-overlay{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:cover;cursor:pointer}
   .sr-media .sr-player-mount.sr-hidden{visibility:hidden;pointer-events:none}
   .sr-play.sr-loading{padding-left:0;pointer-events:none;background:rgba(20,12,6,.85)}
+  /* corner indicator while playing: small pause glyph, tap toggles */
+  .sr-play.sr-playing{padding-left:0;font-size:.62rem;letter-spacing:1px;background:rgba(20,12,6,.72)}
   .sr-play.sr-loading::after{content:"";width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:sr-spin .8s linear infinite}
   @keyframes sr-spin{to{transform:rotate(360deg)}}
-  .sr-tap{position:absolute;inset:0;z-index:1;background:transparent;border:0;cursor:pointer;padding:0}
-  .sr-close{position:absolute;top:8px;right:8px;z-index:5;border:0;border-radius:999px;background:rgba(20,12,6,.72);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
-  /* during loading the spinner holds the corner; Stop sits beside it */
-  .sr-close.sr-close-loading{right:54px}
+  /* corner indicator holds the corner; Stop sits beside it */
+  .sr-close{position:absolute;top:8px;right:54px;z-index:5;border:0;border-radius:999px;background:rgba(20,12,6,.72);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
   .sr-fig figcaption{flex-wrap:wrap;align-items:center}
   .sr-fig figcaption .section-share{margin-left:auto}
 </style>
@@ -1800,7 +1801,7 @@ var READALONG_LANGS = {
   te: {label:"తెలుగులో", toc:"విషయసూచిక", summaryTitle:"సారాంశం (తెలుగులో)", transcriptTitle:"తెలుగులో సత్సంగం", keyTitle:"ముఖ్యాంశాలు"},
   hi: {label:"हिंदी में", toc:"विषयसूची", summaryTitle:"सारांश (हिंदी में)", transcriptTitle:"हिंदी में सत्संग", transcriptSub:"हिंदी अनुवाद — वही विभाग, वही समय।", keyTitle:"मुख्य बिंदु"},
   bn: {label:"বাংলায়", toc:"সূচিপত্র", summaryTitle:"সারাংশ (বাংলায়)", transcriptTitle:"বাংলায় সৎসঙ্গ", transcriptSub:"বাংলা অনুবাদ — একই বিভাগ, একই সময়।", keyTitle:"মূল বিষয়গুলি"},
-  screen: {label:"🖼 Screen Read", toc:"Contents", summaryTitle:"", transcriptTitle:"Screen Read — the slides as shown", transcriptSub:"Every discourse slide, in order. Tap ▶ on a screenshot to play just that portion here.", keyTitle:""}
+  screen: {label:"🖼 Screen Read", toc:"Contents", summaryTitle:"", transcriptTitle:"Screen Read — the slides as shown", transcriptSub:"Every discourse slide, in order. Tap ▶ to hear just that portion here — the slide stays on screen while it plays; tap the slide to pause or resume.", keyTitle:""}
 };
 function digestLangs(d){
   var langs = d.originalSections ? ["orig", "en"] : ["en"];
@@ -2019,16 +2020,18 @@ function restoreSrPlayer(){
   window.__srActivePlayer = null;
   if (window.__srPoll) { clearInterval(window.__srPoll); window.__srPoll = null; }
   if (window.__srLoadTimeout) { clearTimeout(window.__srLoadTimeout); window.__srLoadTimeout = null; }
-  if (window.__srRevealTimeout) { clearTimeout(window.__srRevealTimeout); window.__srRevealTimeout = null; }
-  if (window.__srFadeTimeout) { clearTimeout(window.__srFadeTimeout); window.__srFadeTimeout = null; }
   if (window.__srYtPlayer) {
     try { window.__srYtPlayer.destroy(); } catch(e){}
     window.__srYtPlayer = null;
   }
-  active.querySelectorAll("iframe, .sr-player-mount, .sr-close, .sr-tap, .sr-overlay").forEach(function(el){ el.remove(); });
-  active.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = ""; });
+  active.querySelectorAll("iframe, .sr-player-mount, .sr-close, .sr-overlay").forEach(function(el){ el.remove(); });
   var btn = active.querySelector(".sr-play");
-  if (btn) { btn.classList.remove("sr-loading"); btn.textContent = "▶"; btn.removeAttribute("aria-busy"); }
+  if (btn) {
+    btn.classList.remove("sr-loading", "sr-playing");
+    btn.textContent = "▶";
+    btn.removeAttribute("aria-busy");
+    if (btn.__srLabel) { btn.setAttribute("aria-label", btn.__srLabel); btn.title = btn.__srLabel; }
+  }
   active.removeAttribute("data-sr-state");
 }
 /* Load the YouTube IFrame API once, on first intent (hover/focus/tap
@@ -2050,25 +2053,45 @@ function loadYtApi(){
   });
   return window.__ytApiPromise;
 }
+/* Tap slide / corner indicator: pause or resume via the API. The
+   overlay never lifts, so YouTube's pause chrome is never visible;
+   the corner glyph flips between pause and play instead. */
+function toggleSrPlayback(){
+  if (!window.__srActivePlayer || !window.__srYtPlayer) return;
+  try {
+    if (window.__srYtPlayer.getPlayerState() === 1) window.__srYtPlayer.pauseVideo();
+    else window.__srYtPlayer.playVideo();
+  } catch(e){}
+}
 function playSrPortion(btn){
   var box = btn.closest ? btn.closest(".sr-media") : null;
   if (!box) return;
   if (window.__srActivePlayer && window.__srActivePlayer !== box) restoreSrPlayer();
-  if (window.__srActivePlayer === box) return;
+  if (window.__srActivePlayer === box) {
+    /* corner indicator tapped while active: toggle pause/resume.
+       (During loading it is pointer-events:none, so this only
+       fires once playing/paused.) */
+    toggleSrPlayback();
+    return;
+  }
   var vid = btn.getAttribute("data-video-id");
   var start = parseInt(btn.getAttribute("data-start"), 10) || 0;
   var end = parseInt(btn.getAttribute("data-end"), 10) || 0;
-  /* No black screen / no YouTube chrome (Sai, 2026-12-20): a copy
-     of the slide screenshot overlays the player (z-index above the
-     iframe, below Stop; spinner in the corner above the overlay)
-     from the tap until playback is confirmed inside the portion
-     AND ~3s of playing has let YouTube's initial title/controls
-     chrome fade; then the overlay fades out revealing the clean
-     playing slide. Audio may start under the overlay -- the text
-     stays readable throughout. When the portion ends (or Stop is
-     tapped) the original slide + corner button come back
-     automatically -- the reader returns to the very slide they
-     started from, never stranded on YouTube's end/replay screen. */
+  /* No black screen / no YouTube chrome, ever (Sai, 2026-12-20):
+     a copy of the slide screenshot overlays the player (z-index
+     above the iframe, below Stop; corner indicator above the
+     overlay) for the ENTIRE portion -- there is no reveal. The
+     earlier fade-to-video still flashed YouTube's title/avatar/
+     pause/share/logo chrome on start and on tap-pause (Sai's
+     phone screenshot), and the API cannot suppress that chrome,
+     so the video is never shown: audio plays under the readable
+     slide, which is Sai's stated preference (readability primary,
+     listening for clarification). Tapping the slide or the corner
+     indicator toggles pause/resume via the API. When the portion
+     ends (or Stop is tapped) the player is destroyed and the
+     original slide + corner button come back automatically --
+     never stranded on YouTube's end/replay screen. */
+  btn.__srLabel = btn.getAttribute("aria-label");
   btn.classList.add("sr-loading");
   btn.textContent = "";
   btn.setAttribute("aria-busy", "true");
@@ -2081,55 +2104,47 @@ function playSrPortion(btn){
   overlay.className = "sr-overlay";
   overlay.alt = "";
   overlay.setAttribute("aria-hidden", "true");
+  overlay.title = "Tap to pause or resume";
   if (shot) overlay.src = shot.currentSrc || shot.src;
+  overlay.addEventListener("click", function(){ toggleSrPlayback(); });
   box.appendChild(overlay);
   var close = document.createElement("button");
   close.type = "button";
-  close.className = "sr-close sr-close-loading";
+  close.className = "sr-close";
   close.textContent = "\u2715 Stop";
   close.setAttribute("aria-label", "Stop playing and show the screenshot again");
   box.appendChild(close);
   window.__srActivePlayer = box;
-  var revealed = false, revealScheduled = false;
-  function reveal(){
-    /* first confirmed playing inside the portion: wait out the
-       initial YouTube chrome under the overlay, then fade it */
-    if (revealed || revealScheduled || window.__srActivePlayer !== box) return;
-    revealScheduled = true;
+  var confirmed = false;
+  function setIndicator(playing){
+    btn.classList.remove("sr-loading");
+    btn.removeAttribute("aria-busy");
+    if (playing) {
+      btn.classList.add("sr-playing");
+      btn.textContent = "\u275a\u275a";
+      btn.setAttribute("aria-label", "Pause this portion");
+      btn.title = "Pause this portion";
+      box.setAttribute("data-sr-state", "playing");
+    } else {
+      btn.classList.remove("sr-playing");
+      btn.textContent = "\u25b6";
+      btn.setAttribute("aria-label", "Resume this portion");
+      btn.title = "Resume this portion";
+      box.setAttribute("data-sr-state", "paused");
+    }
+  }
+  function confirmPlaying(){
+    /* first confirmed playing inside the portion: spinner becomes
+       the corner pause glyph; the overlay stays for good */
+    if (confirmed || window.__srActivePlayer !== box) return;
+    confirmed = true;
     if (window.__srLoadTimeout) { clearTimeout(window.__srLoadTimeout); window.__srLoadTimeout = null; }
-    box.setAttribute("data-sr-state", "playing-under-overlay");
-    window.__srRevealTimeout = setTimeout(function(){
-      window.__srRevealTimeout = null;
-      if (window.__srActivePlayer !== box) return;
-      revealed = true;
-      mount.classList.remove("sr-hidden");
-      overlay.classList.add("sr-fade");
-      window.__srFadeTimeout = setTimeout(function(){
-        window.__srFadeTimeout = null;
-        if (window.__srActivePlayer !== box) return;
-        overlay.remove();
-        box.querySelectorAll(".sr-shot, .sr-play").forEach(function(el){ el.style.display = "none"; });
-        close.classList.remove("sr-close-loading");
-        var tap = document.createElement("button");
-        tap.type = "button";
-        tap.className = "sr-tap";
-        tap.setAttribute("aria-label", "Pause or resume this portion");
-        tap.addEventListener("click", function(){
-          if (!window.__srYtPlayer) return;
-          try {
-            if (window.__srYtPlayer.getPlayerState() === 1) window.__srYtPlayer.pauseVideo();
-            else window.__srYtPlayer.playVideo();
-          } catch(e){}
-        });
-        box.insertBefore(tap, close);
-        box.setAttribute("data-sr-state", "playing");
-      }, 500);
-    }, 3000);
+    setIndicator(true);
   }
   function fail(){
-    /* API failed/timed out before playing: back to the slide, the
-       corner button and Watch on YouTube remain -- no black box */
-    if (window.__srActivePlayer === box && !revealed) restoreSrPlayer();
+    /* API failed/timed out/errored: back to the slide, the corner
+       button and Watch on YouTube remain -- no black box */
+    if (window.__srActivePlayer === box) restoreSrPlayer();
   }
   window.__srLoadTimeout = setTimeout(fail, 15000);
   /* The plain embed's start= is not honoured for every video: on the
@@ -2137,8 +2152,8 @@ function playSrPortion(btn){
      0:37:06 (Sai's screenshot, 2026-12-20) -- a signed-in resume
      position / live-edge jump overrides it. So drive the player via
      the IFrame API: explicit seekTo(start) on ready (and re-seek if
-     the position is still far from start once playing), reveal only
-     once playing inside the portion, auto-restore at end. */
+     the position is still far from start once playing), confirm
+     only once playing inside the portion, auto-restore at end. */
   loadYtApi().then(function(YT){
     if (window.__srActivePlayer !== box) return;
     var seeks = 0;
@@ -2151,8 +2166,9 @@ function playSrPortion(btn){
       /* no YouTube chrome popping over the slide (Sai, 2026-12-20):
          controls/branding/annotations/keyboard/fullscreen off; our
          own Stop + auto-restore + tap-to-pause are the controls.
-         YouTube may still flash its title/logo briefly -- that part
-         cannot be suppressed via the API. */
+         Its title/logo chrome still flashes on start/pause and
+         cannot be suppressed via the API -- which is why the slide
+         overlay covers the player for the entire portion. */
       playerVars: { autoplay: 1, start: start, end: end || undefined,
         rel: 0, playsinline: 1, controls: 0, modestbranding: 1,
         iv_load_policy: 3, disablekb: 1, fs: 0, origin: location.origin },
@@ -2169,7 +2185,7 @@ function playSrPortion(btn){
             var t = 0, state = -1;
             try { t = ev.target.getCurrentTime() || 0; state = ev.target.getPlayerState(); } catch(e){ return; }
             if (end && t >= end) { restoreSrPlayer(); return; }
-            if (!revealed && state === 1 && atPortion(t)) reveal();
+            if (state === 1 && atPortion(t)) confirmPlaying();
             /* position nowhere near the portion (resume/live-edge
                override): seek again, at most 3 times */
             if (seeks < 3 && t > 0 && (t < start - 3 || (end && t > end + 3))) {
@@ -2185,7 +2201,9 @@ function playSrPortion(btn){
           try { t = ev.target.getCurrentTime() || 0; } catch(e){}
           /* ended, or paused at the portion's end: back to the slide */
           if (ev.data === 0 || (ev.data === 2 && end && t >= end - 1)) { restoreSrPlayer(); return; }
-          if (!revealed && ev.data === 1 && atPortion(t)) reveal();
+          if (ev.data === 1 && atPortion(t)) confirmPlaying();
+          else if (confirmed && ev.data === 1) setIndicator(true);
+          else if (confirmed && ev.data === 2) setIndicator(false);
         },
         onError: function(){ fail(); }
       }
