@@ -2215,7 +2215,12 @@ function renderScreenReadPane(d, canonical){
       var range = end ? t + '–' + srTime(end) : t;
       html += '<figure class="sr-fig" id="sr-' + sl.s + '"><div class="sr-media">' +
         '<img class="sr-shot" src="' + esc(d.screenRead.dir + sl.img) + '" alt="Slide at ' + t + '" loading="lazy" width="640" height="360">';
-      if (vid) {
+      /* no play option on title slides (Sai, 2026-12-20): p===0 marks
+         the title card ("The Mind", "MEDITATION", Saipatham cards) --
+         nothing to listen to. Duration is NOT the test: s values are
+         storyboard-approximate, so real slides can show 1-2s ranges.
+         Screenshot, caption, Watch on YouTube and Copy link stay. */
+      if (vid && sl.p !== 0) {
         html += '<button type="button" class="sr-play" data-sr-play data-video-id="' + esc(vid) +
           '" data-start="' + sl.s + '"' + (end ? ' data-end="' + end + '"' : '') +
           ' aria-label="Play this portion ' + range + '" title="Play this portion ' + range + '">▶</button>';
