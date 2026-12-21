@@ -2018,6 +2018,7 @@ function restoreSrPlayer(){
   var active = window.__srActivePlayer;
   if (!active) return;
   window.__srActivePlayer = null;
+  window.__srSession = null;
   if (window.__srPoll) { clearInterval(window.__srPoll); window.__srPoll = null; }
   if (window.__srLoadTimeout) { clearTimeout(window.__srLoadTimeout); window.__srLoadTimeout = null; }
   if (window.__srYtPlayer) {
@@ -2057,11 +2058,26 @@ function loadYtApi(){
    overlay never lifts, so YouTube's pause chrome is never visible;
    the corner glyph flips between pause and play instead. */
 function toggleSrPlayback(){
-  if (!window.__srActivePlayer || !window.__srYtPlayer) return;
+  var s = window.__srSession;
+  if (!window.__srActivePlayer || !window.__srYtPlayer || !s) return;
+  /* Explicit desired state, never getPlayerState(): that read can be
+     stale right after a pause (still reporting playing), so a resume
+     tap re-paused instead of resuming and the glyph never flipped
+     back (browser-verified FAIL, 2026-12-20). Flip desired, drive
+     the glyph from it immediately, and let the poll enforce it. */
+  s.desired = (s.desired === "playing") ? "paused" : "playing";
+  if (s.confirmed) s.setIndicator(s.desired === "playing");
   try {
-    if (window.__srYtPlayer.getPlayerState() === 1) window.__srYtPlayer.pauseVideo();
-    else window.__srYtPlayer.playVideo();
+    if (s.desired === "paused") {
+      window.__srYtPlayer.pauseVideo();
+    } else {
+      /* resume seek guard: only seek if position left the portion */
+      var t = window.__srYtPlayer.getCurrentTime() || 0;
+      if (t < s.start - 2 || (s.end && t >= s.end)) window.__srYtPlayer.seekTo(s.start, true);
+      window.__srYtPlayer.playVideo();
+    }
   } catch(e){}
+  s.lastEnforce = Date.now();
 }
 function playSrPortion(btn){
   var box = btn.closest ? btn.closest(".sr-media") : null;
@@ -2115,6 +2131,9 @@ function playSrPortion(btn){
   close.setAttribute("aria-label", "Stop playing and show the screenshot again");
   box.appendChild(close);
   window.__srActivePlayer = box;
+  var session = { box: box, start: start, end: end, desired: "playing",
+    confirmed: false, lastEnforce: 0, setIndicator: null };
+  window.__srSession = session;
   var confirmed = false;
   function setIndicator(playing){
     btn.classList.remove("sr-loading");
@@ -2133,13 +2152,15 @@ function playSrPortion(btn){
       box.setAttribute("data-sr-state", "paused");
     }
   }
+  session.setIndicator = setIndicator;
   function confirmPlaying(){
     /* first confirmed playing inside the portion: spinner becomes
        the corner pause glyph; the overlay stays for good */
     if (confirmed || window.__srActivePlayer !== box) return;
     confirmed = true;
+    session.confirmed = true;
     if (window.__srLoadTimeout) { clearTimeout(window.__srLoadTimeout); window.__srLoadTimeout = null; }
-    setIndicator(true);
+    setIndicator(session.desired === "playing");
   }
   function fail(){
     /* API failed/timed out/errored: back to the slide, the corner
@@ -2187,11 +2208,26 @@ function playSrPortion(btn){
             if (end && t >= end) { restoreSrPlayer(); return; }
             if (state === 1 && atPortion(t)) confirmPlaying();
             /* position nowhere near the portion (resume/live-edge
-               override): seek again, at most 3 times */
-            if (seeks < 3 && t > 0 && (t < start - 3 || (end && t > end + 3))) {
+               override): seek again, at most 3 times -- but never
+               while the user has paused */
+            if (session.desired === "playing" && seeks < 3 && t > 0 && (t < start - 3 || (end && t > end + 3))) {
               seeks++;
               ev.target.seekTo(start, true);
               ev.target.playVideo();
+              session.lastEnforce = Date.now();
+              return;
+            }
+            /* enforce desired state (throttled): the poll must not
+               fight a user pause, and must revive a resume that
+               YouTube dropped. Glyph follows desired, not raw state. */
+            if (confirmed && Date.now() - session.lastEnforce > 700) {
+              if (session.desired === "playing" && state === 2 && (!end || t < end - 0.3)) {
+                session.lastEnforce = Date.now();
+                ev.target.playVideo();
+              } else if (session.desired === "paused" && state === 1) {
+                session.lastEnforce = Date.now();
+                ev.target.pauseVideo();
+              }
             }
           }, 250);
         },
@@ -2200,10 +2236,11 @@ function playSrPortion(btn){
           var t = 0;
           try { t = ev.target.getCurrentTime() || 0; } catch(e){}
           /* ended, or paused at the portion's end: back to the slide */
-          if (ev.data === 0 || (ev.data === 2 && end && t >= end - 1)) { restoreSrPlayer(); return; }
+          if (ev.data === 0 || (ev.data === 2 && end && t >= end - 1 && session.desired === "playing")) { restoreSrPlayer(); return; }
           if (ev.data === 1 && atPortion(t)) confirmPlaying();
-          else if (confirmed && ev.data === 1) setIndicator(true);
-          else if (confirmed && ev.data === 2) setIndicator(false);
+          /* glyph from desired state: a raw paused event during a
+             user-requested resume must not flip it back to ▶ */
+          else if (confirmed && (ev.data === 1 || ev.data === 2)) setIndicator(session.desired === "playing");
         },
         onError: function(){ fail(); }
       }
