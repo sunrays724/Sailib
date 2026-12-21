@@ -1017,7 +1017,7 @@ def main(argv=None):
             ("shareLinkHtml(canonical, 'dtranscript-screen')",
              "Screen Read pane-head Copy link"),
             ("data-sr-play", "inline-play facade button"),
-            ("youtube-nocookie.com/embed/", "nocookie inline player"),
+            ("youtube-nocookie.com", "nocookie inline player"), ("controls: 0", "no YouTube chrome"), ("sr-hidden", "no black screen"),
             ("restoreSrPlayer", "single-player restore")]:
         audit.count(cat, f"contract:{needle[:28]}", 1 if needle in shell else 0)
         if needle not in shell:

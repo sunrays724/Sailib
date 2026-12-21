@@ -579,8 +579,12 @@ def check_digest_split():
             ("shareLinkHtml(canonical, 'dtranscript-screen')",
              "Screen Read pane head needs its Copy link"),
             ("data-sr-play", "inline-play facade button per screenshot"),
-            ("youtube-nocookie.com/embed/", "nocookie inline player"),
-            ("restoreSrPlayer", "only one inline player at a time"),
+            ("youtube-nocookie.com", "nocookie inline player"),
+            ("seekTo(start", "player must seek to the slide portion"),
+            ("sr-hidden", "no black screen: slide stays until playing"),
+            ("sr-loading", "corner loading spinner while player loads"),
+            ("restoreSrPlayer", "only one inline player at a time / "
+             "auto-return to the slide at portion end"),
             ("fetchDigestJson", "per-digest JSON fetch on open"),
             ("ensureDigestSearchText", "lazy search-chunk loading")]:
         if needle not in html:
