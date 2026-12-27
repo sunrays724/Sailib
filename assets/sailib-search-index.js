@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-12-18 05:25 UTC",
-  "video_count": 834,
+  "generated_at": "2026-12-27 03:00 UTC",
+  "video_count": 838,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -80692,6 +80692,1193 @@ window.SAILIB_SEARCH_INDEX = {
  ],
  "anchors": {},
  "spoken": {},
+ "phon": {}
+},
+{
+ "id": "PCTotO1A5QY",
+ "title": "Sri Sai Baba Satsang  - Dec 24 -2026 Satsang",
+ "lang": "english",
+ "channel": "SaiSEEkers",
+ "date": "2026-12-25",
+ "duration": "1:54:25",
+ "summary": "A post-satsang review of the December 24 Thursday satsang on the SaiSEEkers channel. After Shirdi darshan, the nitya prarthana in Telugu on slides and Sai namam, Telugu audio readings are played over darshan stills — Sri Sai Satcharitra Chapter 29, then Sri B. V. Narasimhaswami's Devotees' Experiences of Sri Sai Baba (శ్రీ సాయిభక్త అనుభవ సంహిత) with its title card. Then two discourse clips are presented on slides. In the Telugu clip, “సాయి మహరాజు బిడ్డలుగా మనం ఎలా ఉండాలి?” (how should we be as Sai Maharaj's children?), Sri Babuji says self-dignity is to be left only before the Sadguru — go with head in hand, only the trunk; outside, be like princes, for He is Maharaj and we are Maharaj's children. He tells why he stretches his hand before no one and asks no donations — if he stretches, before Him alone; no begging in His name, nothing contrary to His royalty. And the Sumo story: the car did not come, he happily rode in Subbarajugaru's Sumo, ate two chapatis by the koneru before Pune, remembering only one thing — “our cadre is the red bus.” In the English clip, “The end of Seeking?”, fulfilment does not end seeking; another seeking starts, more and more to the full — the plate of food, the bus to Hyderabad, and Ramana Maharshi after the Madurai experience: “I am in search of my father.”",
+ "topics": [
+  {
+   "ts": "00:00:00",
+   "sec": 0,
+   "text": "Shirdi Samadhi Mandir darshan in silence"
+  },
+  {
+   "ts": "00:14:10",
+   "sec": 850,
+   "text": "Jai slide; nitya prarthana in Telugu on slides (omitted from transcript)"
+  },
+  {
+   "ts": "00:25:30",
+   "sec": 1530,
+   "text": "Darshan stills with Sai namam"
+  },
+  {
+   "ts": "00:37:36",
+   "sec": 2256,
+   "text": "Telugu audio readings over darshan stills: Sri Sai Satcharitra Chapter 29, then Devotees' Experiences of Sri Sai Baba (అనుభవ సంహిత) with title card from about 00:53:45 (not transcribed — no on-screen text)"
+  },
+  {
+   "ts": "01:07:08",
+   "sec": 4028,
+   "text": "Self-respect everywhere — except before the Sadguru (clip: సాయి మహరాజు బిడ్డలుగా మనం ఎలా ఉండాలి?, original Telugu)"
+  },
+  {
+   "ts": "01:08:58",
+   "sec": 4138,
+   "text": "Head in hand before Him; outside, like princes (clip: సాయి మహరాజు బిడ్డలుగా మనం ఎలా ఉండాలి?, original Telugu)"
+  },
+  {
+   "ts": "01:10:40",
+   "sec": 4240,
+   "text": "“I will stretch my hand only before Him” — no begging in His name (clip: సాయి మహరాజు బిడ్డలుగా మనం ఎలా ఉండాలి?, original Telugu)"
+  },
+  {
+   "ts": "01:13:30",
+   "sec": 4410,
+   "text": "The Sumo, the red bus — “our cadre is the red bus” (clip: సాయి మహరాజు బిడ్డలుగా మనం ఎలా ఉండాలి?, original Telugu)"
+  },
+  {
+   "ts": "01:17:14",
+   "sec": 4634,
+   "text": "No — another seeking starts (clip: The end of Seeking?, original English)"
+  },
+  {
+   "ts": "01:18:26",
+   "sec": 4706,
+   "text": "The bus to Hyderabad; “I am in search of my father” (clip: The end of Seeking?, original English)"
+  },
+  {
+   "ts": "01:20:48",
+   "sec": 4848,
+   "text": "Darshan stills with namam"
+  },
+  {
+   "ts": "01:34:50",
+   "sec": 5690,
+   "text": "Archival footage of Sri Babuji and devotees; “Lord Sainath…” prayer slides about 01:45:10; darshan stills to the close (audio ends about 01:51:59)"
+  }
+ ],
+ "keywords": [
+  "December 24 2026",
+  "Thursday satsang",
+  "SaiSEEkers",
+  "Sai Maharaj children",
+  "self-dignity",
+  "self-respect",
+  "head in hand",
+  "princes",
+  "VIP passes",
+  "donations",
+  "stretch my hand",
+  "begging in His name",
+  "Sumo",
+  "red bus",
+  "cadre",
+  "Subbarajugaru",
+  "koneru",
+  "Pune",
+  "Mandya",
+  "end of seeking",
+  "fulfilment",
+  "plate of food",
+  "bus to Hyderabad",
+  "Shirdi bus station",
+  "Ramana Maharshi",
+  "Madurai experience",
+  "Arunachala",
+  "I am in search of my father",
+  "Devotees' Experiences of Sri Sai Baba",
+  "Anubhava Samhita",
+  "Narasimhaswami",
+  "Sri Babuji",
+  "Saipatham"
+ ],
+ "anchors": {},
+ "spoken": {},
+ "phon": {
+  "అనుభవ": "ANPF",
+  "సంహిత": "SMT",
+  "సాయి": "S",
+  "మహరాజు": "MHRJ",
+  "బిడ్డలుగా": "PTTLK",
+  "మనం": "MNM",
+  "ఎలా": "AL",
+  "ఉండాలి": "AMTL"
+ }
+},
+{
+ "id": "TKM3cJ540qM",
+ "title": "10 July 2009, Tiruvannamalai – Sri Babuji's Satsang (Telugu) Part 1",
+ "lang": "telugu",
+ "channel": "Sri Babuji",
+ "date": "2026-12-24",
+ "duration": "1:05:15",
+ "summary": "A Telugu satsang from Tiruvannamalai (10 July 2009, Part 1), presented with a scrolling hand Telugu transcription on screen. Sri Babuji first explains how ASK became SaiSEEkers: asked for an organisation name he suggested Sai Satsanga Kendralu, then, when an English name was wanted, SaiSEEkers — we seek Baba, His anugraham, His rakshana, Baba Himself — and he designed the logo himself, highlighting SEE with a mirror effect, because the darshan we seek is atma-darshanam, seeing ourselves in the mirror. From there the satsang is one long self-examination: other seekings (name, power, recognition) creep in when atma-parisheelana slackens; disharmony is the first symptom that something is wrong; our faults (lopalu), not sins (papalu), are the work; and Saipatham, as he defined it, is ananda-jeevanam — being harmonious, secure and happy, and removing whatever stands in the way of one's own and others' anandam. He answers questions on lying and truth, on not forcing children to satsang, on bhajan without disturbing others (no methods, no techniques — Sai oosu, Sai dhyasa; invent your own way), on home satsangs started to avoid satsang, on prasadam and agarbatti (nothing is compulsory except Baba oosu, Baba dhyasa), on not belonging to any religion, on hurt feelings and ego, on having no time for Baba, and on job competition and rumours at work.",
+ "topics": [
+  {
+   "ts": "00:00",
+   "sec": 0,
+   "text": "Opening — title card: 10 July 2009, Tiruvannamalai (Part 1)"
+  },
+  {
+   "ts": "00:02",
+   "sec": 120,
+   "text": "ASK becomes SaiSEEkers — how the name was given; Sai Satsanga Kendralu first"
+  },
+  {
+   "ts": "00:04",
+   "sec": 240,
+   "text": "The SaiSEEkers logo — SEE highlighted, the mirror effect, atma-darshanam"
+  },
+  {
+   "ts": "00:06",
+   "sec": 360,
+   "text": "Self-examination in the mirror; other seekings — name, power, recognition"
+  },
+  {
+   "ts": "00:08",
+   "sec": 480,
+   "text": "First make your own effort, then pray; helplessness and hunger"
+  },
+  {
+   "ts": "00:09",
+   "sec": 540,
+   "text": "Disharmony is the first symptom; harmony is the sign of Sai-seeking"
+  },
+  {
+   "ts": "00:11",
+   "sec": 660,
+   "text": "Lopalu, not papalu — faults, virtual sins, real virtue"
+  },
+  {
+   "ts": "00:12",
+   "sec": 720,
+   "text": "Saipatham defined — ananda-jeevanam; harmonious, secure, happy"
+  },
+  {
+   "ts": "00:14",
+   "sec": 840,
+   "text": "Why another's problem solving irks us; Baba's anugraham is unlimited stock"
+  },
+  {
+   "ts": "00:16",
+   "sec": 960,
+   "text": "Satsang is a big mirror, not a stage; one hour a week to see ourselves"
+  },
+  {
+   "ts": "00:17",
+   "sec": 1020,
+   "text": "Lying — Baba dislikes lies most; hold on to truth"
+  },
+  {
+   "ts": "00:19",
+   "sec": 1140,
+   "text": "Baba's ajna and our children; we alone are responsible; no metta-vedantam"
+  },
+  {
+   "ts": "00:22",
+   "sec": 1320,
+   "text": "Hold on to your own experience; do not defend Baba to others"
+  },
+  {
+   "ts": "00:24",
+   "sec": 1440,
+   "text": "A child who stops believing; never force children to satsang"
+  },
+  {
+   "ts": "00:27",
+   "sec": 1620,
+   "text": "When may one lie — school, teachers, certificates; forgiveness"
+  },
+  {
+   "ts": "00:29",
+   "sec": 1740,
+   "text": "Bhajan — be a Roman in Rome; disturb no one; law of the land"
+  },
+  {
+   "ts": "00:32",
+   "sec": 1920,
+   "text": "No methods, no techniques — invent your own; Sai oosu, Sai dhyasa"
+  },
+  {
+   "ts": "00:34",
+   "sec": 2040,
+   "text": "Baba among the innocent; scholars recognised Him first"
+  },
+  {
+   "ts": "00:37",
+   "sec": 2220,
+   "text": "Awareness as habit; when sadhana turns mechanical"
+  },
+  {
+   "ts": "00:40",
+   "sec": 2400,
+   "text": "Home satsang to avoid satsang; 30–35 years of watching this"
+  },
+  {
+   "ts": "00:42",
+   "sec": 2520,
+   "text": "Family opposed to satsang; children hurt by other children"
+  },
+  {
+   "ts": "00:45",
+   "sec": 2700,
+   "text": "Materialism; a path with nothing to do with any religion — I belong to no religion"
+  },
+  {
+   "ts": "00:46",
+   "sec": 2760,
+   "text": "Prasadam, biscuits, agarbatti — nothing compulsory except Baba oosu, Baba dhyasa"
+  },
+  {
+   "ts": "00:49",
+   "sec": 2940,
+   "text": "Not in the mainstream Sai paddhati; Baba alone is our Veda; criticise no one"
+  },
+  {
+   "ts": "00:51",
+   "sec": 3060,
+   "text": "Hurt feelings and ego; Baba's prema as armour"
+  },
+  {
+   "ts": "00:54",
+   "sec": 3240,
+   "text": "No time for Baba — time for everything else"
+  },
+  {
+   "ts": "00:57",
+   "sec": 3420,
+   "text": "Meditation is the result of the rest of the day; job competition"
+  },
+  {
+   "ts": "01:00",
+   "sec": 3600,
+   "text": "Rumours at work (English Q&A) — ignore, defend, practical wisdom"
+  }
+ ],
+ "keywords": [
+  "10 July 2009",
+  "Tiruvannamalai",
+  "Part 1",
+  "ASK",
+  "SaiSEEkers",
+  "SaiSeekers name",
+  "SaiSEEkers logo",
+  "mirror",
+  "atma-darshanam",
+  "self-examination",
+  "atma-parisheelana",
+  "seekings",
+  "disharmony",
+  "harmony",
+  "lopalu",
+  "papalu",
+  "virtual",
+  "real virtue",
+  "Saipatham",
+  "ananda-jeevanam",
+  "anugraham unlimited stock",
+  "satsang mirror",
+  "lying",
+  "truth",
+  "children satsang",
+  "bhajan",
+  "Roman in Rome",
+  "no methods",
+  "no techniques",
+  "Sai oosu Sai dhyasa",
+  "mechanical sadhana",
+  "home satsang",
+  "materialism",
+  "no religion",
+  "prasadam",
+  "agarbatti",
+  "mainstream",
+  "hurt feelings",
+  "ego",
+  "no time for Baba",
+  "job competition",
+  "rumours",
+  "Sri Babuji",
+  "Saipatham"
+ ],
+ "anchors": {
+  "ego": [
+   3196,
+   "ఎక్కడో మన అహం దెబ్బ తినలేదు అని అర్థం. అహం పోగొట్టుకోమని బాబా చెప్తుంటే నాకు"
+  ]
+ },
+ "spoken": {
+  "మెకానికల్": [
+   2306,
+   "మెకానికల్ అయిందా సాధన కాదు అది తెలుసుకోవడం ఎలా"
+  ],
+  "సత్సంగానికి": [
+   407,
+   "పోతున్నాం సత్సంగానికి పోతాం అనుకుంటున్నాం మనం సాయి భక్తులం"
+  ],
+  "వర్చువల్": [
+   692,
+   "వర్చువల్ కాన్సెప్ట్ లేకపోతే బాబా"
+  ],
+  "సీక్": [
+   222,
+   "మనకు బాబా కావాలి హసీక్ బాబా అండ్ వన్ సీక్ ఆఫ్ బాబా సీక్"
+  ],
+  "టైం": [
+   1023,
+   "సమస్యల్లో ఉంటాం గనుక మనకి విలువ పడకపోవచ్చు. దానికి ఒక టైం కి అలాట్"
+  ],
+  "భజన": [
+   1794,
+   "భజన చేయకూడద నేను చెప్పలేదు"
+  ],
+  "కిడ్స్": [
+   1485,
+   "గురువుగారు కిడ్స్ కూడా మనతో పాటు సత్సంగానికి రెగ్యులర్ గా వచ్చినప్పుడు"
+  ],
+  "అమాయకుల": [
+   2112,
+   "అమాయకుల"
+  ],
+  "గురువుగారు": [
+   133,
+   "గురువుగారు చెప్పయ్యా"
+  ],
+  "అనిపిస్తుంది": [
+   896,
+   "ఎందుకు ఇలా అనిపిస్తుంది వాడి ప్రాబ్లమ్ సాల్వ్ అయితే నాకేంటి"
+  ],
+  "ఇంట్లో": [
+   2433,
+   "ఉన్నప్పుడు అంటే ఇంట్లో దీపం పెట్టి ఇంట్లో చేస్తూ ఉంటే అవ్వట్లేదు అనుకోండి"
+  ],
+  "రూమర్స్": [
+   3647,
+   "there are situation when people టెల్సన్ రూమర్స్ అబౌట్ యుఆర్ స్మప్ alల్సోసన్ ఆ"
+  ],
+  "అబద్దాలు": [
+   1073,
+   "రెండోది ఏంటంటే ఇట్టా అబద్దాలు చెప్పడం అనేటువంటిది బాబా కి"
+  ],
+  "చెయ్": [
+   522,
+   "అని ప్రార్థన చెయ్ నువ్వు వీలైతే నువ్వు వదిలించుకోలేదు నువ్వు వదిలించుకో నీ"
+  ],
+  "అబద్ధం": [
+   1063,
+   "ఒక అబద్ధం చెప్తాం తెలుస్తది నేను నేను చేసింది తప్పు"
+  ],
+  "ఎరుకలో": [
+   2221,
+   "సదా ఆయన ఎరుకలో ఉండాలంటే అనుగ్రహం కాదు ఆయన అనుగ్రహం ఎప్పుడూ ఉంది."
+  ],
+  "బ్రహ్మం": [
+   1265,
+   "ఇది అది గోడ కాదు అది బ్రహ్మం అన్నామ అనుకో అరే నాకంటే గోడకు కనిపిస్తుంటే"
+  ],
+  "గంటల్లో": [
+   3373,
+   "గంటల్లో 20 గంటల్లో 18 గంటల్లో 15 గంటల్లో 14 గంటల్లో"
+  ],
+  "మనసు": [
+   1137,
+   "చక్కగా ఉండానికి ప్రయత్నం చేస్తున్నామే అట్లాగే ఇది కూడా కరెక్ట్ గా మనసు కూడా"
+  ],
+  "బాబాని": [
+   247,
+   "బాబాని సీక్ చేస్తే ఏమవుతుంది"
+  ],
+  "టీచర్": [
+   1643,
+   "అయిపోతారు గురుకోణం గీత సిడికి వచ్చినప్పుడు టీచర్ ఏమో అడుగుతుంటారు"
+  ],
+  "పెట్టుకోండి": [
+   185,
+   "సత్సంగ కేంద్రాలనే పెట్టుకోండి అని చెప్పారు దాని గురించి కదా ఆలోచించలే"
+  ],
+  "పిల్లలు": [
+   1564,
+   "అంటే కొంతమంది పిల్లలు ఆడుకోడానికి వస్తున్నారు గురువుగారు"
+  ],
+  "డిస్టర్బ్": [
+   1912,
+   "బయట పక్కనోడు డిస్టర్బ్ కాడు తర్వాత ఇందాక నేను చెప్పినట్టు మనసులో"
+  ],
+  "వాళ్ళకి": [
+   194,
+   "సాయి సత్సంగ కేంద్ర అంటే అక్కడ ఇంగ్లీష్ వాళ్ళకి ఏం అర్థం కావటం లేదు అది అది"
+  ],
+  "రోమ్": [
+   1826,
+   "యు వాంట్ టు బి ఏ రోమన్ ఇన్ రోమ్ మన డ్రెస్సులు మన వ్యవహారం ఇక్కడి నుంచి"
+  ],
+  "కంపల్సరీ": [
+   2804,
+   "అంటే సత్సంగంలో కంపల్సరీ అగరబత్తులు పెట్టడం కంపల్సరీ"
+  ],
+  "ఓకే": [
+   369,
+   "ఓకే అండి"
+  ],
+  "మిగతా": [
+   480,
+   "ఆత్మ పరిశీలన తగ్గిందంటే ఈ మిగతా సీకింగ్స్ పెరుగుతాయి సాయి సీకం కాకుండా"
+  ],
+  "మనకి": [
+   583,
+   "అంటే గురువుగారు కొన్ని మనం పరిశీలించుకున్నవి కూడా మనకి"
+  ],
+  "కొంచెం": [
+   152,
+   "నాకంటే బాగా చెప్పేవాళ్ళు మరి కొంచెం బాగా చెప్తాను ఇంత బాగా చెప్పేవాళ్ళ"
+  ],
+  "జాబ్": [
+   538,
+   "ఆ నేనే ప్రయత్నం చేసి నేను జాబ్ కి అప్లై చేయను నేను అప్లికేషన్ పెట్టను అంత బాబా"
+  ],
+  "సీకింగ్": [
+   434,
+   "అందరూ వినాలా? అనేటువంటి పవర్స్ సీకింగ్ ఉందా? నేమ్ సీకింగ్ ఉందా? ఏం సీకింగ్స్"
+  ],
+  "వినాలా": [
+   424,
+   "వాళ్ళని కూడా సీక్ చేసుకుంటున్నామా సాయం కాకుండా లైక్ కృష్ణుడు నా పాట వినాలా నా"
+  ],
+  "బ్రహ్మము": [
+   1285,
+   "నీకు కనిపించినప్పుడు బ్రహ్మము అనుకో అది కోడే ఇంకా ఏం కాదనంలే"
+  ],
+  "ఆత్మ": [
+   268,
+   "కనిపించాడు ఆయన అద్దంలో మనం చూసుకున్నట్టుగానే ఆత్మ"
+  ],
+  "ప్రాబ్లం": [
+   648,
+   "ఎక్కడైనా డిసార్మన్ క్రియేట్ అవుతుంది అంటే అక్కడ ప్రాబ్లం ఉంది ఎక్కడో తప్పు"
+  ],
+  "బయట": [
+   263,
+   "కానీ ఎక్కడ చూస్తాం ఆయన్ని మనం బాబాని మనలో మనమే చూసుకుంటాం ఎక్కడో బయట"
+  ],
+  "చేయండి": [
+   802,
+   "నేను ఏమి చేయాలో అది చేయండి ఏం చేయాలో అది చేయండి అదే సాయి పదం ఆనంద జీవనం సాయి పదం"
+  ],
+  "సత్సంగం": [
+   469,
+   "ఇట్లా అనుక్షణం ప్రతిరోజు ప్రతి సత్సంగంలో ప్రతిరోజు సత్సంగం బయట"
+  ]
+ },
+ "phon": {
+  "మెకానికల్": "MKNKL",
+  "సత్సంగానికి": "STSMKNK",
+  "వర్చువల్": "FRKFL",
+  "సీక్": "SK",
+  "టైం": "TM",
+  "భజన": "PJN",
+  "కిడ్స్": "KTS",
+  "అమాయకుల": "AMKL",
+  "గురువుగారు": "KRFKR",
+  "అనిపిస్తుంది": "ANPSTMT",
+  "ఇంట్లో": "AMTL",
+  "రూమర్స్": "RMRS",
+  "అబద్దాలు": "APTTL",
+  "చెయ్": "S",
+  "అబద్ధం": "APTTM",
+  "ఎరుకలో": "ARKL",
+  "బ్రహ్మం": "PRHMM",
+  "గంటల్లో": "KMTLL",
+  "మనసు": "MNS",
+  "బాబాని": "PPN",
+  "టీచర్": "TKR",
+  "పెట్టుకోండి": "PTTKMT",
+  "పిల్లలు": "PLLL",
+  "డిస్టర్బ్": "TSTRP",
+  "వాళ్ళకి": "FLLK",
+  "రోమ్": "RM",
+  "కంపల్సరీ": "KMPLSR",
+  "ఓకే": "AK",
+  "మిగతా": "MKT",
+  "మనకి": "MNK",
+  "కొంచెం": "KMSM",
+  "జాబ్": "JP",
+  "సీకింగ్": "SKMJ",
+  "వినాలా": "FNL",
+  "బ్రహ్మము": "PRHMM",
+  "ఆత్మ": "ATM",
+  "ప్రాబ్లం": "PRPLM",
+  "బయట": "PT",
+  "చేయండి": "SMT",
+  "సత్సంగం": "STSMKM"
+ }
+},
+{
+ "id": "5Fc2LbPFEx0",
+ "title": "Sri Sai Baba Satsang  - Dec 26 -2026 Satsang Morning Session",
+ "lang": "telugu",
+ "channel": "SaiSEEkers",
+ "date": "2026-12-26",
+ "duration": "2:49:22",
+ "summary": "A post-satsang review of the December 26, 2026 morning satsang on the SaiSEEkers channel. After Shirdi darshan and namam, a short Telugu clip over the “SITTING SILENCE” image teaches sitting before Baba's photo with eyes closed: “ఆ నిశ్శబ్దంగా ఉండేటువంటి అనుభవమే బాబా యొక్క నామం” — the experience of that silence is itself Baba's namam; then the sitting continues in silence. The main discourse, presented on Telugu hand-transcription slides, is Sri Babuji's 29 May 2003 Tiruvannamalai satsang continuing from the December 19 morning review: no eligibility is needed to receive the Sadguru's grace — only the need in us and the love that He will fulfil it; grace comes in His time, when the samskara is ready, and comparing with others makes grace seem late or early. Hemadpant wrote that prarabdha must be experienced, Baba said it is destroyed by stepping into Dwarkamai with devotion — “బాబా చెప్పిందే కరెక్టు.” There are no two things, worldly and spiritual, in His view: “Judge the tree by the fruit” — whatever brings us near Baba is spiritual, even a torn shirt; vedanta discussions that take us away are worldly. Yoga-samrajya is unending bliss. Then Part 4 of the same satsang (title slide at 2:10:08): do these satsangs, ashrams and organisations bring us closer to Baba or take us away — the fixed point is unending bliss; bearing blame; sharanagati and the vague ananda within us; how to judge any word attributed to Baba; seeing Baba in every deity form and Ramana Maharshi's Arunachalapedikam, the noose of grace; and desires as reflections of that vague ananda within.",
+ "topics": [
+  {
+   "ts": "00:19:23",
+   "sec": 1163,
+   "text": "Jai calls; Sai namam and songs over darshan stills"
+  },
+  {
+   "ts": "01:37:45",
+   "sec": 5865,
+   "text": "Sitting in silence — the experience of silence is His namam (original Telugu, caption-based, flagged)"
+  },
+  {
+   "ts": "01:49:03",
+   "sec": 6543,
+   "text": "No eligibility for grace — only need and love; grace in His time (29 May 2003, Tiruvannamalai, original Telugu, slides)"
+  },
+  {
+   "ts": "01:55:06",
+   "sec": 6906,
+   "text": "Hemadpant and prarabdha (original Telugu, slides)"
+  },
+  {
+   "ts": "01:59:12",
+   "sec": 7152,
+   "text": "No worldly and spiritual as two — judge the tree by the fruit (original Telugu, slides)"
+  },
+  {
+   "ts": "02:07:44",
+   "sec": 7664,
+   "text": "Yoga-samrajya — unending bliss; other mahatmas (original Telugu, slides)"
+  },
+  {
+   "ts": "02:10:08",
+   "sec": 7808,
+   "text": "Part 4 title slide — 29 May 2003, Tiruvannamalai (నాల్గవ భాగం)"
+  },
+  {
+   "ts": "02:10:17",
+   "sec": 7817,
+   "text": "Do these satsangs bring us closer? The fixed point (original Telugu, slides)"
+  },
+  {
+   "ts": "02:13:19",
+   "sec": 7999,
+   "text": "Bearing blame (original Telugu, slides)"
+  },
+  {
+   "ts": "02:16:19",
+   "sec": 8179,
+   "text": "Sharanagati and the vague ananda within; namam (original Telugu, slides)"
+  },
+  {
+   "ts": "02:22:00",
+   "sec": 8520,
+   "text": "Judging any word attributed to Baba (original Telugu, slides)"
+  },
+  {
+   "ts": "02:25:44",
+   "sec": 8744,
+   "text": "Seeing Baba in every deity form; Ramana's poem, the noose of grace (original Telugu, slides)"
+  },
+  {
+   "ts": "02:29:13",
+   "sec": 8953,
+   "text": "Vasanas, pranayama and desires — the vague ananda within (original Telugu, slides)"
+  },
+  {
+   "ts": "02:34:00",
+   "sec": 9240,
+   "text": "Telugu song over photographs; archival footage and namam"
+  },
+  {
+   "ts": "02:47:35",
+   "sec": 10055,
+   "text": "Closing jai calls"
+  }
+ ],
+ "keywords": [
+  "December 26 2026",
+  "SaiSEEkers",
+  "morning session",
+  "sitting silence",
+  "namam",
+  "grace",
+  "anugraham",
+  "eligibility",
+  "need",
+  "love",
+  "prarabdha",
+  "Hemadpant",
+  "worldly",
+  "spiritual",
+  "judge the tree by the fruit",
+  "yoga-samrajya",
+  "unending bliss",
+  "sharanagati",
+  "ananda",
+  "Ramana Maharshi",
+  "Arunachalapedikam",
+  "desires",
+  "vasanas",
+  "29 May 2003",
+  "Tiruvannamalai",
+  "Sri Babuji",
+  "Saipatham"
+ ],
+ "anchors": {
+  "sitting": [
+   5865,
+   "Sitting in silence — the experience of silence is His namam"
+  ],
+  "silence": [
+   5865,
+   "Sitting in silence — the experience of silence is His namam"
+  ],
+  "namam": [
+   5865,
+   "Sitting in silence — the experience of silence is His namam"
+  ],
+  "grace": [
+   6543,
+   "No eligibility for grace — only need and love; grace in His time"
+  ],
+  "eligibility": [
+   6543,
+   "No eligibility for grace — only need and love; grace in His time"
+  ],
+  "need": [
+   6543,
+   "No eligibility for grace — only need and love; grace in His time"
+  ],
+  "love": [
+   6543,
+   "No eligibility for grace — only need and love; grace in His time"
+  ],
+  "prarabdha": [
+   6906,
+   "Hemadpant and prarabdha — “Definitely, what Baba said is correct”"
+  ],
+  "hemadpant": [
+   6906,
+   "Hemadpant and prarabdha — “Definitely, what Baba said is correct”"
+  ],
+  "worldly": [
+   7152,
+   "No worldly and spiritual as two — judge the tree by the fruit"
+  ],
+  "spiritual": [
+   7152,
+   "No worldly and spiritual as two — judge the tree by the fruit"
+  ],
+  "judge": [
+   7152,
+   "No worldly and spiritual as two — judge the tree by the fruit"
+  ],
+  "tree": [
+   7152,
+   "No worldly and spiritual as two — judge the tree by the fruit"
+  ],
+  "fruit": [
+   7152,
+   "No worldly and spiritual as two — judge the tree by the fruit"
+  ],
+  "yoga": [
+   7664,
+   "Yoga-samrajya — unending bliss; blessings from other mahatmas"
+  ],
+  "samrajya": [
+   7664,
+   "Yoga-samrajya — unending bliss; blessings from other mahatmas"
+  ],
+  "unending": [
+   7664,
+   "Yoga-samrajya — unending bliss; blessings from other mahatmas"
+  ],
+  "bliss": [
+   7664,
+   "Yoga-samrajya — unending bliss; blessings from other mahatmas"
+  ],
+  "sharanagati": [
+   8179,
+   "Sharanagati and the vague ananda within — namam, do we really do it?"
+  ],
+  "ananda": [
+   8179,
+   "Sharanagati and the vague ananda within — namam, do we really do it?"
+  ],
+  "ramana": [
+   8744,
+   "Seeing Baba in every deity form — Ramana's poem, the noose of grace"
+  ],
+  "desires": [
+   8953,
+   "Vasanas, pranayama and desires — the vague ananda within"
+  ],
+  "vasanas": [
+   8953,
+   "Vasanas, pranayama and desires — the vague ananda within"
+  ]
+ },
+ "spoken": {},
+ "phon": {
+  "నాల్గవ": "NLKF",
+  "భాగం": "PKM"
+ }
+},
+{
+ "id": "XMRU-tJw_-g",
+ "title": "Sri Sai Baba Satsang  - Dec 26 -2026 Satsang Evening Session",
+ "lang": "english",
+ "channel": "SaiSEEkers",
+ "date": "2026-12-27",
+ "duration": "3:06:19",
+ "summary": "December 26, 2026 SaiSEEkers evening session (3:06:19). After darshan stills, the nitya prarthana in Telugu on slides and Sai namam, an English discourse of Sri Babuji is played as audio over darshan stills (00:32:14-01:11:21, no on-screen text). A fixed time is only meant to train the mind, which easily gets a habit; thoughts come in cycles, and mantra, japa, dhyana and pranayama are centred on getting rid of these cyclical patterns. Keep the mind under constant surveillance. Don't go for ready-made techniques — struggle and invent your own, as he did: \"I never also followed any technique. I invented my own techniques.\" Why can we not focus on Baba even for one minute, if we love Him so much? The guru is the mechanic of the mind; what remains when the pattern breaks is the object of love. Seeing the disturbance is the first step, washing the mind with the detergent of satsang, Baba's name and Baba's love the second. Integrate your emotions: fuse all your pulls towards Baba. Resistances seen are a diagnosis. Ask Baba, He will give. Belief in our limitations gives the push to go beyond them. Saints' conditioning is like writing on water. Then namam, a Telugu narration of devotees' experiences over archival photographs, bhajans, the \"Lord Sainath\" prayer slides and aarti, and temple darshan to the close. Wording below is the raw caption timeline, not a verified transcript; the verified digest text is in the December 26, 2026 evening digest.",
+ "topics": [
+  {
+   "ts": "00:04:30",
+   "sec": 270,
+   "text": "Jai calls; nitya prarthana in Telugu on slides"
+  },
+  {
+   "ts": "00:16:00",
+   "sec": 960,
+   "text": "Darshan stills with Sai namam"
+  },
+  {
+   "ts": "00:32:14",
+   "sec": 1934,
+   "text": "Fixed time trains the mind; thoughts come in cycles; constant surveillance (original English)"
+  },
+  {
+   "ts": "00:36:20",
+   "sec": 2180,
+   "text": "Invent your own technique; no ready-made techniques; why focus on Baba fails (original English)"
+  },
+  {
+   "ts": "00:41:22",
+   "sec": 2482,
+   "text": "Mantra, patterns, the guru as mechanic of the mind (original English)"
+  },
+  {
+   "ts": "00:48:29",
+   "sec": 2909,
+   "text": "Seeing the disturbance is the first step; detergent of satsang is the second (original English)"
+  },
+  {
+   "ts": "00:54:01",
+   "sec": 3241,
+   "text": "Integrate your emotions; fuse all your pulls towards Baba (original English)"
+  },
+  {
+   "ts": "00:57:36",
+   "sec": 3456,
+   "text": "Resistances as diagnosis; asking Baba (original English)"
+  },
+  {
+   "ts": "01:00:30",
+   "sec": 3630,
+   "text": "Is it possible to live without belief? (original English)"
+  },
+  {
+   "ts": "01:03:03",
+   "sec": 3783,
+   "text": "Retaining the presence; conditioning of saints (original English)"
+  },
+  {
+   "ts": "01:17:11",
+   "sec": 4631,
+   "text": "Sai namam over darshan stills"
+  },
+  {
+   "ts": "01:26:37",
+   "sec": 5197,
+   "text": "Telugu narration: devotees' experiences (Smruti Sumalu), archival photographs; narrator unidentified"
+  },
+  {
+   "ts": "01:48:44",
+   "sec": 6524,
+   "text": "Bhajans over archival footage"
+  },
+  {
+   "ts": "02:04:22",
+   "sec": 7462,
+   "text": "\"Lord Sainath\" prayer slides and aarti prayer reading (English)"
+  },
+  {
+   "ts": "02:05:58",
+   "sec": 7558,
+   "text": "Aarti singing and Shirdi temple darshan footage to the close"
+  }
+ ],
+ "keywords": [
+  "December 26 2026",
+  "SaiSEEkers",
+  "evening session",
+  "fixed time",
+  "mind",
+  "cycles",
+  "habit",
+  "meditation",
+  "constant surveillance",
+  "technique",
+  "ready-made",
+  "tailor-made",
+  "focus on Baba",
+  "mantra",
+  "patterns",
+  "mechanic of the mind",
+  "disturbance",
+  "detergent of satsang",
+  "integrate emotions",
+  "pulls",
+  "fuse",
+  "resistances",
+  "diagnosis",
+  "asking Baba",
+  "unfettered happiness",
+  "belief",
+  "limitations",
+  "retaining the presence",
+  "conditioning",
+  "saints",
+  "writing on water",
+  "jivanmukta",
+  "Rama's anger",
+  "Sri Babuji",
+  "Saipatham"
+ ],
+ "anchors": {
+  "sri": [
+   943,
+   "Sri Babuji."
+  ],
+  "babuji": [
+   943,
+   "Sri Babuji."
+  ],
+  "baba": [
+   1066,
+   "Baba. Baba"
+  ],
+  "time": [
+   1934,
+   "gi when we have sats. We give specific time suppose between"
+  ],
+  "fixed": [
+   1968,
+   "they have any work we can go there nothing like fixed time"
+  ],
+  "mind": [
+   1975,
+   "but fixed time is only meant to train our mind because the mind is"
+  ],
+  "habit": [
+   1981,
+   "easily just habit that's why we can give that habit to the mind"
+  ],
+  "cycles": [
+   2046,
+   "It works in a particular cycle in different different cycles and basing on"
+  ],
+  "mantra": [
+   2057,
+   "have been designed mantra japa pranayama all these things"
+  ],
+  "meditation": [
+   2112,
+   "it it automatically the meditation the the state of meditation is induced"
+  ],
+  "surveillance": [
+   2165,
+   "Now you have just taken up the job of detection. Go on observing surveillance"
+  ],
+  "constant": [
+   2171,
+   "of the mind. That's all. Keep your mind under constant surveillance."
+  ],
+  "technique": [
+   2188,
+   "it doesn't matter what are the technique technique is not but whatever it suits"
+  ],
+  "made": [
+   2206,
+   "and give it a Tyler and make and make a shirt. Tyler made to my own"
+  ],
+  "ready": [
+   2231,
+   "ready techniques available, advanced techniques for beginners."
+  ],
+  "focus": [
+   2254,
+   "to sit. Then the struggle starts how to focus not focusing"
+  ],
+  "asking": [
+   2506,
+   "go for oh gur is asking us to meditate and meditate he hasn't given me named"
+  ],
+  "patterns": [
+   2609,
+   "the the cycles everybody has their own cycles of mind the patterns"
+  ],
+  "rama": [
+   2657,
+   "And when they do it then what happens is they're going on doing it rama"
+  ],
+  "happiness": [
+   2749,
+   "and death cycle of miseries and happiness cycle of this and"
+  ],
+  "mechanic": [
+   2802,
+   "what pattern will break. If you go to a mechanic by seeing one"
+  ],
+  "presence": [
+   2909,
+   "So simply we are sitting in the presence of God."
+  ],
+  "disturbance": [
+   2950,
+   "in that room baba is here and we are sitting we have so much disturbance"
+  ],
+  "session": [
+   3107,
+   "the last session, meditation is experiencing the place"
+  ],
+  "detergent": [
+   3225,
+   "with a detergent of a satssung. Baba's name Baba's love. Use the detergent and"
+  ],
+  "satsang": [
+   3241,
+   "Guruji I was reading in a satsang from some years ago that you were saying that"
+  ],
+  "integrate": [
+   3246,
+   "we don't need to suppress emotions but to integrate them and I didn't"
+  ],
+  "emotions": [
+   3246,
+   "we don't need to suppress emotions but to integrate them and I didn't"
+  ],
+  "fuse": [
+   3397,
+   "And that is the fuse the connectedness to Baba. It acts like"
+  ],
+  "resistances": [
+   3461,
+   "&gt;&gt; does the mind sometimes throw up more resistances?"
+  ],
+  "diagnosis": [
+   3501,
+   "Without that it will be there. So first you got the diagnosis. Oh, I"
+  ],
+  "unfettered": [
+   3553,
+   "know but one would assume that the sguru wants to give unfettered happiness that"
+  ],
+  "belief": [
+   3630,
+   "&gt;&gt; Is it um possible to live without belief?"
+  ],
+  "limitations": [
+   3701,
+   "helping also to get rid of to go beyond the limitations."
+  ],
+  "conditioning": [
+   3849,
+   "conditioning the the conditioned mind and the limitation the how we are"
+  ],
+  "saints": [
+   3854,
+   "conditioned and then we came to saints and we found"
+  ],
+  "writing": [
+   3889,
+   "the example of writing on water."
+  ],
+  "water": [
+   3889,
+   "the example of writing on water."
+  ],
+  "anger": [
+   4195,
+   "when they talk about Rama's anger. Anger is a conditioning"
+  ],
+  "december": [
+   5988,
+   "December."
+  ]
+ },
+ "spoken": {
+  "cycle": [
+   2012,
+   "thoughts come in a cycle."
+  ],
+  "bab": [
+   4656,
+   "bab bab bab bab bab bab bab bab bab bab bab bab bab bab bab bab bab bab bab baba"
+  ],
+  "conditionings": [
+   3874,
+   "It's true. You see conditionings even in a great sense. You see the"
+  ],
+  "babu": [
+   390,
+   "Say babu."
+  ],
+  "might": [
+   7148,
+   "I might"
+  ],
+  "meditate": [
+   1987,
+   "regularly at a particular time we sit and meditate after some time it becomes"
+  ],
+  "saba": [
+   1619,
+   "Saba"
+  ],
+  "foreign": [
+   408,
+   "foreign."
+  ],
+  "yeah": [
+   2862,
+   "nothing else. &gt;&gt; Yeah. But to get there is a long way."
+  ],
+  "meditating": [
+   2874,
+   "&gt;&gt; because the mind has this habit of tricking that you are meditating. You're"
+  ],
+  "know": [
+   2127,
+   "intricacies of it. You'll come to know by going on observing it. How we come to"
+  ],
+  "notice": [
+   2008,
+   "if you notice what happens is a particular period only particular"
+  ],
+  "long": [
+   2862,
+   "nothing else. &gt;&gt; Yeah. But to get there is a long way."
+  ],
+  "liberated": [
+   4105,
+   "gets full liberation only when the last soul in the universe gets liberated."
+  ],
+  "more": [
+   1958,
+   "what should we do should we tell them that it's going we'll continue more time"
+  ],
+  "observing": [
+   2127,
+   "intricacies of it. You'll come to know by going on observing it. How we come to"
+  ],
+  "pools": [
+   3267,
+   "have different pools have so many pools"
+  ],
+  "sound": [
+   1135,
+   "Sound."
+  ],
+  "dream": [
+   10846,
+   "the Time of a dream."
+  ],
+  "job": [
+   2165,
+   "Now you have just taken up the job of detection. Go on observing surveillance"
+  ],
+  "power": [
+   2561,
+   "somebody else doesn't have the power it is not the word mantra"
+  ],
+  "things": [
+   2057,
+   "have been designed mantra japa pranayama all these things"
+  ],
+  "conditioned": [
+   3849,
+   "conditioning the the conditioned mind and the limitation the how we are"
+  ],
+  "breaking": [
+   2703,
+   "this particular only this matter of breaking the patterns of our"
+  ],
+  "want": [
+   2422,
+   "I don't want to spoon feed you."
+  ],
+  "saint": [
+   3864,
+   "there is something about the saint the conditioning of the saint but not the"
+  ],
+  "integrating": [
+   3354,
+   "he is doing it. It's no clash that is integrating our"
+  ],
+  "mama": [
+   7056,
+   "I mama"
+  ],
+  "god": [
+   2909,
+   "So simply we are sitting in the presence of God."
+  ],
+  "way": [
+   2615,
+   "the guru knows the cycles and then he calculates it in his own way"
+  ],
+  "whatever": [
+   2104,
+   "in wherever you are whatever you are doing even in an office or even in a"
+  ],
+  "sit": [
+   1987,
+   "regularly at a particular time we sit and meditate after some time it becomes"
+  ],
+  "knows": [
+   2615,
+   "the guru knows the cycles and then he calculates it in his own way"
+  ],
+  "about": [
+   2482,
+   "In order to remove the fancy from your minds about"
+  ],
+  "remove": [
+   2482,
+   "In order to remove the fancy from your minds about"
+  ],
+  "some": [
+   1987,
+   "regularly at a particular time we sit and meditate after some time it becomes"
+  ],
+  "see": [
+   1947,
+   "don't see the time we get so involved but sometimes when new people come at 8"
+  ],
+  "sitting": [
+   2140,
+   "sitting? How is doing this?"
+  ],
+  "debate": [
+   3985,
+   "There is a long long long very hard debate about this uh the state of"
+  ],
+  "going": [
+   1953,
+   "8:15 they start looking at the time as are we going to stop or in that time"
+  ]
+ },
  "phon": {}
 }
  ]
