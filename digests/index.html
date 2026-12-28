@@ -622,7 +622,7 @@
     <p class="authority">For authentic information on Sai Baba and Sri Babuji, please refer to the authoritative websites: <a href="https://saibaba.com" target="_blank" rel="noopener">saibaba.com</a> and <a href="https://saiseekers.com" target="_blank" rel="noopener">saiseekers.com</a>.</p>
   </section>
 </div>
-<script src="assets/digest-meta.js?v=20261226b"></script>
+<script src="assets/digest-meta.js?v=20261228a"></script>
 <script>
 /* Phase 2 digests split (2026-12-20): this shell carries only digest
    metadata (assets/digest-meta.js); each digest body is fetched from
@@ -630,7 +630,7 @@
    (assets/digest-search-*.json) loads lazily on first search. Bump
    DIGEST_DATA_VERSION (and the digest-meta.js ?v= below in index.html)
    whenever meta/JSON/search data changes, so long caches stay safe. */
-var DIGEST_DATA_VERSION = "20261226b";
+var DIGEST_DATA_VERSION = "20261228a";
 var DIGEST_SEARCH_CHUNKS = ["assets/digest-search-0.json", "assets/digest-search-1.json"];
 var DIGESTS = (typeof DIGEST_META !== "undefined") ? DIGEST_META
   : {saints: [], clusters: [], leelas: [], baba: [], analogiesDeep: [],
@@ -2426,6 +2426,9 @@ function renderReadalong(d, canonical){
       d.previousClips.map(function(c){
         return '<li><strong>' + esc(c.label) + '</strong> — ' + c.links.map(function(l){
           var ext = /^https?:/.test(l.href);
+          if (d.videoPrivate && d.video && l.href.indexOf(d.video) === 0) {
+            return esc(l.label) + ' <span class="video-private" title="This video is private on YouTube">&#128272; Private</span>';
+          }
           return '<a href="' + esc(l.href) + '"' + (ext ? ' target="_blank" rel="noopener"' : ' target="_self"') + '>' + esc(l.label) + '</a>';
         }).join(' · ') + (c.note ? ' <span class="group-sub">(' + esc(c.note) + ')</span>' : '') + '</li>';
       }).join('') + '</ul></div>';
