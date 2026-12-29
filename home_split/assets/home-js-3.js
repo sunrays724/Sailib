@@ -657,7 +657,7 @@ function digestItemsFor(rawQuery){
     for(var qi = 0; qi < queryTokens.length; qi++){
       if(titleWords[queryTokens[qi]]) score++;
     }
-    if(score > 0) scored.push({ t: item.t, d: item.d, h: item.h, score: score });
+    if(score > 0) scored.push({ t: item.t, d: item.d, h: item.h, score: score, matched: queryTokens.filter(function(tok){ return titleWords[tok]; }) });
   }
   scored.sort(function(a, b){
     return b.score - a.score || String(a.t).localeCompare(String(b.t));
@@ -728,9 +728,111 @@ function digestItemCardHTML(item){
   var parent = item.body
     ? "Found in digest text: " + (item.matched || []).join(", ")
     : item.d;
-  return '<article class="card digest-item-card"><h3><a href="' + esc(url) +
+  return '<article class="card digest-item-card" data-digest-hash="' + esc(item.h) +
+    '" data-matched="' + esc((item.matched || []).join(" ")) + '"><h3><a href="' + esc(url) +
     '" target="_blank" rel="noopener">' + esc(item.t) + '</a></h3>' +
-    '<p class="digest-parent">' + esc(parent) + '</p></article>';
+    '<p class="digest-parent">' + esc(parent) + '</p>' +
+    '<p class="digest-snippet" hidden></p></article>';
+}
+/* Snippet + direct passage link for digest cards: fetch the shown
+   digests' JSON, find the section/paragraph holding the matched word,
+   show its context on the card, and point the card link at that exact
+   paragraph (pt-N-pM) in the digest. */
+var DIGEST_SNIPPET_CACHE = {};
+function digestPlainText(html){
+  var ta = document.createElement("textarea");
+  ta.innerHTML = String(html || "").replace(/<[^>]+>/g, " ");
+  return ta.value.replace(/\s+/g, " ").trim();
+}
+function findDigestPassage(data, words){
+  var groups = [
+    { list: data.sections, anchor: function(s, i, para){ return "pt-" + (i + 1) + (para ? "-p" + para : ""); } },
+    { list: data.originalSections, anchor: function(s){ return "pt-orig-" + (s.n || 1); } },
+    { list: data.teluguSections, anchor: function(s, i, para){ return "pt-te-" + (s.n || i + 1) + (para ? "-p" + para : ""); } },
+    { list: data.points, anchor: function(s, i){ return "pt-" + (i + 1); } },
+    { list: data.items, anchor: function(s, i){ return "pt-" + (i + 1); } }
+  ];
+  var best = null;
+  groups.forEach(function(group){
+    (group.list || []).forEach(function(section, i){
+      var paras = String(section.html || section.body || section.text || "").split(/<\/p>|<br[^>]*>/i);
+      paras.forEach(function(rawPara, pi){
+        var text = digestPlainText(rawPara);
+        if(!text) return;
+        var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
+        if(!present.length) return;
+        var candidate = { text: text, word: present[0], hits: present.length,
+                          anchor: group.anchor(section, i, pi + 1) };
+        if(!best || candidate.hits > best.hits) best = candidate;
+      });
+    });
+  });
+  if(best) return best;
+  var fallback = [data.summary, data.intro, data.inBrief].filter(Boolean).join(" ");
+  var text = digestPlainText(fallback);
+  var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
+  return present.length ? { text: text, word: present[0], hits: present.length, anchor: "" } : null;
+}
+function snippetHtml(passage){
+  var text = passage.text;
+  var at = text.toLowerCase().indexOf(passage.word.toLowerCase());
+  if(at === -1) at = 0;
+  var start = Math.max(0, at - 90), end = Math.min(text.length, at + passage.word.length + 170);
+  while(start > 0 && text[start] !== " ") start--;
+  while(end < text.length && text[end] !== " ") end++;
+  var before = text.slice(start, at), hit = text.slice(at, at + passage.word.length),
+      after = text.slice(at + passage.word.length, end);
+  return (start > 0 ? "…" : "") + esc(before) + "<mark>" + esc(hit) + "</mark>" +
+         esc(after) + (end < text.length ? "…" : "");
+}
+function enrichDigestCards(all){
+  var cards = resultsEl.querySelectorAll(".digest-item-card[data-digest-hash]:not([data-snippet-done])");
+  var limit = all ? cards.length : Math.min(cards.length, 12);
+  for(var ci = 0; ci < limit; ci++){
+    (function(card){
+      card.setAttribute("data-snippet-done", "1");
+      var hash = card.getAttribute("data-digest-hash");
+      var words = wordSplit(card.getAttribute("data-matched") || "");
+      if(!hash || !words.length) return;
+      var key = hash + "|" + words.join(" ");
+      var apply = function(passage){
+        if(!passage || !document.contains(card)) return;
+        var snippet = card.querySelector(".digest-snippet");
+        if(!snippet) return;
+        var url = DIGEST_BASE + "#" + hash + (passage.anchor ? "/" + passage.anchor : "");
+        snippet.innerHTML = snippetHtml(passage) +
+          '<br><a class="digest-passage-link" href="' + esc(url) +
+          '" target="_blank" rel="noopener">Read this passage →</a>';
+        snippet.hidden = false;
+        var titleLink = card.querySelector("h3 a");
+        if(titleLink) titleLink.href = url;
+      };
+      if(DIGEST_SNIPPET_CACHE[key]){ apply(DIGEST_SNIPPET_CACHE[key]); return; }
+      fetch("/digests/assets/digests/" + hash + ".json")
+        .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(function(data){
+          var passage = findDigestPassage(data, words);
+          if(passage){ DIGEST_SNIPPET_CACHE[key] = passage; apply(passage); return; }
+          if(!data.fullTranscriptFile) return;
+          return fetch("/digests/assets/full-transcripts/" + data.fullTranscriptFile)
+            .then(function(r){ return r.ok ? r.json() : null; })
+            .then(function(ft){
+              if(!ft) return;
+              var text = [ft.en, ft.orig, ft.te].filter(Boolean).join("\n");
+              var paras = text.split(/\n+/);
+              for(var i = 0; i < paras.length; i++){
+                var present = words.filter(function(w){ return wordSplit(paras[i]).indexOf(w) !== -1; });
+                if(present.length){
+                  var p2 = { text: paras[i].replace(/\s+/g, " ").trim(), word: present[0],
+                             hits: present.length, anchor: "dtranscript" };
+                  DIGEST_SNIPPET_CACHE[key] = p2; apply(p2); return;
+                }
+              }
+            });
+        })
+        .catch(function(){ /* card keeps its title link */ });
+    })(cards[ci]);
+  }
 }
 function referenceCardHTML(topic, index, hits, bookGroups, rawQuery){
   var digestUrl = DIGEST_BASE + (DIGEST_DEEP_LINKS[topic.title] || "#/" + topic.slug);
@@ -1422,6 +1524,7 @@ function runSearch(){
     }
   }
   resultsEl.innerHTML = rendered.join("");
+  enrichDigestCards(false);
 
   var anyResult = topicRefs.length || digestItems.length || ((sourceVideos.checked || sourceMusic.checked) && videoHits.length) ||
     (sourceBooks.checked && books.groups.length) || (sourcePhotos.checked && photos.length);

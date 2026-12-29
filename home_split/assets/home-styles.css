@@ -747,3 +747,7 @@ body::after { content:''; position:fixed; inset:0; background-image:var(--theme-
 
 .passage-source{margin:0 0 6px;font-size:.9rem}
 .passage-source .page-number{font-weight:700;white-space:nowrap}
+
+.digest-snippet{margin:8px 0 0;font-size:.95rem;line-height:1.55}
+.digest-snippet mark{background:var(--accent-soft,#eee);color:inherit;padding:0 2px;border-radius:3px}
+.digest-passage-link{display:inline-block;margin-top:8px;font-weight:700;font-size:.9rem}

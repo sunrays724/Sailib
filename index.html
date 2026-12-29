@@ -534,6 +534,9 @@ footer.site a:hover{text-decoration:underline}
 .digest-item-card{border-color:color-mix(in srgb,var(--accent) 42%,var(--line))}
 .digest-item-card h3{margin-bottom:7px}
 .digest-item-card .digest-parent{margin:0;color:var(--muted);font-size:.9rem}
+.digest-snippet{margin:8px 0 0;color:var(--ink);font-size:.95rem;line-height:1.55}
+.digest-snippet mark{background:var(--accent-soft);color:inherit;padding:0 2px;border-radius:3px}
+.digest-passage-link{display:inline-block;margin-top:8px;font-weight:700;font-size:.9rem}
 .book-card{border-color:color-mix(in srgb,var(--book) 42%,var(--line))}
 .book-card .book-source{color:var(--book)}
 .book-context{margin:0 0 11px;font-size:.96rem;line-height:1.6}
@@ -2588,7 +2591,9 @@ function digestItemsFor(rawQuery){
       if(titleWords[tokens[qi]]) score++;
     }
     if(score > 0){
-      var entry = { t: item.t, d: item.d, h: item.h, score: score };
+      var matched = tokens.filter(function(tok){ return titleWords[tok]; });
+      phrases.forEach(function(ph){ wordSplit(ph.str).forEach(function(w){ if(matched.indexOf(w) === -1) matched.push(w); }); });
+      var entry = { t: item.t, d: item.d, h: item.h, score: score, matched: matched };
       (hasPhrase ? phraseHits : wordHits).push(entry);
     }
   }
@@ -2664,9 +2669,111 @@ function digestItemCardHTML(item){
   var parent = item.body
     ? "Found in digest text: " + (item.matched || []).join(", ")
     : item.d;
-  return '<article class="card digest-item-card"><h3><a href="' + esc(url) +
+  return '<article class="card digest-item-card" data-digest-hash="' + esc(item.h) +
+    '" data-matched="' + esc((item.matched || []).join(" ")) + '"><h3><a href="' + esc(url) +
     '" target="_blank" rel="noopener">' + esc(item.t) + '</a></h3>' +
-    '<p class="digest-parent">' + esc(parent) + '</p></article>';
+    '<p class="digest-parent">' + esc(parent) + '</p>' +
+    '<p class="digest-snippet" hidden></p></article>';
+}
+/* Snippet + direct passage link for digest cards: fetch the shown
+   digests' JSON, find the section/paragraph holding the matched word,
+   show its context on the card, and point the card link at that exact
+   paragraph (pt-N-pM) in the digest. */
+var DIGEST_SNIPPET_CACHE = {};
+function digestPlainText(html){
+  var ta = document.createElement("textarea");
+  ta.innerHTML = String(html || "").replace(/<[^>]+>/g, " ");
+  return ta.value.replace(/\s+/g, " ").trim();
+}
+function findDigestPassage(data, words){
+  var groups = [
+    { list: data.sections, anchor: function(s, i, para){ return "pt-" + (i + 1) + (para ? "-p" + para : ""); } },
+    { list: data.originalSections, anchor: function(s){ return "pt-orig-" + (s.n || 1); } },
+    { list: data.teluguSections, anchor: function(s, i, para){ return "pt-te-" + (s.n || i + 1) + (para ? "-p" + para : ""); } },
+    { list: data.points, anchor: function(s, i){ return "pt-" + (i + 1); } },
+    { list: data.items, anchor: function(s, i){ return "pt-" + (i + 1); } }
+  ];
+  var best = null;
+  groups.forEach(function(group){
+    (group.list || []).forEach(function(section, i){
+      var paras = String(section.html || section.body || section.text || "").split(/<\/p>|<br[^>]*>/i);
+      paras.forEach(function(rawPara, pi){
+        var text = digestPlainText(rawPara);
+        if(!text) return;
+        var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
+        if(!present.length) return;
+        var candidate = { text: text, word: present[0], hits: present.length,
+                          anchor: group.anchor(section, i, pi + 1) };
+        if(!best || candidate.hits > best.hits) best = candidate;
+      });
+    });
+  });
+  if(best) return best;
+  var fallback = [data.summary, data.intro, data.inBrief].filter(Boolean).join(" ");
+  var text = digestPlainText(fallback);
+  var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
+  return present.length ? { text: text, word: present[0], hits: present.length, anchor: "" } : null;
+}
+function snippetHtml(passage){
+  var text = passage.text;
+  var at = text.toLowerCase().indexOf(passage.word.toLowerCase());
+  if(at === -1) at = 0;
+  var start = Math.max(0, at - 90), end = Math.min(text.length, at + passage.word.length + 170);
+  while(start > 0 && text[start] !== " ") start--;
+  while(end < text.length && text[end] !== " ") end++;
+  var before = text.slice(start, at), hit = text.slice(at, at + passage.word.length),
+      after = text.slice(at + passage.word.length, end);
+  return (start > 0 ? "…" : "") + esc(before) + "<mark>" + esc(hit) + "</mark>" +
+         esc(after) + (end < text.length ? "…" : "");
+}
+function enrichDigestCards(all){
+  var cards = resultsEl.querySelectorAll(".digest-item-card[data-digest-hash]:not([data-snippet-done])");
+  var limit = all ? cards.length : Math.min(cards.length, 12);
+  for(var ci = 0; ci < limit; ci++){
+    (function(card){
+      card.setAttribute("data-snippet-done", "1");
+      var hash = card.getAttribute("data-digest-hash");
+      var words = wordSplit(card.getAttribute("data-matched") || "");
+      if(!hash || !words.length) return;
+      var key = hash + "|" + words.join(" ");
+      var apply = function(passage){
+        if(!passage || !document.contains(card)) return;
+        var snippet = card.querySelector(".digest-snippet");
+        if(!snippet) return;
+        var url = DIGEST_BASE + "#" + hash + (passage.anchor ? "/" + passage.anchor : "");
+        snippet.innerHTML = snippetHtml(passage) +
+          '<br><a class="digest-passage-link" href="' + esc(url) +
+          '" target="_blank" rel="noopener">Read this passage →</a>';
+        snippet.hidden = false;
+        var titleLink = card.querySelector("h3 a");
+        if(titleLink) titleLink.href = url;
+      };
+      if(DIGEST_SNIPPET_CACHE[key]){ apply(DIGEST_SNIPPET_CACHE[key]); return; }
+      fetch("/digests/assets/digests/" + hash + ".json")
+        .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(function(data){
+          var passage = findDigestPassage(data, words);
+          if(passage){ DIGEST_SNIPPET_CACHE[key] = passage; apply(passage); return; }
+          if(!data.fullTranscriptFile) return;
+          return fetch("/digests/assets/full-transcripts/" + data.fullTranscriptFile)
+            .then(function(r){ return r.ok ? r.json() : null; })
+            .then(function(ft){
+              if(!ft) return;
+              var text = [ft.en, ft.orig, ft.te].filter(Boolean).join("\n");
+              var paras = text.split(/\n+/);
+              for(var i = 0; i < paras.length; i++){
+                var present = words.filter(function(w){ return wordSplit(paras[i]).indexOf(w) !== -1; });
+                if(present.length){
+                  var p2 = { text: paras[i].replace(/\s+/g, " ").trim(), word: present[0],
+                             hits: present.length, anchor: "dtranscript" };
+                  DIGEST_SNIPPET_CACHE[key] = p2; apply(p2); return;
+                }
+              }
+            });
+        })
+        .catch(function(){ /* card keeps its title link */ });
+    })(cards[ci]);
+  }
 }
 /* ---------- devotee items: same shape as SAILIB_DIGEST_ITEMS ----------
    window.SAILIB_DEVOTEE_ITEMS = [{t: name, d: "Devotee of Sai Baba",
@@ -3464,6 +3571,7 @@ function runSearch(){
     rendered.push(moreSectionHTML(shownPhotos, restPhotos, photos.length - RESULT_LIMIT, photos.length));
   }
   resultsEl.innerHTML = rendered.join("");
+  enrichDigestCards(false);
 
   var anyResult = topicRefs.length || digestItems.length || devoteeItems.length || ((sourceVideos.checked || sourceMusic.checked) && videoHits.length) ||
     (sourceBooks.checked && books.groups.length) || (sourcePhotos.checked && photos.length);
@@ -3752,6 +3860,7 @@ resultsEl.addEventListener("click", function(e){
     target.hidden = false;
     btn.setAttribute("aria-expanded", "true");
     btn.textContent = "- Show less";
+    enrichDigestCards(true);
   }
 });
 
