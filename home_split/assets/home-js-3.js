@@ -662,13 +662,75 @@ function digestItemsFor(rawQuery){
   scored.sort(function(a, b){
     return b.score - a.score || String(a.t).localeCompare(String(b.t));
   });
-  return scored.slice(0, 12);
+  var seenHash = {};
+  scored.forEach(function(hit){ seenHash[hit.h] = 1; });
+  var bodyHits = digestBodyItemsFor(queryTokens, []).filter(function(hit){ return !seenHash[hit.h]; });
+  return scored.concat(bodyHits).slice(0, 24);
+}
+/* Compact inverted index over every digest's full text
+   (assets/sailib-digest-body-index.js, built by
+   tools/build_digest_body_index.py from the Digests page haystacks).
+   Parsed lazily into word -> postings; only queried words decode. */
+var DIGEST_BODY_WORDS = null, DIGEST_BODY_NAMES = null;
+function digestBodyItemsFor(tokens, phrases){
+  var body = window.SAILIB_DIGEST_BODY;
+  if(!body || !body.words || !body.hashes) return [];
+  if(!DIGEST_BODY_WORDS){
+    DIGEST_BODY_WORDS = {};
+    body.words.split(";").forEach(function(entry){
+      var cut = entry.indexOf(":");
+      if(cut > 0) DIGEST_BODY_WORDS[entry.slice(0, cut)] = entry.slice(cut + 1);
+    });
+    DIGEST_BODY_NAMES = {};
+    (window.SAILIB_DIGEST_ITEMS || []).forEach(function(item){
+      if(item && item.h && item.d && !DIGEST_BODY_NAMES[item.h]) DIGEST_BODY_NAMES[item.h] = item.d;
+    });
+  }
+  var wanted = {}, wi;
+  tokens.forEach(function(tok){ wanted[tok] = 1; });
+  var phraseWords = [];
+  phrases.forEach(function(ph){
+    wordSplit(ph.str).forEach(function(w){ if(w.length > 1 && !STOPWORDS[w]){ wanted[w] = 1; phraseWords.push(w); } });
+  });
+  var byHash = {};
+  Object.keys(wanted).forEach(function(word){
+    var encoded = DIGEST_BODY_WORDS[word];
+    if(!encoded) return;
+    var parts = encoded.split(",");
+    var idf = Math.log(1 + body.hashes.length / parts.length);
+    var idx = 0;
+    parts.forEach(function(part, i){
+      var plus = part.indexOf("+");
+      var delta = parseInt(plus === -1 ? part : part.slice(0, plus), 36);
+      var bucket = plus === -1 ? 0 : parseInt(part.slice(plus + 1), 10);
+      idx = i === 0 ? delta : idx + delta;
+      var hash = body.hashes[idx];
+      if(!hash) return;
+      var hit = byHash[hash] || (byHash[hash] = { h: hash, matched: {}, score: 0 });
+      hit.matched[word] = 1;
+      hit.score += idf * (1 + bucket * 0.35);
+    });
+  });
+  var out = [];
+  Object.keys(byHash).forEach(function(hash){
+    var hit = byHash[hash];
+    /* A quoted phrase must have every word in the same digest. */
+    for(var i = 0; i < phraseWords.length; i++) if(!hit.matched[phraseWords[i]]) return;
+    var name = DIGEST_BODY_NAMES[hash] || hash;
+    out.push({ t: name, d: name, h: hash, body: 1,
+               matched: Object.keys(hit.matched), score: hit.score });
+  });
+  out.sort(function(a, b){ return b.score - a.score || String(a.t).localeCompare(String(b.t)); });
+  return out;
 }
 function digestItemCardHTML(item){
   var url = DIGEST_BASE + "#" + item.h;
+  var parent = item.body
+    ? "Found in digest text: " + (item.matched || []).join(", ")
+    : item.d;
   return '<article class="card digest-item-card"><h3><a href="' + esc(url) +
     '" target="_blank" rel="noopener">' + esc(item.t) + '</a></h3>' +
-    '<p class="digest-parent">' + esc(item.d) + '</p></article>';
+    '<p class="digest-parent">' + esc(parent) + '</p></article>';
 }
 function referenceCardHTML(topic, index, hits, bookGroups, rawQuery){
   var digestUrl = DIGEST_BASE + (DIGEST_DEEP_LINKS[topic.title] || "#/" + topic.slug);

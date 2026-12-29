@@ -15,7 +15,8 @@ Checks (working tree):
      (a missing asset aborts home search entirely -- 2026-10-31 lesson).
   4. No embedded copy of the book index (var BOOK_INDEX = {...}) --
      books/index.html must load assets/sailib-book-index.js like home.
-  5. sailib-book-index.js / sailib-digest-items.js ?v= params agree
+  5. sailib-book-index.js / sailib-digest-items.js /
+     sailib-digest-body-index.js ?v= params agree
      across index.html, home/index.html, home_split/index.html,
      books/index.html (stale ?v = stale search -- 2026-10-15 lesson).
   6. No bare YouTube watch links (watch?v= without &t=) in data JS
@@ -155,6 +156,7 @@ def check_version_params():
     pages = ["index.html", "home/index.html", "home_split/index.html",
              "books/index.html"]
     for asset in ("sailib-book-index.js", "sailib-digest-items.js",
+                  "sailib-digest-body-index.js",
                   "book-pages.js", "readable-books.js"):
         seen = {}
         for page in pages:
@@ -241,6 +243,38 @@ def check_digest_topic_jumps():
         fail("digests topic-jump contract: topic links must use data-go, not hash href")
 
 
+def check_digest_body_index():
+    """Home full-text digest search (2026-12-28, "Cadillac" miss): the
+    compact body index must cover exactly the digests in the Digests
+    page search chunks, or new digests silently miss on home search.
+    Regenerate with tools/build_digest_body_index.py + ?v bump."""
+    body_path = os.path.join(BASE, "assets", "sailib-digest-body-index.js")
+    if not os.path.exists(body_path):
+        fail("assets/sailib-digest-body-index.js missing -- home digest "
+             "full-text search has no index (tools/build_digest_body_index.py)")
+        return
+    try:
+        raw = open(body_path, encoding="utf-8").read()
+        body = json.loads(raw.split("=", 1)[1].strip().rstrip(";"))
+        body_hashes = set(body["hashes"])
+        if not body.get("words"):
+            fail("sailib-digest-body-index.js: empty words index")
+    except Exception as e:
+        fail(f"sailib-digest-body-index.js unparsable: {e}")
+        return
+    chunk_hashes = set()
+    assets = os.path.join(BASE, "digests", "assets")
+    for fn in sorted(os.listdir(assets)):
+        if fn.startswith("digest-search-") and fn.endswith(".json"):
+            chunk_hashes.update(json.load(open(os.path.join(assets, fn),
+                                               encoding="utf-8")))
+    if body_hashes != chunk_hashes:
+        fail("sailib-digest-body-index.js hash parity: "
+             f"missing={sorted(chunk_hashes - body_hashes)[:5]} "
+             f"extra={sorted(body_hashes - chunk_hashes)[:5]} -- rerun "
+             "tools/build_digest_body_index.py and bump its ?v")
+
+
 def check_digest_parity():
     script = os.path.join(BASE, "tools", "check_digest_index.py")
     if not os.path.exists(script):
@@ -252,7 +286,7 @@ def check_digest_parity():
 
 
 SERVED_PAGES = {
-    "/": ["sailib-digest-items.js"],
+    "/": ["sailib-digest-items.js", "sailib-digest-body-index.js"],
     "/books/": ["sailib-book-meta.js", "sailib-book-index.js", 'id="shelfGrid"'],
     "/books/read/": ["readable-books.js"],
     "/digests/": [],
@@ -290,7 +324,8 @@ def check_performance_guards():
     if "sailib-book-meta.js" not in books:
         fail("books/index.html must load sailib-book-meta.js for the shelf")
     lazy_home = ("sailib-search-index.js", "known-words.js",
-                 "sailib-digest-items.js", "today-history-data.js",
+                 "sailib-digest-items.js", "sailib-digest-body-index.js",
+                 "today-history-data.js",
                  "sailib-devotee-items.js", "related-map.js")
     for page in ("index.html", "home/index.html"):
         html = open(os.path.join(BASE, page), encoding="utf-8",
@@ -649,6 +684,7 @@ def main():
     check_whats_new_version()
     check_growth()
     check_digest_parity()
+    check_digest_body_index()
     check_digest_topic_jumps()
     check_performance_guards()
     check_img_dimensions()

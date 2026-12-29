@@ -1,6 +1,12 @@
 /* What's New — running list of major feature updates, newest first */
 window.SAILIB_WHATS_NEW = [
   {
+    date: "2026-12-28",
+    title: "Digests are now fully searchable from home",
+    desc: "Home search now looks inside every digest's full text, not just section titles — try a word Guruji used, like Cadillac, and the digests that mention it will appear.",
+    link: "/?q=Cadillac"
+  },
+  {
     date: "2026-12-18",
     title: "Browse digests by Saipatham event",
     desc: "All 31 event collections — Aradhana, Vijayadasami, Gurupoornima, Marriage Anniversary and New Year, year by year — now sit under one expandable 'Browse by Saipatham event' pill on the Digests page. Satsang Reviews also lists the latest digest first, and searching 'Dec 17' finds it straight away.",
