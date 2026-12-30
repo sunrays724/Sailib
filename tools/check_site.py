@@ -268,6 +268,16 @@ def check_digest_body_index():
         if fn.startswith("digest-search-") and fn.endswith(".json"):
             chunk_hashes.update(json.load(open(os.path.join(assets, fn),
                                                encoding="utf-8")))
+    # Parity (2026-12-29): the body index must contain only
+    # snippet-locatable reader text. Metadata tokens mean the builder
+    # regressed to indexing the raw haystacks, and those cards would
+    # show a title with no context or passage link.
+    words = {e.split(":", 1)[0] for e in body.get("words", "").split(";") if ":" in e}
+    junk = sorted(words & {"mcq", "json", "ft", "screenread"})
+    if junk:
+        fail("sailib-digest-body-index.js contains metadata tokens "
+             f"{junk} -- rebuild with tools/build_digest_body_index.py "
+             "(reader-visible fields only) and bump its ?v")
     if body_hashes != chunk_hashes:
         fail("sailib-digest-body-index.js hash parity: "
              f"missing={sorted(chunk_hashes - body_hashes)[:5]} "

@@ -2802,7 +2802,7 @@ function route(e, routeKey){
   var slash = h.indexOf("/");
   if (slash > 0) {
     var base = h.slice(0, slash), sec = h.slice(slash + 1);
-    if (registry[base] && /^(pt-\d+|pt-\d+-p\d+|pt-orig-\d+|pt-te-\d+|pt-te-\d+-p\d+|pt-hi-\d+|pt-bn-\d+|clip-\d+|clip-orig-\d+|clip-te-\d+|clip-hi-\d+|clip-bn-\d+|sr-\d+|sr-topic-\d+|dsummary|dsummary-te|dsummary-hi|dsummary-bn|dkeypoints|dkeypoints-te|dkeypoints-hi|dkeypoints-bn|dtranscript|dtranscript-orig|dtranscript-te|dtranscript-hi|dtranscript-bn|dtranscript-screen|telugu-version|story-[a-z0-9-]+-\d+|story-pending-\d+)$/.test(sec)) {
+    if (registry[base] && /^(pt-\d+|pt-\d+-p\d+|pt-orig-\d+|pt-te-\d+|pt-te-\d+-p\d+|pt-hi-\d+|pt-bn-\d+|clip-\d+|clip-orig-\d+|clip-te-\d+|clip-hi-\d+|clip-bn-\d+|sr-\d+|sr-topic-\d+|dsummary|dsummary-te|dsummary-hi|dsummary-bn|dkeypoints|dkeypoints-te|dkeypoints-hi|dkeypoints-bn|dtranscript|dtranscript-orig|dtranscript-te|dtranscript-hi|dtranscript-bn|dtranscript-screen|dquiz|telugu-version|story-[a-z0-9-]+-\d+|story-pending-\d+)$/.test(sec)) {
       sectionAnchor = sec;
       h = base;
     }

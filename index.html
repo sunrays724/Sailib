@@ -1481,7 +1481,7 @@ function ensureDigestItems(){
 }
 function ensureDigestBody(){
   if(window.SAILIB_DIGEST_BODY) return Promise.resolve();
-  return loadAssetScript("assets/sailib-digest-body-index.js?v202612282101");
+  return loadAssetScript("assets/sailib-digest-body-index.js?v202612291616");
 }
 function ensureDevoteeItems(){
   if(window.SAILIB_DEVOTEE_ITEMS) return Promise.resolve();
@@ -2686,33 +2686,65 @@ function digestPlainText(html){
   return ta.value.replace(/\s+/g, " ").trim();
 }
 function findDigestPassage(data, words){
-  var groups = [
-    { list: data.sections, anchor: function(s, i, para){ return "pt-" + (i + 1) + (para ? "-p" + para : ""); } },
-    { list: data.originalSections, anchor: function(s){ return "pt-orig-" + (s.n || 1); } },
-    { list: data.teluguSections, anchor: function(s, i, para){ return "pt-te-" + (s.n || i + 1) + (para ? "-p" + para : ""); } },
-    { list: data.points, anchor: function(s, i){ return "pt-" + (i + 1); } },
-    { list: data.items, anchor: function(s, i){ return "pt-" + (i + 1); } }
-  ];
+  /* Field list mirrors tools/build_digest_body_index.py digest_text():
+     every word the body index can return must be locatable here, or the
+     card shows a title with no context and no passage link. */
   var best = null;
-  groups.forEach(function(group){
-    (group.list || []).forEach(function(section, i){
+  function consider(text, anchor){
+    text = digestPlainText(text);
+    if(!text) return;
+    var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
+    if(!present.length) return;
+    var candidate = { text: text, word: present[0], hits: present.length, anchor: anchor };
+    if(!best || candidate.hits > best.hits) best = candidate;
+  }
+  function considerSections(list, anchorFor){
+    (list || []).forEach(function(section, i){
+      consider([section.title, section.clipTitle].filter(Boolean).join(" — "),
+               anchorFor(section, i, 0));
       var paras = String(section.html || section.body || section.text || "").split(/<\/p>|<br[^>]*>/i);
       paras.forEach(function(rawPara, pi){
-        var text = digestPlainText(rawPara);
-        if(!text) return;
-        var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
-        if(!present.length) return;
-        var candidate = { text: text, word: present[0], hits: present.length,
-                          anchor: group.anchor(section, i, pi + 1) };
-        if(!best || candidate.hits > best.hits) best = candidate;
+        consider(rawPara, anchorFor(section, i, pi + 1));
       });
     });
+  }
+  considerSections(data.sections, function(s, i, para){ return "pt-" + (i + 1) + (para ? "-p" + para : ""); });
+  considerSections(data.originalSections, function(s){ return "pt-orig-" + (s.n || 1); });
+  considerSections(data.teluguSections, function(s, i, para){ return "pt-te-" + (s.n || i + 1) + (para ? "-p" + para : ""); });
+  considerSections(data.hindiSections, function(s, i){ return "pt-hi-" + (i + 1); });
+  considerSections(data.bengaliSections, function(s, i){ return "pt-bn-" + (i + 1); });
+  if(data.telugu && data.telugu.sections)
+    considerSections(data.telugu.sections, function(s, i){ return "pt-te-" + (i + 1); });
+  (data.points || []).forEach(function(point, i){
+    consider(point.title, "pt-" + (i + 1));
+    consider(point.html, "pt-" + (i + 1));
+  });
+  (data.items || []).forEach(function(item, i){
+    consider([item.name, item.teaching, item.analogy, item.point].filter(Boolean).join(" "),
+             "pt-" + (i + 1));
   });
   if(best) return best;
-  var fallback = [data.summary, data.intro, data.inBrief].filter(Boolean).join(" ");
-  var text = digestPlainText(fallback);
-  var present = words.filter(function(w){ return wordSplit(text).indexOf(w) !== -1; });
-  return present.length ? { text: text, word: present[0], hits: present.length, anchor: "" } : null;
+  [["summary", "dsummary"], ["intro", "dsummary"], ["inBrief", "dsummary"],
+   ["lead", "dsummary"], ["summaryTe", "dsummary-te"],
+   ["summaryHi", "dsummary-hi"], ["summaryBn", "dsummary-bn"]].forEach(function(pair){
+    if(data[pair[0]]) consider(data[pair[0]], pair[1]);
+  });
+  if(data.telugu && data.telugu.inBrief) consider(data.telugu.inBrief, "dsummary-te");
+  [["keyPointGroups", "dkeypoints"], ["keyPointGroupsTe", "dkeypoints-te"],
+   ["keyPointGroupsHi", "dkeypoints-hi"], ["keyPointGroupsBn", "dkeypoints-bn"]].forEach(function(pair){
+    (data[pair[0]] || []).forEach(function(group){
+      consider(group.title, pair[1]);
+      (group.points || []).forEach(function(point){ consider(point, pair[1]); });
+    });
+  });
+  if(data.telugu) (data.telugu.keyPointGroups || []).forEach(function(group){
+    consider(group.title, "dkeypoints-te");
+    (group.points || []).forEach(function(point){ consider(point, "dkeypoints-te"); });
+  });
+  (data.quiz || []).forEach(function(q){
+    consider([q.q].concat(q.options || [], [q.why]).filter(Boolean).join(" "), "dquiz");
+  });
+  return best;
 }
 function snippetHtml(passage){
   var text = passage.text;
@@ -2759,14 +2791,17 @@ function enrichDigestCards(all){
             .then(function(r){ return r.ok ? r.json() : null; })
             .then(function(ft){
               if(!ft) return;
-              var text = [ft.en, ft.orig, ft.te].filter(Boolean).join("\n");
-              var paras = text.split(/\n+/);
-              for(var i = 0; i < paras.length; i++){
-                var present = words.filter(function(w){ return wordSplit(paras[i]).indexOf(w) !== -1; });
-                if(present.length){
-                  var p2 = { text: paras[i].replace(/\s+/g, " ").trim(), word: present[0],
-                             hits: present.length, anchor: "dtranscript" };
-                  DIGEST_SNIPPET_CACHE[key] = p2; apply(p2); return;
+              var panes = [["en", "dtranscript"], ["orig", "dtranscript-orig"],
+                           ["te", "dtranscript-te"]];
+              for(var pi2 = 0; pi2 < panes.length; pi2++){
+                var paras = String(ft[panes[pi2][0]] || "").split(/\n+/);
+                for(var i = 0; i < paras.length; i++){
+                  var present = words.filter(function(w){ return wordSplit(paras[i]).indexOf(w) !== -1; });
+                  if(present.length){
+                    var p2 = { text: paras[i].replace(/\s+/g, " ").trim(), word: present[0],
+                               hits: present.length, anchor: panes[pi2][1] };
+                    DIGEST_SNIPPET_CACHE[key] = p2; apply(p2); return;
+                  }
                 }
               }
             });
