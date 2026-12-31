@@ -461,10 +461,22 @@ def load_readalong_summaries():
                      f"per-digest JSON {path}")
                 continue
             d = json.load(open(path, encoding="utf-8"))
+            sr = d.get("screenRead") or {}
+            sr_slides = sr.get("slides") or []
+            sr_missing = 0
+            for sl in sr_slides:
+                shot = os.path.join(BASE, "digests", sr.get("dir") or "",
+                                    sl.get("img") or "")
+                if not sl.get("img") or not os.path.isfile(shot):
+                    sr_missing += 1
             out.append({"name": d["name"], "date": d.get("date") or "",
                         "orig": bool(d.get("originalSections")),
                         "ft": bool(d.get("fullTranscriptFile")),
-                        "fl": bool(d.get("fullLength"))})
+                        "fl": bool(d.get("fullLength")),
+                        "sr": len(sr_slides),
+                        "sr_present": "screenRead" in d,
+                        "sr_status": d.get("screenReadStatus") or "",
+                        "sr_missing": sr_missing})
         return out
     path = os.path.join(BASE, "digests", "index.html")
     with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
@@ -515,6 +527,58 @@ def check_digest_language_format():
              f"{NONCONFORMING_READALONGS_BASELINE} -- new digests must "
              f"be born compliant; retrofit list in "
              f"your_files/digests-missing-language-panes.md")
+
+
+# Readalongs with neither Screen Read slides nor a frame-verified
+# screenReadStatus="no-on-screen-text" declaration, as of Sai's
+# 2026-12-30 rule. Ratchet: may only go DOWN (retrofit older digests);
+# a new digest born without either fails the gate.
+SCREEN_READ_UNDECLARED_BASELINE = 268
+
+
+def check_digest_screen_read():
+    """2026-12-30 (Sai): every digest where Sri Babuji is speaking and
+    there is text on screen carries a Screen Read tab for those
+    extracts. Mechanically: a digest must have screenRead.slides
+    (screenshots on disk), or an explicit frame-verified
+    screenReadStatus="no-on-screen-text" declaration (audio-only
+    extract, e.g. Dec 26 2026 evening) -- never a silent omission,
+    never an empty Screen Read tab. Older undeclared digests are a
+    ratchet baseline that may only shrink."""
+    digests = load_readalong_summaries()
+    cutoff = datetime.date(2026, 12, 31)
+    undeclared = 0
+    for d in digests:
+        if d["sr_present"] and not d["sr"]:
+            fail(f"digest {d['name']!r} has an empty screenRead -- "
+                 f"either carry the slides or declare "
+                 f"screenReadStatus='no-on-screen-text' (frame-verified)")
+        if d["sr_status"] and d["sr_status"] != "no-on-screen-text":
+            fail(f"digest {d['name']!r} has unknown screenReadStatus "
+                 f"{d['sr_status']!r}")
+        if d["sr"] and d["sr_status"] == "no-on-screen-text":
+            fail(f"digest {d['name']!r} has Screen Read slides AND "
+                 f"declares no-on-screen-text -- contradictory")
+        if d["sr_missing"]:
+            fail(f"digest {d['name']!r}: {d['sr_missing']} Screen Read "
+                 f"screenshot(s) missing on disk")
+        if d["sr"] or d["sr_status"] == "no-on-screen-text":
+            continue
+        undeclared += 1
+        parsed = _parse_digest_date(d["date"])
+        if parsed and parsed >= cutoff:
+            fail(f"digest {d['name']!r} dated {d['date']} has no "
+                 f"Screen Read tab and no frame-verified "
+                 f"no-on-screen-text declaration -- where Sri Babuji "
+                 f"speaks with text on screen, Screen Read is "
+                 f"required for those extracts (Sai, 2026-12-30)")
+    if undeclared > SCREEN_READ_UNDECLARED_BASELINE:
+        fail(f"digests with neither Screen Read slides nor a "
+             f"no-on-screen-text declaration grew to {undeclared}, "
+             f"baseline {SCREEN_READ_UNDECLARED_BASELINE} -- a new "
+             f"digest must be born with Screen Read for every "
+             f"text-on-screen Guruji extract, or declare the extract "
+             f"audio-only after frame-checking (Sai, 2026-12-30)")
 
 
 def check_collection_cards():
@@ -635,7 +699,10 @@ def check_digest_split():
             ("restoreSrPlayer", "only one inline player at a time / "
              "auto-return to the slide at portion end"),
             ("fetchDigestJson", "per-digest JSON fetch on open"),
-            ("ensureDigestSearchText", "lazy search-chunk loading")]:
+            ("ensureDigestSearchText", "lazy search-chunk loading"),
+            ("no-on-screen-text", "frame-verified audio-only digests "
+             "must label the missing Screen Read tab, not omit it "
+             "silently (Sai, 2026-12-30)")]:
         if needle not in html:
             fail(f"digests split contract: missing {needle!r} ({why})")
     sr_start = html.find("function renderScreenReadPane")
@@ -699,6 +766,7 @@ def main():
     check_performance_guards()
     check_img_dimensions()
     check_digest_language_format()
+    check_digest_screen_read()
     check_collection_cards()
     check_collection_ordering()
     check_digest_split()

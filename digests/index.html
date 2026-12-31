@@ -297,6 +297,7 @@
   .lang-tabs{display:flex; gap:8px; margin:14px 0}
   .lang-tab{border:1px solid var(--accent); background:var(--card); color:var(--accent-ink); border-radius:999px; padding:7px 18px; font-size:.95rem; font-weight:700; cursor:pointer}
   .lang-tab.on{background:var(--accent); color:#fff}
+  .lang-tab-none{border-style:dashed; color:var(--muted); cursor:default; font-weight:600}
   .lang-pane{display:none}
   .lang-pane.on{display:block}
   /* ---- screen-read prototype: slide screenshots beside the text ---- */
@@ -622,7 +623,7 @@
     <p class="authority">For authentic information on Sai Baba and Sri Babuji, please refer to the authoritative websites: <a href="https://saibaba.com" target="_blank" rel="noopener">saibaba.com</a> and <a href="https://saiseekers.com" target="_blank" rel="noopener">saiseekers.com</a>.</p>
   </section>
 </div>
-<script src="assets/digest-meta.js?v=20261228a"></script>
+<script src="assets/digest-meta.js?v=20261230a"></script>
 <script>
 /* Phase 2 digests split (2026-12-20): this shell carries only digest
    metadata (assets/digest-meta.js); each digest body is fetched from
@@ -630,7 +631,7 @@
    (assets/digest-search-*.json) loads lazily on first search. Bump
    DIGEST_DATA_VERSION (and the digest-meta.js ?v= below in index.html)
    whenever meta/JSON/search data changes, so long caches stay safe. */
-var DIGEST_DATA_VERSION = "20261228a";
+var DIGEST_DATA_VERSION = "20261230a";
 var DIGEST_SEARCH_CHUNKS = ["assets/digest-search-0.json", "assets/digest-search-1.json"];
 var DIGESTS = (typeof DIGEST_META !== "undefined") ? DIGEST_META
   : {saints: [], clusters: [], leelas: [], baba: [], analogiesDeep: [],
@@ -1828,10 +1829,16 @@ function digestLangs(d){
 function langTabsHtml(d){
   var langs = digestLangs(d);
   if (langs.length < 2) return "";
-  return '<nav class="lang-tabs" role="tablist" aria-label="Language">' + langs.map(function(code, i){
+  var tabs = langs.map(function(code, i){
     var label = code === "en" ? "English" : READALONG_LANGS[code].label;
     return '<button type="button" class="lang-tab' + (i === 0 ? ' on' : '') + '" data-lang-tab="' + code + '"' + ((code === "orig" || code === "screen") ? "" : ' lang="' + code + '"') + ' aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + label + '</button>';
-  }).join("") + '</nav>';
+  }).join("");
+  /* Frame-verified audio-only extract: say so where the Screen Read
+     tab would be, instead of silently omitting it (Sai, 2026-12-30). */
+  if (!d.screenRead && d.screenReadStatus === "no-on-screen-text") {
+    tabs += '<span class="lang-tab lang-tab-none" title="Sri Babuji\'s discourse in this satsang was played as audio over stills — frame-checked, there is no on-screen text to screen-read">🖼 Screen Read — no on-screen text</span>';
+  }
+  return '<nav class="lang-tabs" role="tablist" aria-label="Language">' + tabs + '</nav>';
 }
 /* One translated pane for a quiz digest: contents, transcript, summary, key points.
    Sections carry n = the English section number, so timestamps and share links match. */
