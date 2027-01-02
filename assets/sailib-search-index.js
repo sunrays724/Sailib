@@ -1,7 +1,7 @@
 window.SAILIB_SEARCH_INDEX = {
  "meta": {
-  "generated_at": "2026-12-28 15:42 UTC",
-  "video_count": 825,
+  "generated_at": "2027-01-02 14:08 UTC",
+  "video_count": 827,
   "channel": "Sri Babuji",
   "channel_url": "https://www.youtube.com/@SriSainathuniSarathBabuji"
  },
@@ -77326,6 +77326,331 @@ window.SAILIB_SEARCH_INDEX = {
   "చేయండి": "SMT",
   "సత్సంగం": "STSMKM"
  }
-}
+},
+ {
+  "id": "VJLo8mFYk5A",
+  "title": "Sri Sai Baba Satsang - Dec 31 -2026 Satsang",
+  "lang": "telugu",
+  "channel": "SaiSEEkers",
+  "date": "2027-01-01",
+  "duration": "4:20:19",
+  "summary": "A New Year satsang built from Sri Babuji's extracts on slides. Becoming Sai devotees is not coincidence: runanubandham is not a debt but reciprocation, and our identity is “I belong to Sai”. Baba fulfils desires and puts us through tests not for any qualification of ours — simply He loves, takes every being's experience as His own, and true love cannot hate; so give up anxiety while doing your effort. Complete faith is not born with us: the real experience is contentment, no lack, and the seriousness of effort follows the seriousness of desire. Our bhakti-prema must be steady — one strong conviction, “Sai Baba is my God, my Guru”, shared with ten others, not defended before skeptics. The Shirdi statue itself seems alive, ready to get up and come to our rescue. A short instruction asks us to sit before Baba at least fifteen minutes a day and experience His presence beside us. The 27 November 2006 North India satsang then covers possessiveness towards the guru, office socializing, newspapers and TV as addiction, exercise, hot springs, Baba's control — we are organs in His body, mango flowers that He will not let fall — and sharing the teaching while still trying to follow it. “బాబా యొక్క స్థితి ఏమిటి?” follows: Khaparde's “Sai Baba fulfils my idea of god on earth”, Baba as a sadhaka, the seven states up to Unity Consciousness, and why Vedanta cannot fix Baba — janma rahityam, “my age is lakhs of years” said of consciousness, not the body. The satsang closes with “Waiting for the Beloved”: waiting becomes waiting upon, and even seeking gives fulfillment.",
+  "topics": [
+   {
+    "ts": "1:12:00",
+    "sec": 4320,
+    "text": "Runanubandham is not a debt — it is reciprocation; I belong to Sai (clip: సాయిభక్తులమవడమనేది కేవలం యాదృచ్ఛికమా లేక గతజన్మల ఋణానుబంధమా?, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=4320s"
+   },
+   {
+    "ts": "1:14:14",
+    "sec": 4454,
+    "text": "Desires, tests and the interview that did not come — Baba knows our good (clip: మనలో ఏమి చూసి బాబా మనలను ప్రేమిస్తున్నారు?, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=4454s"
+   },
+   {
+    "ts": "1:17:50",
+    "sec": 4670,
+    "text": "Why does Baba fulfil our desires? Simply He loves — true love cannot hate (clip: మనలో ఏమి చూసి బాబా మనలను ప్రేమిస్తున్నారు?, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=4670s"
+   },
+   {
+    "ts": "1:22:35",
+    "sec": 4955,
+    "text": "Complete faith — the real experience is contentment, no lack; seriousness of effort follows seriousness of desire (clip: మనకు బాబా పట్ల పూర్తి విశ్వాసం ఎలా కలుగుతుంది?, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=4955s"
+   },
+   {
+    "ts": "1:26:12",
+    "sec": 5172,
+    "text": "How steady should our bhakti-prema be? Strong conviction, and share it with ten others (clip: బాబా పట్ల మన భక్తిప్రేమలు ఎంత స్థిరంగా ఉండాలి?, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=5172s"
+   },
+   {
+    "ts": "1:31:37",
+    "sec": 5497,
+    "text": "The Shirdi statue is unique — ready to get up and come to your rescue (clip: శిరిడీలోని బాబా విగ్రహం ఒక అద్వితీయం!, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=5497s"
+   },
+   {
+    "ts": "3:08:22",
+    "sec": 11302,
+    "text": "Sitting before Baba — experience His presence beside us; sit quietly at least fifteen minutes (clip: Sitting Silence, original Telugu) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=11302s"
+   },
+   {
+    "ts": "3:24:58",
+    "sec": 12298,
+    "text": "Possessiveness towards the guru; balancing office socializing (clip: 27 November 2006, North India satsang, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=12298s"
+   },
+   {
+    "ts": "3:26:27",
+    "sec": 12387,
+    "text": "Newspapers and TV — only our addiction; exercise, hot springs and the sannyasa rule (clip: 27 November 2006, North India satsang, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=12387s"
+   },
+   {
+    "ts": "3:30:05",
+    "sec": 12605,
+    "text": "Baba's control — we are organs in His body; mango flowers and fruits, He will not let us fall (clip: 27 November 2006, North India satsang, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=12605s"
+   },
+   {
+    "ts": "3:32:10",
+    "sec": 12730,
+    "text": "Sharing the teaching while still trying to follow — Rama, Tyagaraja, Ramana (clip: 27 November 2006, North India satsang, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=12730s"
+   },
+   {
+    "ts": "3:34:32",
+    "sec": 12872,
+    "text": "Khaparde: Sai Baba fulfils my idea of god on earth (clip: బాబా యొక్క స్థితి ఏమిటి?, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=12872s"
+   },
+   {
+    "ts": "3:36:36",
+    "sec": 12996,
+    "text": "Baba as a sadhaka — imagination and reality; Poondi Swami (clip: బాబా యొక్క స్థితి ఏమిటి?, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=12996s"
+   },
+   {
+    "ts": "3:39:46",
+    "sec": 13186,
+    "text": "The seven states — TC, CC, God Consciousness, Unity Consciousness; sahaja samadhi (clip: బాబా యొక్క స్థితి ఏమిటి?, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=13186s"
+   },
+   {
+    "ts": "3:44:37",
+    "sec": 13477,
+    "text": "Vedanta cannot fix Baba — janma rahityam; my age is lakhs of years (clip: బాబా యొక్క స్థితి ఏమిటి?, original Telugu and English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=13477s"
+   },
+   {
+    "ts": "3:53:56",
+    "sec": 14036,
+    "text": "Waiting for the Beloved — waiting becomes waiting upon; even seeking gives fulfillment (clip: Waiting for the Beloved, original English) — https://www.youtube.com/watch?v=VJLo8mFYk5A&t=14036s"
+   }
+  ],
+  "keywords": [
+   "runanubandham",
+   "reciprocation",
+   "I belong to Sai",
+   "simply He loves",
+   "true love cannot hate",
+   "complete faith",
+   "contentment",
+   "bhakti prema",
+   "Shirdi statue",
+   "Lepakshi bull",
+   "sitting silence",
+   "possessiveness",
+   "socializing",
+   "newspapers",
+   "TV addiction",
+   "exercise",
+   "hot springs",
+   "sannyasa",
+   "mango flowers",
+   "Khaparde",
+   "fulfils my idea of god on earth",
+   "sadhaka",
+   "Poondi Swami",
+   "seven states",
+   "Unity Consciousness",
+   "sahaja samadhi",
+   "janma rahityam",
+   "Waiting for the Beloved",
+   "waiting upon"
+  ],
+  "anchors": {},
+  "spoken": {},
+  "phon": {
+   "సాయిభక్తులమవడమనేది": "SPKTLMFTMNT",
+   "కేవలం": "KFLM",
+   "యాదృచ్ఛికమా": "ATRKXKM",
+   "లేక": "LK",
+   "గతజన్మల": "KTJNML",
+   "ఋణానుబంధమా": "NNPMTM",
+   "మనలో": "MNL",
+   "ఏమి": "AM",
+   "చూసి": "KX",
+   "బాబా": "PP",
+   "మనలను": "MNLN",
+   "ప్రేమిస్తున్నారు": "PRMSTNNR",
+   "మనకు": "MNK",
+   "పట్ల": "PTL",
+   "పూర్తి": "PRX",
+   "విశ్వాసం": "FXFSM",
+   "ఎలా": "AL",
+   "కలుగుతుంది": "KLKTMT",
+   "మన": "MN",
+   "భక్తిప్రేమలు": "PKTPRML",
+   "ఎంత": "AMT",
+   "స్థిరంగా": "S0RMK",
+   "ఉండాలి": "AMTL",
+   "శిరిడీలోని": "XRTLN",
+   "విగ్రహం": "FKRHM",
+   "ఒక": "AK",
+   "అద్వితీయం": "ATFTM",
+   "యొక్క": "AKK",
+   "స్థితి": "S0X",
+   "ఏమిటి": "AMX"
+  }
+ },
+ {
+  "id": "vBarrg7UVqQ",
+  "title": "Sri Sai Baba Satsang - Jan 1- 2027 Satsang",
+  "lang": "english",
+  "channel": "SaiSEEkers",
+  "date": "2027-01-02",
+  "duration": "2:18:00",
+  "summary": "A New Year satsang built from Sri Babuji's extracts, mostly on slides. “Lively Satsang” opens: invent how to connect in a proper way, make more windows and ventilators for Baba in the twenty-four hours, keep a mental diary, and don't relax. The 24 November 2006 North India satsang follows: Babaji living 2000 years is possible, and not necessarily in physical form; frustration is meaningless — the girl who lost her job is still happily in India with no obligation, and the one who gave the job before can give again; real problems look like the 1000-acre man asking for 250 more and the man who must adjust five crores by tomorrow evening; arguments and misunderstandings end with one honest word, “నిజమే, పొరపాటే”, practised as a rule for three months; love grows in the right environment, and guilt over the TV habit shows the gap between thought, word and deed; saints' samadhis feel different like different banks, all backed by the same Reserve Bank. “How to overcome our weaknesses and infatuations?”: complexes are the branch we sit on; attractions are turned towards Baba stone by stone on the scale; to bring a friend along, share a little of his weakness; and “don't waste time” — avoid unnecessary conversations. “Sense of Gratitude”: you are a beggar, trust does not come as a complaint, complaining will kill the very spirit of grace; the three beggars — Vydici, Velama, Niyogi — teach how to beg the proper way; “I beg you for more” means the attitude, that sense of gratitude. Bhagavan Ramana, master of languages — Tamil, Telugu, Malayalam — told Duncan Greenless to go to the library and read Milarepa, and at the end found no word in Tamil or Telugu for thanks, so he resorted to English; thanking Baba is experiencing the love itself, giving one's attention. Did Baba die saving Tatya Kote Patil? No — there is no need for Baba to die to save somebody; the guru does not test the devotee, Kaka Sahib Dixit's goat was not a test; and the rich merchant who would not part with five rupees heard, “Your god is in your pocket” — Brahma jnana doesn't cost him five rupees. The satsang closes with the right approach to Baba: there is no right or wrong approach, whatever makes you approach Baba is right; check by the symptoms — lack of happiness and peace, negativity, jealousy — against forgetting yourself and being happy and contented.",
+  "topics": [
+   {
+    "ts": "0:21:37",
+    "sec": 1297,
+    "text": "Lively Satsang — invent how to connect; make more windows, don't relax (clip: Lively Satsang, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=1297s"
+   },
+   {
+    "ts": "0:41:16",
+    "sec": 2476,
+    "text": "Can Babaji live 2000 years? Possible — and not necessarily in physical form (clip: పూజ్యశ్రీ సాయినాథుని శరత్‌బాబూజీ సత్సంగభాషణలు — 24 నవంబర్ 2006, నార్త్ ఇండియా, original Telugu and English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=2476s"
+   },
+   {
+    "ts": "0:42:26",
+    "sec": 2546,
+    "text": "Frustration is meaningless — the lost job; trust the one who gave before (clip: పూజ్యశ్రీ సాయినాథుని శరత్‌బాబూజీ సత్సంగభాషణలు — 24 నవంబర్ 2006, నార్త్ ఇండియా, original Telugu and English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=2546s"
+   },
+   {
+    "ts": "0:43:59",
+    "sec": 2639,
+    "text": "What a real problem looks like — the 1000-acre man, the 5-crore man (clip: పూజ్యశ్రీ సాయినాథుని శరత్‌బాబూజీ సత్సంగభాషణలు — 24 నవంబర్ 2006, నార్త్ ఇండియా, original Telugu and English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=2639s"
+   },
+   {
+    "ts": "0:44:51",
+    "sec": 2691,
+    "text": "Arguments and misunderstandings — “నిజమే, పొరపాటే”; practise it three months (clip: పూజ్యశ్రీ సాయినాథుని శరత్‌బాబూజీ సత్సంగభాషణలు — 24 నవంబర్ 2006, నార్త్ ఇండియా, original Telugu and English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=2691s"
+   },
+   {
+    "ts": "0:47:34",
+    "sec": 2854,
+    "text": "How to grow love; the TV habit and guilt — the gap between thought, word and deed (clip: పూజ్యశ్రీ సాయినాథుని శరత్‌బాబూజీ సత్సంగభాషణలు — 24 నవంబర్ 2006, నార్త్ ఇండియా, original Telugu and English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=2854s"
+   },
+   {
+    "ts": "0:49:16",
+    "sec": 2956,
+    "text": "Hazrat Nizamuddin's samadhi; saints are like different banks — all backed by the same Reserve Bank (clip: పూజ్యశ్రీ సాయినాథుని శరత్‌బాబూజీ సత్సంగభాషణలు — 24 నవంబర్ 2006, నార్త్ ఇండియా, original Telugu and English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=2956s"
+   },
+   {
+    "ts": "0:50:55",
+    "sec": 3055,
+    "text": "Weaknesses are the branch we sit on — complexes cannot simply be cut away (clip: మనలోని బలహీనతలను, వ్యామోహాలను ఎలా అధిగమించాలి?, original Telugu) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3055s"
+   },
+   {
+    "ts": "0:52:19",
+    "sec": 3139,
+    "text": "How attractions form — turn likes and dislikes towards Baba, stone by stone (clip: మనలోని బలహీనతలను, వ్యామోహాలను ఎలా అధిగమించాలి?, original Telugu) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3139s"
+   },
+   {
+    "ts": "0:53:23",
+    "sec": 3203,
+    "text": "Social life and leadership — share his weakness to bring him along; don't waste time (clip: మనలోని బలహీనతలను, వ్యామోహాలను ఎలా అధిగమించాలి?, original Telugu) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3203s"
+   },
+   {
+    "ts": "0:57:28",
+    "sec": 3448,
+    "text": "Sense of Gratitude — you are a beggar; trust does not come as a complaint (clip: SENSE OF GRATITUDE, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3448s"
+   },
+   {
+    "ts": "1:02:22",
+    "sec": 3742,
+    "text": "The three beggars — Vydici, Velama, Niyogi; know how to beg the proper way (clip: SENSE OF GRATITUDE, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3742s"
+   },
+   {
+    "ts": "1:05:08",
+    "sec": 3908,
+    "text": "“I beg you for more” — I mean the attitude, that sense of gratitude (clip: SENSE OF GRATITUDE, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3908s"
+   },
+   {
+    "ts": "1:05:58",
+    "sec": 3958,
+    "text": "Bhagavan saying thanks to his attendants — his languages, Telugu devotees and Duncan Greenless (clip: Bhagavan saying thanks to his attendants!, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=3958s"
+   },
+   {
+    "ts": "1:11:32",
+    "sec": 4292,
+    "text": "There is no word for thanks — so he had to resort to English (clip: Bhagavan saying thanks to his attendants!, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=4292s"
+   },
+   {
+    "ts": "1:12:26",
+    "sec": 4346,
+    "text": "Thanking Baba — to experience the love itself is thanking him (clip: Thanking Baba, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=4346s"
+   },
+   {
+    "ts": "1:20:48",
+    "sec": 4848,
+    "text": "Did Baba die saving Tatya Kote Patil? No — the two cradles; a saint wants to be alone (clip: Is it a true story that Baba actually died saving the life of Tatya Kote Patil?, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=4848s"
+   },
+   {
+    "ts": "1:24:30",
+    "sec": 5070,
+    "text": "The guru does not test the devotee — Kaka Sahib Dixit and the goat; bismillah (clip: Is it a true story that Baba actually died saving the life of Tatya Kote Patil?, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=5070s"
+   },
+   {
+    "ts": "1:29:08",
+    "sec": 5348,
+    "text": "Brahma jnana for five rupees — “Your god is in your pocket” (clip: Is it a true story that Baba actually died saving the life of Tatya Kote Patil?, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=5348s"
+   },
+   {
+    "ts": "1:42:01",
+    "sec": 6121,
+    "text": "What is the right approach to Baba? No right or wrong approach — check by the symptoms (clip: What is the right approach to Baba?, original English) — https://www.youtube.com/watch?v=vBarrg7UVqQ&t=6121s"
+   }
+  ],
+  "keywords": [
+   "Lively Satsang",
+   "invent how to connect",
+   "ventilators",
+   "Babaji 2000 years",
+   "frustration",
+   "lost job",
+   "misunderstandings",
+   "Oscar level",
+   "Reserve Bank",
+   "samadhis",
+   "weaknesses",
+   "infatuations",
+   "complexes",
+   "branch",
+   "Sense of Gratitude",
+   "beggar",
+   "Vydici",
+   "Velama",
+   "Niyogi",
+   "grace",
+   "Bhagavan",
+   "Ramana",
+   "Duncan Greenless",
+   "Milarepa",
+   "thanks",
+   "Thanking Baba",
+   "Tatya Kote Patil",
+   "cradles",
+   "guru test",
+   "Kaka Sahib Dixit",
+   "bismillah",
+   "Brahma jnana",
+   "five rupees",
+   "god in your pocket",
+   "right approach",
+   "symptoms",
+   "contentment"
+  ],
+  "anchors": {},
+  "spoken": {},
+  "phon": {
+   "పూజ్యశ్రీ": "PJXR",
+   "సాయినాథుని": "SN0N",
+   "శరత్": "XRT",
+   "బాబూజీ": "PPJ",
+   "సత్సంగభాషణలు": "STSMKPSSNL",
+   "నవంబర్": "NFMPR",
+   "నార్త్": "NRT",
+   "ఇండియా": "AMT",
+   "నిజమే": "NJM",
+   "పొరపాటే": "PRPT",
+   "మనలోని": "MNLN",
+   "బలహీనతలను": "PLHNTLN",
+   "వ్యామోహాలను": "FMHLN",
+   "ఎలా": "AL",
+   "అధిగమించాలి": "ATKMMKL"
+  }
+ }
  ]
 };

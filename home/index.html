@@ -1464,7 +1464,7 @@ function prepareSearchIndex(){
 function ensureSearchIndex(){
   if(searchIndexPrepared) return Promise.resolve(SEARCH_INDEX);
   return Promise.all([
-    loadAssetScript("/assets/sailib-search-index.js?v202612280742"),
+    loadAssetScript("/assets/sailib-search-index.js?v202701020608"),
     loadAssetScript("/assets/known-words.js?v202610110620")
   ]).then(function(){
     SEARCH_INDEX = window.SAILIB_SEARCH_INDEX || SEARCH_INDEX;
@@ -1477,11 +1477,11 @@ function ensureSearchIndex(){
 }
 function ensureDigestItems(){
   if(window.SAILIB_DIGEST_ITEMS) return Promise.resolve();
-  return loadAssetScript("/assets/sailib-digest-items.js?v202612282101");
+  return loadAssetScript("/assets/sailib-digest-items.js?v202701012317");
 }
 function ensureDigestBody(){
   if(window.SAILIB_DIGEST_BODY) return Promise.resolve();
-  return loadAssetScript("/assets/sailib-digest-body-index.js?v202612291616");
+  return loadAssetScript("/assets/sailib-digest-body-index.js?v202701012317");
 }
 function ensureDevoteeItems(){
   if(window.SAILIB_DEVOTEE_ITEMS) return Promise.resolve();
